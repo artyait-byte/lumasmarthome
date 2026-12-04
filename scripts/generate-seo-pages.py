@@ -827,6 +827,8 @@ def write_sitemap() -> None:
 def write_robots() -> None:
     (ROOT / "robots.txt").write_text(
         "User-agent: *\n"
+        # contentsignals.org: may be indexed and quoted by AI answers, not used to train models
+        "Content-Signal: search=yes, ai-input=yes, ai-train=no\n"
         "Allow: /\n"
         "Disallow: /_archive/\n"
         "Disallow: /thank-you.html\n"

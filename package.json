@@ -3,7 +3,7 @@
   "private": true,
   "description": "Build step: compile js/app.js and prerender every page into its HTML shell.",
   "scripts": {
-    "build": "python3 scripts/generate-seo-pages.py && node scripts/prerender.mjs"
+    "build": "python3 scripts/generate-seo-pages.py && node scripts/prerender.mjs && node scripts/agent-files.mjs"
   },
   "engines": {
     "node": ">=20"
