@@ -419,13 +419,13 @@ button{cursor:pointer;border:none;background:none;font:inherit;color:inherit}
 .footer{background:var(--dark);color:rgba(255,255,255,.65);font-size:14.5px;padding:56px 48px 40px;display:grid;grid-template-columns:1.5fr 1fr 1.1fr 1fr;gap:36px 40px;line-height:1.55;align-items:start}
 .footer-logo{color:#fff;font-family:var(--serif);font-size:22px;letter-spacing:.06em;display:inline-block;margin-bottom:12px}
 .footer-brand p{max-width:360px;margin:0 0 12px;font-size:14.5px}
-.footer-brand a{color:rgba(255,255,255,.82)}
+.footer-brand a{color:rgba(255,255,255,.82);display:inline-block;padding:4px 0;min-height:28px}
 .footer-brand a:hover{color:#fff}
 .footer-nap{font-style:normal}
 .footer-nap-name{color:#fff;font-weight:600}
-.footer-col{display:flex;flex-direction:column;gap:8px}
+.footer-col{display:flex;flex-direction:column;gap:0}
 .footer-col strong{color:#fff;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;font-weight:600}
-.footer-col a{color:rgba(255,255,255,.7);font-size:14.5px}
+.footer-col a{color:rgba(255,255,255,.7);font-size:14.5px;display:flex;align-items:center;min-height:32px}
 .footer-col a:hover{color:#fff}
 .footer-meta{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:13px}
 .seo-noscript{max-width:800px;margin:0 auto;padding:48px 24px;font-family:var(--sans);color:var(--dark)}

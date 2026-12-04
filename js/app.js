@@ -571,6 +571,33 @@ function FxActions({navigate, label='Book a consultation', page='contact', align
   );
 }
 
+/* Below-the-fold clip: the poster shows first, the video file is only fetched
+   when the block comes near the viewport (autoPlay would download it at once). */
+function LazyVideo({poster, base, label}) {
+  const ref = useRef(null);
+  const [on, setOn] = useState(false);
+  useEffect(()=>{
+    const el = ref.current;
+    if (!el || !('IntersectionObserver' in window)) { setOn(true); return; }
+    const io = new IntersectionObserver((es)=>{
+      if (es.some(e=>e.isIntersecting)) { setOn(true); io.disconnect(); }
+    }, {rootMargin:'200px'});
+    io.observe(el);
+    return ()=>io.disconnect();
+  },[]);
+  useEffect(()=>{
+    if (!on || !ref.current) return;
+    ref.current.load();
+    const p = ref.current.play(); if (p && p.catch) p.catch(()=>{});
+  },[on]);
+  return (
+    <video ref={ref} muted loop playsInline preload="none" poster={poster} aria-label={label}>
+      {on && <source src={base+'.webm'} type="video/webm"/>}
+      {on && <source src={base+'.mp4'} type="video/mp4"/>}
+    </video>
+  );
+}
+
 /* ── 1. HERO — the headline and nothing else ──────────────────────────── */
 function FxHero() {
   return (
@@ -580,6 +607,9 @@ function FxHero() {
       <div className="fx-hero-still" style={{backgroundImage:`url('${lu('/assets/video/hero-sarasota-poster.jpg')}')`}} aria-hidden="true"/>
       <video className="fx-hero-media" autoPlay muted loop playsInline preload="metadata"
              poster={lu('/assets/video/hero-sarasota-poster.jpg')} aria-hidden="true">
+        {/* phones get a 854px encode (~0.45 MB) instead of the 1600px one (~2 MB) */}
+        <source src="/assets/video/hero-sarasota-mobile.webm" type="video/webm" media="(max-width: 767px)"/>
+        <source src="/assets/video/hero-sarasota-mobile.mp4" type="video/mp4" media="(max-width: 767px)"/>
         <source src="/assets/video/hero-sarasota.webm" type="video/webm"/>
         <source src="/assets/video/hero-sarasota.mp4" type="video/mp4"/>
       </video>
@@ -735,12 +765,8 @@ function FxSupport({navigate}) {
             <FxActions navigate={navigate} align="start"/>
           </div>
           <div className="fx-row-media">
-            <video autoPlay muted loop playsInline preload="metadata"
-                   poster="/assets/video/luma-care-poster.jpg"
-                   aria-label="A LUMA technician walking a homeowner through the control app">
-              <source src="/assets/video/luma-care.webm" type="video/webm"/>
-              <source src="/assets/video/luma-care.mp4" type="video/mp4"/>
-            </video>
+            <LazyVideo poster="/assets/video/luma-care-poster.jpg" base="/assets/video/luma-care"
+                       label="A LUMA technician walking a homeowner through the control app"/>
           </div>
         </div>
       </div>

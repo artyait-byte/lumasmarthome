@@ -1,0 +1,22 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://lumasmarthome.com/mcp",
+      "service-desc": [
+        { "href": "https://lumasmarthome.com/.well-known/mcp/server-card.json", "type": "application/json" }
+      ],
+      "service-doc": [
+        { "href": "https://lumasmarthome.com/llms.txt", "type": "text/markdown" }
+      ]
+    },
+    {
+      "anchor": "https://lumasmarthome.com/",
+      "service-doc": [
+        { "href": "https://lumasmarthome.com/llms.txt", "type": "text/markdown" }
+      ],
+      "alternate": [
+        { "href": "https://lumasmarthome.com/sitemap.xml", "type": "application/xml" }
+      ]
+    }
+  ]
+}

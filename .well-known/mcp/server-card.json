@@ -1,0 +1,17 @@
+{
+  "name": "lumasmarthome.com/luma",
+  "title": "LUMA Smart Home",
+  "description": "Read-only MCP server for LUMA Smart Home, a Sarasota, FL residential technology studio. Lists the site's pages, returns any page as Markdown, and gives services, service areas and contact details.",
+  "version": "1.0.0",
+  "websiteUrl": "https://lumasmarthome.com/",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://lumasmarthome.com/mcp" }
+  ],
+  "capabilities": { "tools": { "listChanged": false } },
+  "authentication": { "required": false },
+  "tools": [
+    { "name": "list_pages", "description": "List the site's public pages with title, description and kind." },
+    { "name": "get_page", "description": "Return one page of the site as Markdown." },
+    { "name": "get_business_info", "description": "Name, phone, email, hours, service area and services." }
+  ]
+}

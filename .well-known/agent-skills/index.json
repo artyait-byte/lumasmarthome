@@ -1,0 +1,9 @@
+{
+  "skills": [
+    {
+      "name": "luma-smart-home",
+      "description": "Answer questions about LUMA Smart Home, the Sarasota, FL smart home installer, and route people to the right page or contact.",
+      "url": "https://lumasmarthome.com/.well-known/agent-skills/luma-smart-home/SKILL.md"
+    }
+  ]
+}

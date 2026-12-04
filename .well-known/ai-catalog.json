@@ -1,0 +1,18 @@
+{
+  "name": "LUMA Smart Home",
+  "description": "Residential technology studio in Sarasota, Florida (Sarasota & Manatee Counties): Lutron and Ketra lighting control, motorized shades, home theaters, whole-home audio, security cameras, Wi-Fi networks and permanent outdoor lighting.",
+  "url": "https://lumasmarthome.com/",
+  "contact": {
+    "telephone": "+1-941-431-4640",
+    "email": "hello@lumasmarthome.com",
+    "url": "https://lumasmarthome.com/contact"
+  },
+  "resources": [
+    { "type": "llms-txt", "url": "https://lumasmarthome.com/llms.txt", "description": "Site summary and every page with a one-line description." },
+    { "type": "sitemap", "url": "https://lumasmarthome.com/sitemap.xml" },
+    { "type": "markdown", "url": "https://lumasmarthome.com/", "description": "Every page answers in Markdown to requests with Accept: text/markdown." },
+    { "type": "mcp", "url": "https://lumasmarthome.com/mcp", "card": "https://lumasmarthome.com/.well-known/mcp/server-card.json", "description": "Read-only MCP server: pages, services, service areas, contact." },
+    { "type": "api-catalog", "url": "https://lumasmarthome.com/.well-known/api-catalog" },
+    { "type": "agent-skills", "url": "https://lumasmarthome.com/.well-known/agent-skills/index.json" }
+  ]
+}

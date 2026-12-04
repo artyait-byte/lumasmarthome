@@ -1,0 +1,79 @@
+# LUMA Smart Home
+
+> LUMA Smart Home is a residential technology studio in Sarasota, Florida, serving Sarasota & Manatee Counties. It designs, installs and supports Lutron and Ketra lighting control, motorized shades, home theaters, whole-home audio, security cameras, Wi-Fi networks and permanent outdoor lighting. Not affiliated with luma.com, Luma AI or Snap One Luma cameras.
+
+Contact: +1 (941) 431-4640 · hello@lumasmarthome.com · Mon–Sat · 9am – 6pm (Eastern). Consultations and quotes: https://lumasmarthome.com/contact
+
+Every page is also available as Markdown: send `Accept: text/markdown`. MCP server: https://lumasmarthome.com/mcp (read-only: pages, services, service areas, contact).
+
+## Services
+
+- [Smart Lighting Control | Lutron & Ketra](https://lumasmarthome.com/lighting): Decorative and architectural lighting under one control spec. Lutron RadioRA 3, Ketra, warm-dim scenes, and designer keypads for Gulf Coast homes.
+- [Motorized Window Shades | Somfy & Lutron Sivoia](https://lumasmarthome.com/shading): Motorized shades and drapery for Gulf Coast sun: solar screens, blackout, and Lutron Sivoia QS / Somfy, programmed to the hour of the day.
+- [Home Theater Design & Installation | Sarasota](https://lumasmarthome.com/theaters): Dedicated cinema rooms designed from the walls out — acoustics, sightlines, calibration, and seating for Gulf Coast residences.
+- [Home Automation | Control4, Lutron, Josh.ai | LUMA Sarasota](https://lumasmarthome.com/automation): One-press scenes that move lighting, shades, climate, audio, and security together. Open platforms — Control4, Lutron, Josh.ai — for Gulf Coast homes.
+- [Whole-Home Audio & Video | Sonos, Sonance](https://lumasmarthome.com/audio): Invisible in-ceiling, in-wall, and outdoor audio tuned to each room, with one app across every zone. Sarasota & Manatee Counties.
+- [Security Cameras & Video Surveillance Sarasota](https://lumasmarthome.com/security): Security cameras and video surveillance for homes and businesses in Sarasota & Manatee: UniFi Protect, on-site recorder, no monthly fees.
+- [Wi-Fi 6/7 & Structured Cabling | UniFi](https://lumasmarthome.com/networking): Enterprise-grade UniFi Wi-Fi and Cat6A structured cabling designed before drywall. Wired spine first, wireless where it belongs.
+- [Permanent Outdoor Lighting | Soffit LEDs](https://lumasmarthome.com/permanent-lighting): Permanent roofline lighting for Sarasota homes: a colour-matched channel under the overhangs, warm white nightly, game day and holiday presets.
+
+## Company
+
+- [Smart Home Installation Sarasota, FL](https://lumasmarthome.com/): Smart home installation in Sarasota & Manatee: Lutron lighting control, motorized shades, whole-home audio, security cameras and Wi-Fi by a local studio.
+- [For Designers & Builders | Trade Partner](https://lumasmarthome.com/designers): One low-voltage trade for lighting, shades, AV, security and networking. Trade pricing, submittals and site coordination on the Gulf Coast.
+- [Our Work | Finished Smart Home Projects](https://lumasmarthome.com/work): A selection of finished LUMA projects: the systems we installed and the equipment in each, from a Siesta Key golf room to whole-home audio and lighting.
+- [About LUMA Smart Home | Sarasota Residential Technology](https://lumasmarthome.com/about): LUMA is a Sarasota residential technology studio. Open platforms, line-item proposals, and ongoing care across Sarasota and Manatee Counties.
+- [Start a Project | Contact LUMA Smart Home | Sarasota, FL](https://lumasmarthome.com/contact): Book a consultation with LUMA Smart Home for lighting, shades, AV, security or Wi-Fi in Sarasota and Manatee Counties. Call +1 (941) 431-4640.
+- [Smart Home Budget Calculator | Gulf Coast Ranges](https://lumasmarthome.com/budget): Honest budget ranges for Gulf Coast smart homes — lighting, shades, audio, theater, security, and networking. Walk through it like we would on site.
+- [LUMA Care | Smart Home Support Plans | Sarasota, FL](https://lumasmarthome.com/support): Ongoing stewardship for the systems we installed — remote diagnostics, scene tweaks, and technicians who already know your rack. LUMA Care memberships.
+- [LUMA Smart Home Sarasota | Not luma.com or Luma AI](https://lumasmarthome.com/luma-smart-home-sarasota): LUMA Smart Home is a Sarasota, FL integrator for lighting, shades, AV, security and Wi-Fi. Not luma.com, Luma AI or Snap One Luma cameras.
+
+## Projects
+
+- [Spacious Modern | Sonos & UniFi Case Study](https://lumasmarthome.com/work/spacious-modern): A modern home with Sonos whole-home audio, UniFi networking, and WattBox managed power — calm in the rooms, organized in the rack.
+- [Urban Home | Bowers & Wilkins Case Study](https://lumasmarthome.com/work/urban-home): An urban residence built around Bowers & Wilkins, a 7.1.2 Atmos array, landscape audio, and a UniFi network.
+- [Golf Simulator Room | Siesta Key Case Study](https://lumasmarthome.com/work/golf-simulator-room): A turnkey golf simulator room on Siesta Key: Uneekor EYE XO2 launch monitor, 180-inch impact screen, 4K laser projector, acoustic panels, netting and turf.
+- [Waterfront Family Home | Sonos & UniFi Case Study](https://lumasmarthome.com/work/waterfront-family-home): A relaxed coastal home on the water with discreet Sonos in-ceiling audio, Samsung TVs, and a UniFi network behind a clean equipment rack.
+- [Huge Family House | Lighting Case Study](https://lumasmarthome.com/work/huge-family-house): A new-construction family estate with hidden cove LEDs, layered Lutron RadioRA 3 scenes, and designer keypads in every room.
+- [Modern Residence | Five-Zone AV Case Study](https://lumasmarthome.com/work/modern-residence): Five independent AV zones in a hillside home — entertainment room, living room, and three outdoor patios — unified under one control layer.
+- [Big Modern House | Whole-Home Integration Case Study](https://lumasmarthome.com/work/big-modern-house): 16 audio zones, 6 video zones, a Dolby Atmos theater, and 80+ speakers from a single processor — documented for long-term ownership.
+
+## Service areas
+
+- [Service Areas | Sarasota & Manatee](https://lumasmarthome.com/service-areas): LUMA Smart Home serves Sarasota and Manatee Counties: Sarasota, Bradenton, Lakewood Ranch, Venice, Siesta Key, Longboat Key, Anna Maria Island and Palmetto.
+- [Sarasota Smart Home Projects by Neighborhood](https://lumasmarthome.com/service-areas/sarasota): LUMA Smart Home designs and installs lighting control, motorized shades, audio, security and Wi-Fi for Sarasota homes. Local studio, not luma.com.
+- [Smart Home Installation Bradenton FL](https://lumasmarthome.com/service-areas/bradenton): Lighting, motorized shades, UniFi cameras, and whole-home audio for Bradenton, Palmetto, and Anna Maria. LUMA Smart Home serves Manatee County from Sarasota.
+- [Lakewood Ranch Smart Home Installer](https://lumasmarthome.com/service-areas/lakewood-ranch): LUMA specs lighting control, structured cabling, and motorized shades for Lakewood Ranch new construction and remodels — Manatee and Sarasota sides.
+- [Venice FL Smart Home Installer](https://lumasmarthome.com/service-areas/venice): Lutron lighting, motorized shades, and UniFi networking for Venice, Casey Key, and south Sarasota County homes. Designed for gulf sun and older electrical.
+- [Siesta Key Smart Home & Motorized Shades](https://lumasmarthome.com/service-areas/siesta-key): Motorized shades, lighting control, and lock-and-leave cameras for Siesta Key condos and single-family homes. Salt-aware specs, HOA-friendly cameras.
+- [Longboat Key Smart Home Installer](https://lumasmarthome.com/service-areas/longboat-key): Lighting, shades, cameras, and Wi-Fi for Longboat Key residences. Designed for salt air, gulf glare, and seasonal occupancy.
+- [Anna Maria Island Smart Home Installer](https://lumasmarthome.com/service-areas/anna-maria-island): Lighting control, motorized shades, cameras and Wi-Fi for Anna Maria, Holmes Beach and Bradenton Beach homes, built for salt air and owners away.
+- [Palmetto FL Smart Home Installer | Manatee County](https://lumasmarthome.com/service-areas/palmetto): Lighting control, motorized shades, cameras, and Wi-Fi for Palmetto, Snead Island, and Terra Ceia homes, from the LUMA studio in Sarasota.
+- [Lutron Installer Sarasota FL | Ketra & RadioRA 3](https://lumasmarthome.com/service-areas/sarasota/lighting): Sarasota Lutron installer for RadioRA 3, HomeWorks, and Ketra. Decorative and architectural lighting under one spec — gulf-hour scenes, not a wall of dimmers.
+- [Motorized Shades Sarasota FL | Lutron Sivoia & Somfy](https://lumasmarthome.com/service-areas/sarasota/shading): Motorized window treatments for Sarasota gulf glare: solar screens, blackout, Lutron Sivoia QS and Somfy, programmed to the hour of the day.
+- [Home Theater Installation Sarasota FL](https://lumasmarthome.com/service-areas/sarasota/theaters): Dedicated cinema rooms and media suites in Sarasota — acoustics, sightlines, calibration, and seating. Designed from the walls out, not a TV on a console.
+- [Whole-Home Audio Sarasota FL | Sonos & Sonance](https://lumasmarthome.com/service-areas/sarasota/audio): Invisible in-ceiling and lanai audio for Sarasota homes. One app, every zone, tuned to each room — not a Bluetooth speaker on the counter.
+- [Security Camera Installation Sarasota FL | UniFi](https://lumasmarthome.com/service-areas/sarasota/security): Security camera installation in Sarasota, FL: wired UniFi cameras for homes and businesses, recorded on site with no monthly fee. From $2,500 + tax.
+- [Wi-Fi 6/7 & Cabling Sarasota FL | UniFi](https://lumasmarthome.com/service-areas/sarasota/networking): Enterprise UniFi Wi-Fi and Cat6A structured cabling for Sarasota homes. Wired spine first — the layer every other smart-home system sits on.
+- [Home Automation Sarasota FL | Control4, Lutron](https://lumasmarthome.com/service-areas/sarasota/automation): Sarasota home automation that unifies lighting, shades, climate, audio, and security on open platforms — Control4, Lutron, Josh.ai — not a dealer lock.
+- [Lutron Lighting Installer Bradenton FL](https://lumasmarthome.com/service-areas/bradenton/lighting): Lutron RadioRA 3 and lighting scenes for Bradenton and Manatee County homes — lanai, landscape, and the rooms you actually use.
+- [Home Security Cameras Bradenton FL | UniFi Protect](https://lumasmarthome.com/service-areas/bradenton/security): On-premise UniFi cameras for Bradenton, Palmetto, and Anna Maria — no monthly cloud. Placed for lots, docks, and lock-and-leave.
+- [Motorized Shades Longboat Key FL | Lanai Screens](https://lumasmarthome.com/service-areas/longboat-key/shading): Motorized interior shades, blackout and exterior lanai screens for Longboat Key homes and condos. Salt-rated motors, Lutron Sivoia and Somfy, HOA-ready.
+- [Motorized Shades Siesta Key FL | Blinds & Screens](https://lumasmarthome.com/service-areas/siesta-key/shading): Motorized shades, blinds and exterior lanai screens for Siesta Key homes, condos and rentals. Lutron Sivoia and Somfy with salt-rated hardware.
+- [Office & Business Security Camera Systems Sarasota FL](https://lumasmarthome.com/service-areas/sarasota/business-security): Office and business security camera systems in Sarasota, FL: UniFi cameras, an on-site recorder and manager logins, no per-camera fees. From $4,200 + tax.
+- [Commercial Security Cameras Bradenton FL | UniFi](https://lumasmarthome.com/service-areas/bradenton/business-security): Commercial security cameras for Bradenton, Lakewood Ranch and Palmetto businesses. UniFi Protect, wired 4K cameras, on-site recorder, no monthly fees.
+- [Retail Store Security Cameras Sarasota FL | UniFi](https://lumasmarthome.com/service-areas/sarasota/retail-security-cameras): Security cameras for Sarasota retail stores and boutiques: register, entrance, sales floor, stock room. UniFi Protect, on-site recording, no monthly fees.
+- [Restaurant Security Cameras Sarasota FL | UniFi](https://lumasmarthome.com/service-areas/sarasota/restaurant-security-cameras): Security camera systems for Sarasota restaurants and bars: entrance, bar, POS, kitchen line, back door and deliveries. UniFi Protect, no monthly fees.
+- [Warehouse Security Cameras Sarasota FL | UniFi](https://lumasmarthome.com/service-areas/sarasota/warehouse-security-cameras): Warehouse and yard security camera systems in Sarasota and Manatee: dock doors, aisles, yard, gate and plates. UniFi Protect 4K cameras, on-site recorder.
+- [HOA & Condo Security Cameras Sarasota FL | UniFi](https://lumasmarthome.com/service-areas/sarasota/hoa-security-cameras): Security cameras for Sarasota HOAs and condo associations: gates, pools, mail rooms, garages and clubhouses. UniFi Protect with on-site recording, no fees.
+
+## Journal
+
+- [Journal | Smart Home Sarasota Notes](https://lumasmarthome.com/journal): Practical writing from LUMA Smart Home: smart home Sarasota, Lutron, motorized shades, theaters, and how we differ from luma.com and other Lumas.
+- [What a Gulf Coast Smart Home Actually Needs | LUMA Journal](https://lumasmarthome.com/journal/smart-home-sarasota): A practical definition of a smart home on Florida’s Gulf Coast: sun, salt, seasonal occupancy, and systems you still own. From LUMA in Sarasota.
+- [Lutron in Sarasota: RadioRA 3 vs HomeWorks | LUMA Journal](https://lumasmarthome.com/journal/lutron-installer-sarasota): When RadioRA 3 is enough, when Sarasota homes need HomeWorks or Ketra, and what a Lutron installer should put on the proposal. LUMA Smart Home.
+- [Motorized shades for Gulf Coast sun | LUMA Journal](https://lumasmarthome.com/journal/motorized-shades-gulf-coast): Why Sarasota and Manatee west glass needs layered motorized shades — solar screen, blackout, Sivoia or Somfy — not one fabric and a remote in a drawer.
+- [Sarasota Home Theater: Cinema Room vs Media Suite](https://lumasmarthome.com/journal/home-theater-sarasota): How to decide between a dedicated cinema and a media suite in a Sarasota house — acoustics, CBS, tile, and calibration. LUMA Smart Home.
+- [LUMA Smart Home is not luma.com, Luma AI, or Luma cameras](https://lumasmarthome.com/journal/luma-smart-home-not-luma-com): LUMA Smart Home is a Sarasota, Florida residential technology studio. We are not luma.com (events), not Luma AI / Luma Labs, and not Snap One Luma cameras.
+- [Home cameras without a monthly cloud | LUMA Journal](https://lumasmarthome.com/journal/home-cameras-without-monthly-fees): Why LUMA specs UniFi Protect instead of doorbell brands that charge a monthly fee for your own driveway. On-premise recorder, no required cloud.
+- [Smart Home Hurricane Preparation in Florida](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida): Getting a Florida smart home ready for hurricane season: backup power for the rack, shades and shutters, cameras and sensors you can check from away.
