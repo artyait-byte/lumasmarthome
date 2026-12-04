@@ -1026,6 +1026,9 @@ button{cursor:pointer;border:none;background:none;font:inherit;color:inherit}
   object-fit:cover;border-radius:var(--fx-radius);
   box-shadow:0 10px 15px -3px rgba(20,19,30,.1),0 4px 6px -4px rgba(20,19,30,.1)}
 .fx-row-copy .fx-d3{margin-bottom:12px}
+.fx-case-video{display:flex;justify-content:center}
+.fx-case-video video{display:block;height:clamp(480px,70vh,760px);max-width:100%;aspect-ratio:464/848;border-radius:var(--fx-radius);background:#0b0b10;box-shadow:0 10px 15px -3px rgba(20,19,30,.1),0 4px 6px -4px rgba(20,19,30,.1)}
+.fx-row-media--portrait video{width:auto;max-width:100%;height:clamp(480px,44vw,680px);aspect-ratio:464/848;margin:0 auto;background:#0b0b10}
 
 /* colour panel — their navy slot, our gulf teal */
 .fx-panel{background:var(--teal);border-radius:var(--fx-radius);padding:32px;color:#FCFAF6}
