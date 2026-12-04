@@ -48,6 +48,12 @@ Front roofline, lanai, dock and the garage side each on their own run, so the po
 
 Sunset-on, midnight-off, a schedule for the season and a preset for the date. The lights remember the plan; you stop thinking about them.
 
+## A finished roofline, day to switch-on.
+
+Our installer's own phone footage from a recent job: the house in daylight, the Wi-Fi under-eave kits on site, the first switch-on at dusk.
+
+Then the same roofline run through its colours from the app, and the red-and-green December setting. No renders: this is the house as the street sees it.
+
 ## Invisible by day, bright by night.
 
 The channel is colour-matched to your fascia or soffit before it is ordered. From the street in daylight it reads as trim; from the street at night it reads as the house.

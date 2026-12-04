@@ -182,6 +182,16 @@ window.LUMA_SEO = {
       "service": null,
       "h1": "Urban Home"
     },
+    "case-permanent": {
+      "id": "case-permanent",
+      "path": "/work/color-changing-roofline",
+      "title": "Color-Changing Roofline | Permanent Lighting Case Study | LUMA",
+      "description": "Permanent colour-changing lights under the eaves of a two-story home: Wi-Fi control from a phone, schedules, and a red-and-green December preset. With video.",
+      "kind": "case",
+      "city": null,
+      "service": null,
+      "h1": "Color-Changing Roofline"
+    },
     "case-golf": {
       "id": "case-golf",
       "path": "/work/golf-simulator-room",

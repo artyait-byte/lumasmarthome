@@ -1,7 +1,7 @@
 const {useState, useEffect, useRef} = React;
 
 /* ─── PATH ROUTING (crawlable URLs, not ?p=) ─── */
-const ROUTE_KEYS = new Set(['home','shading','theaters','automation','audio','security','networking','lighting','permanent-lighting','landscape-lighting','designers','contact','budget-calculator','work','about','support','case-modern','case-bighouse','case-spacious','case-urban','case-family','case-waterfront','case-golf']);
+const ROUTE_KEYS = new Set(['home','shading','theaters','automation','audio','security','networking','lighting','permanent-lighting','landscape-lighting','designers','contact','budget-calculator','work','about','support','case-modern','case-bighouse','case-spacious','case-urban','case-family','case-waterfront','case-golf','case-permanent']);
 
 function knownPages(){
   const keys = new Set(ROUTE_KEYS);
@@ -259,6 +259,13 @@ const PHOTOS = {
 
   /* ── Case study: Golf Simulator Room (Uneekor EYE XO2 · turnkey room) ── */
   caseGfHero:         lu('/assets/photos/cases/golf-simulator-room/web-hero.jpg'),
+  casePrHero:         lu('/assets/photos/cases/permanent-roofline/web-hero.jpg'),
+  casePrDay:          lu('/assets/photos/cases/permanent-roofline/web-day.jpg'),
+  casePrKits:         lu('/assets/photos/cases/permanent-roofline/web-kits.jpg'),
+  casePrPurple:       lu('/assets/photos/cases/permanent-roofline/web-purple.jpg'),
+  casePrTeal:         lu('/assets/photos/cases/permanent-roofline/web-teal.jpg'),
+  casePrRed:          lu('/assets/photos/cases/permanent-roofline/web-red.jpg'),
+  casePrDecember:     lu('/assets/photos/cases/permanent-roofline/web-december.jpg'),
   caseGfRoom:         lu('/assets/photos/cases/golf-simulator-room/web-room.jpg'),
   caseGfEnclosure:    lu('/assets/photos/cases/golf-simulator-room/web-enclosure.jpg'),
   caseGfScreen:       lu('/assets/photos/cases/golf-simulator-room/web-screen.jpg'),
@@ -496,9 +503,12 @@ function ServiceCard({id, name, height=240}) {
    ═══════════════════════════════════════════════════════════════════════════ */
 
 
-/* The seven real projects, taken verbatim from their case pages. Nothing on
+/* The eight real projects, taken verbatim from their case pages. Nothing on
    the site may describe a project that is not in this list. */
 const LUMA_CASES = {
+  'case-permanent': {title:'Color-Changing Roofline', place:'', photo:PHOTOS.casePrHero,
+    scope:'Permanent under-eave lighting · Wi-Fi colour control · holiday presets',
+    lede:'A two-story home with permanent colour-changing lights under every front eave: warm white most nights, any colour from the app, and a red-and-green setting for December.'},
   'case-golf':     {title:'Golf Simulator Room', place:'Siesta Key', photo:PHOTOS.caseGfHero,
     scope:'Uneekor EYE XO2 · 180-inch impact screen · turnkey room build',
     lede:'A bare ground-floor room turned into a turnkey golf studio: a tour-grade Uneekor launch monitor, a 15-foot impact screen, acoustic walls, safety netting and two-layer turf.'},
@@ -1539,7 +1549,7 @@ function AutomationPage({navigate}) {
   />;
 }
 /* ─── SHARED VALUE-PROP / WHY / WORK BLOCKS ─── */
-function ServicePageShell({hero, valueProp, why, projects, credentials, ctaCopy, formName, installGrid, navigate, intro, values, panels, pair, faq, ctaTitle, ctaBody, scenes, cases, diagram, aside, packages, quote}) {
+function ServicePageShell({hero, valueProp, why, projects, credentials, ctaCopy, formName, installGrid, navigate, intro, values, panels, pair, faq, ctaTitle, ctaBody, scenes, cases, diagram, aside, packages, quote, reel}) {
   /* The reference's inner page, section for section: a short hero, one
      centred paragraph with a bold lead, a "what it does for you" grid (copy
      in five columns, four icon items in seven), a row of photo cards, and
@@ -1637,6 +1647,23 @@ function ServicePageShell({hero, valueProp, why, projects, credentials, ctaCopy,
       )}
 
       {/* 3b. day / night pair — only pages that have one */}
+      {/* a finished job on film — copy left, the portrait reel right */}
+      {reel && (
+        <section className="fx-band--plain fx-py-lg">
+          <div className="fx-wide">
+            <div className="fx-row">
+              <div className="fx-row-copy">
+                <h2 className="fx-d3" dangerouslySetInnerHTML={{__html: reel.h2}}/>
+                <div className="fx-lede">{reel.body.map((t,i) => <p key={i}>{t}</p>)}</div>
+              </div>
+              <div className="fx-row-media fx-row-media--portrait">
+                <LazyVideo poster={reel.poster} base={reel.base} label={reel.label}/>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
       {pair && (
         <section className="fx-band--plain fx-py-md">
           <div className="fx-wide">
@@ -2393,6 +2420,15 @@ function PermanentLightingPage({navigate}) {
         {title:'Set it and forget it', show:['day','off','all'],
          desc:'Sunset-on, midnight-off, a schedule for the season and a preset for the date. The lights remember the plan; you stop thinking about them.'},
       ]
+    }}
+    reel={{
+      h2:'A finished roofline, <em>day to switch-on.</em>',
+      body:[
+        'Our installer\'s own phone footage from a recent job: the house in daylight, the Wi-Fi under-eave kits on site, the first switch-on at dusk.',
+        'Then the same roofline run through its colours from the app, and the red-and-green December setting. No renders: this is the house as the street sees it.',
+      ],
+      poster:'/assets/video/permanent-reel-poster.jpg', base:'/assets/video/permanent-reel',
+      label:'A two-story home before and after permanent under-eave lighting, cycling through colours at night',
     }}
     pair={{
       h2:'Invisible by day, <em>bright by night.</em>',
@@ -3424,7 +3460,7 @@ function ServiceSupportPage({navigate}) {
 /* ─── WORK ───
    The reference's /work: a short navy band, the newest project as a raised
    card, the rest in a grid. Only LUMA_CASES. */
-const WORK_ORDER = ['case-golf','case-waterfront','case-urban','case-family','case-spacious','case-modern','case-bighouse'];
+const WORK_ORDER = ['case-permanent','case-golf','case-waterfront','case-urban','case-family','case-spacious','case-modern','case-bighouse'];
 
 function CasesPage({navigate}) {
   const [lead, ...rest] = WORK_ORDER;
@@ -3588,6 +3624,28 @@ function BudgetCalculatorPage({navigate}) {
    had. Most are portrait phone shots, so the band is a filmstrip of one
    height and each frame keeps its own shape instead of being cropped. */
 const CASE_DETAIL = {
+  'case-permanent': {
+    lede:'A new two-story home with nothing on the roofline. We installed permanent colour-changing lights under the front eaves, on both storeys and over the garage, all on one Wi-Fi controller the owners run from their phone.',
+    video:{base:'/assets/video/permanent-reel', poster:'/assets/video/permanent-reel-poster.jpg',
+      label:'The house by day, the light kits on site, the first switch-on and the colour presets at night'},
+    about:[
+      'The house came to us with a bare roofline. We mounted the under-eave light kits along the front eaves of both storeys and the garage, and set them up on one Wi-Fi controller.',
+      'The owners pick a colour or a scene from the app, set a schedule, and switch to a red-and-green December look for the holidays. Nothing goes up in November and nothing comes down in January. The video and photos are our installer\'s own phone footage from the evening we handed it over.',
+    ],
+    rooms:[
+      {room:'Roofline',   gear:'Permanent under-eave lights · Front eaves, both storeys · Garage eave'},
+      {room:'Control',    gear:'Wi-Fi controller · Phone app · Schedules'},
+      {room:'Presets',    gear:'Full colour range · Red and green for December'},
+    ],
+    photos:[
+      {src:PHOTOS.casePrDay, alt:'The two-story home by day, before the lights went on'},
+      {src:PHOTOS.casePrKits, alt:'Wi-Fi colour-changing under-eave light kits on site'},
+      {src:PHOTOS.casePrPurple, alt:'The roofline lit purple at night'},
+      {src:PHOTOS.casePrTeal, alt:'The roofline lit green at night'},
+      {src:PHOTOS.casePrRed, alt:'The roofline lit red at night'},
+      {src:PHOTOS.casePrDecember, alt:'The red-and-green December setting'},
+    ],
+  },
   'case-golf': {
     lede:'A bare ground-floor room in a Siesta Key waterfront home, turned into a turnkey golf studio. We built the room, installed the simulator and calibrated it, so the owner walks in, tees up and plays.',
     about:[
@@ -3776,6 +3834,14 @@ function FxCasePage({id, navigate}){
           </div>
         </div>
       </article>
+
+      {d.video && (
+        <section className="fx-band--plain fx-py-md">
+          <div className="fx-wide fx-case-video">
+            <LazyVideo poster={d.video.poster} base={d.video.base} label={d.video.label}/>
+          </div>
+        </section>
+      )}
 
       <FxGallery photos={d.photos}/>
 
@@ -5279,6 +5345,7 @@ function App() {
     'case-family':   <FxCasePage id="case-family" navigate={navigate}/>,
     'case-waterfront': <FxCasePage id="case-waterfront" navigate={navigate}/>,
     'case-golf':     <FxCasePage id="case-golf" navigate={navigate}/>,
+    'case-permanent': <FxCasePage id="case-permanent" navigate={navigate}/>,
     'case-modern':   <FxCasePage id="case-modern" navigate={navigate}/>,
     'case-bighouse': <FxCasePage id="case-bighouse" navigate={navigate}/>,
     about:     <AboutPage navigate={navigate}/>,
