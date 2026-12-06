@@ -38,6 +38,30 @@ Twelve months of service bundled. Quarterly check-ins. Quiet system updates.
 
 Technology should disappear into the day. The best system is the one you stop noticing.
 
+Certified installation
+
+## Installed and programmed by a certified team.
+
+Every system is installed and programmed by our installation team, which holds the industry and manufacturer certifications below. Certificates are available on request.
+
+CEDIA
+
+**CEDIA Certified IST**
+
+Integrated Systems Technician: a proctored exam covering pre-wire, trim-out, racks, networks, audio and video, control, lighting and testing. Renewed every three years, accredited by ANAB to ISO/IEC 17024.
+
+**Lutron Certified**
+
+Lutron lighting control and motorized shades: designed, installed and programmed, with scenes for morning, movie night and away.
+
+**RTI Certified**
+
+RTI processors, remotes and touch panels programmed around the house: one control for TV, music, lights and climate.
+
+**Savant Certified**
+
+Savant whole-home automation: lighting, climate, audio, video, shades and security in one app, with scenes you can adjust yourself.
+
 What we believe
 
 ## The best smart home is the one you stop noticing.
