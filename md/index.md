@@ -20,6 +20,15 @@ Cameras only? We also take on [security camera installation in Sarasota](https:/
 
 ![Waterfront house on Sarasota Bay at dusk, pool lit beside the lanai doors](https://lumasmarthome.com/assets/photos/reel/sarasota-bay-house.webp?v=21) ![Dining room with warm-dimmed pendants and cove light, lanai and palms beyond the glass](https://lumasmarthome.com/assets/photos/reel/lighting-scene.webp?v=21) ![Dedicated home theater with a projection screen and rows of white recliners](https://lumasmarthome.com/assets/photos/reel/hero-theater.webp?v=21) ![Two-storey Florida home at twilight with warm permanent roofline and facade lighting](https://lumasmarthome.com/assets/photos/reel/permanent-warm.webp?v=21) ![Interior designer finish samples: wood, fabric and drawings on a table by the window](https://lumasmarthome.com/assets/photos/reel/hero-designers-new.webp?v=21) ![Living room with motorized roller shades half down over a turquoise Gulf view](https://lumasmarthome.com/assets/photos/reel/hero-shading.webp?v=21) ![Bedroom at night with blackout shades closed and low bedside lighting](https://lumasmarthome.com/assets/photos/reel/reel-bedroom.webp?v=21) ![Bayfront home at night with pool, landscape lighting and reflections on the canal](https://lumasmarthome.com/assets/photos/reel/work-bayfront.webp?v=21) ![Mediterranean-style family home at sunset with lit windows and entry](https://lumasmarthome.com/assets/photos/reel/work-family.webp?v=21) ![Wall-mounted touch panel controlling lights and shades in a hallway](https://lumasmarthome.com/assets/photos/reel/hero-automation.webp?v=21)
 
+Certified installation team
+
+- CEDIA CEDIA Certified IST
+- Lutron Certified
+- RTI Certified
+- Savant Certified
+
+[About our certifications →](https://lumasmarthome.com/about#certifications)
+
 ## Two ways we work
 
 Directly with owners on their own house, or behind an architect, designer or builder on a project already in drawings.

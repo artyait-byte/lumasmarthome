@@ -2480,3 +2480,12 @@ details.pq-bom li b{color:#fff;font-weight:500;white-space:nowrap}
 .fx-cert-link:hover{text-decoration:underline}
 @media (max-width:1023px){.fx-certs{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:599px){.fx-certs{grid-template-columns:1fr}.fx-certs-band{padding-bottom:64px}}
+
+/* ── Certifications strip (Home) ──────────────────────────────────────── */
+.fx-certstrip-band{padding:40px 0;border-top:1px solid var(--cream2);border-bottom:1px solid var(--cream2)}
+.fx-certstrip{display:flex;flex-direction:column;align-items:center;text-align:center}
+.fx-certstrip-list{list-style:none;margin:8px 0 4px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:20px 48px}
+.fx-certstrip-list li{display:flex;flex-direction:column;align-items:center;gap:10px;font-size:15px;font-weight:500;color:var(--dark)}
+.fx-certstrip-list .fx-cert-mark{height:34px;margin:0}
+.fx-certstrip-list .fx-cert-word{font-size:24px}
+@media (max-width:599px){.fx-certstrip-list{display:grid;grid-template-columns:1fr 1fr;gap:24px 16px}}
