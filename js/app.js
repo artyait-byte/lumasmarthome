@@ -3292,13 +3292,12 @@ const ABOUT_FAQ = [
    a:'Service is part of the job: remote tuning, measured updates, and a technician who already knows the house. LUMA Care plans are on the Customer Support page.'},
 ];
 
-/* Certifications of our long-term installation partner, SmartNova AV
-   (SmartNova Solutions LLC, Tampa Bay). Shown as theirs, by agreement with
-   them; LUMA itself holds none of these. Source: smartnovaav.com/certifications */
+/* Certifications held by the installation team that does LUMA installs
+   (permanent subcontractor, by agreement). Worded as the team's credentials,
+   not as LUMA company dealer status. Proof shown to clients on request. */
 const PARTNER_CERTS = [
   {logo:null, title:'CEDIA Certified IST',
-   desc:'Integrated Systems Technician: a proctored exam covering pre-wire, trim-out, racks, networks, audio and video, control, lighting and testing. Renewed every three years, accredited by ANAB to ISO/IEC 17024.',
-   link:'https://www.credential.net/9620dcbe-7105-4be5-8040-e4ed1ecbed5b', linkLabel:'Verify the credential'},
+   desc:'Integrated Systems Technician: a proctored exam covering pre-wire, trim-out, racks, networks, audio and video, control, lighting and testing. Renewed every three years, accredited by ANAB to ISO/IEC 17024.'},
   {logo:['lutron','svg',6.53], title:'Lutron Certified',
    desc:'Lutron lighting control and motorized shades: designed, installed and programmed, with scenes for morning, movie night and away.'},
   {logo:['rti','png',3.19], title:'RTI Certified',
@@ -3313,7 +3312,7 @@ function PartnerCerts() {
       <div className="fx-wide">
         <p className="fx-cert-kicker">Certified installation</p>
         <h2 id="certs-h" className="fx-d3">Installed and programmed by a certified team.</h2>
-        <p className="fx-certs-lead">We install and program together with SmartNova AV, our long-term installation partner in Tampa Bay. Their team holds the industry and manufacturer certifications below.</p>
+        <p className="fx-certs-lead">Every system is installed and programmed by our installation team, which holds the industry and manufacturer certifications below. Certificates are available on request.</p>
         <div className="fx-certs">
           {PARTNER_CERTS.map(c => {
             let mark = <span className="fx-cert-word">CEDIA</span>;

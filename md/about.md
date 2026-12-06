@@ -42,15 +42,13 @@ Certified installation
 
 ## Installed and programmed by a certified team.
 
-We install and program together with SmartNova AV, our long-term installation partner in Tampa Bay. Their team holds the industry and manufacturer certifications below.
+Every system is installed and programmed by our installation team, which holds the industry and manufacturer certifications below. Certificates are available on request.
 
 CEDIA
 
 **CEDIA Certified IST**
 
 Integrated Systems Technician: a proctored exam covering pre-wire, trim-out, racks, networks, audio and video, control, lighting and testing. Renewed every three years, accredited by ANAB to ISO/IEC 17024.
-
-[Verify the credential →](https://www.credential.net/9620dcbe-7105-4be5-8040-e4ed1ecbed5b)
 
 **Lutron Certified**
 
