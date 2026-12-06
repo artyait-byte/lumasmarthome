@@ -3292,6 +3292,51 @@ const ABOUT_FAQ = [
    a:'Service is part of the job: remote tuning, measured updates, and a technician who already knows the house. LUMA Care plans are on the Customer Support page.'},
 ];
 
+/* Certifications of our long-term installation partner, SmartNova AV
+   (SmartNova Solutions LLC, Tampa Bay). Shown as theirs, by agreement with
+   them; LUMA itself holds none of these. Source: smartnovaav.com/certifications */
+const PARTNER_CERTS = [
+  {logo:null, title:'CEDIA Certified IST',
+   desc:'Integrated Systems Technician: a proctored exam covering pre-wire, trim-out, racks, networks, audio and video, control, lighting and testing. Renewed every three years, accredited by ANAB to ISO/IEC 17024.',
+   link:'https://www.credential.net/9620dcbe-7105-4be5-8040-e4ed1ecbed5b', linkLabel:'Verify the credential'},
+  {logo:['lutron','svg',6.53], title:'Lutron Certified',
+   desc:'Lutron lighting control and motorized shades: designed, installed and programmed, with scenes for morning, movie night and away.'},
+  {logo:['rti','png',3.19], title:'RTI Certified',
+   desc:'RTI processors, remotes and touch panels programmed around the house: one control for TV, music, lights and climate.'},
+  {logo:['savant','svg',6.58], title:'Savant Certified',
+   desc:'Savant whole-home automation: lighting, climate, audio, video, shades and security in one app, with scenes you can adjust yourself.'},
+];
+
+function PartnerCerts() {
+  return (
+    <section className="fx-band--plain fx-certs-band" id="certifications" aria-labelledby="certs-h">
+      <div className="fx-wide">
+        <p className="fx-cert-kicker">Certified installation</p>
+        <h2 id="certs-h" className="fx-d3">Installed and programmed by a certified team.</h2>
+        <p className="fx-certs-lead">We install and program together with SmartNova AV, our long-term installation partner in Tampa Bay. Their team holds the industry and manufacturer certifications below.</p>
+        <div className="fx-certs">
+          {PARTNER_CERTS.map(c => {
+            let mark = <span className="fx-cert-word">CEDIA</span>;
+            if (c.logo) {
+              const [slug, ext, ratio] = c.logo, h = Math.min(32, 150 / ratio);
+              mark = <img src={lu('/assets/brands/'+slug+'.'+ext)} alt="" loading="lazy" decoding="async"
+                          style={{width:Math.round(h*ratio), height:Math.round(h)}}/>;
+            }
+            return (
+              <div key={c.title} className="fx-cert">
+                <div className="fx-cert-mark" aria-hidden="true">{mark}</div>
+                <strong>{c.title}</strong>
+                <p>{c.desc}</p>
+                {c.link && <a href={c.link} target="_blank" rel="noopener noreferrer" className="fx-cert-link">{c.linkLabel} →</a>}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function AboutPage({navigate}) {
   return (
     <div className="page">
@@ -3332,6 +3377,8 @@ function AboutPage({navigate}) {
           ]}/>
         </div>
       </section>
+
+      <PartnerCerts/>
 
       <FxCallout kicker="What we believe" h2="The best smart home is the one you stop noticing."
         body="The windows are already where they should be. The music is already at dinner volume. The sun is still doing the work."

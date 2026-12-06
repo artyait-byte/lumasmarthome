@@ -38,6 +38,32 @@ Twelve months of service bundled. Quarterly check-ins. Quiet system updates.
 
 Technology should disappear into the day. The best system is the one you stop noticing.
 
+Certified installation
+
+## Installed and programmed by a certified team.
+
+We install and program together with SmartNova AV, our long-term installation partner in Tampa Bay. Their team holds the industry and manufacturer certifications below.
+
+CEDIA
+
+**CEDIA Certified IST**
+
+Integrated Systems Technician: a proctored exam covering pre-wire, trim-out, racks, networks, audio and video, control, lighting and testing. Renewed every three years, accredited by ANAB to ISO/IEC 17024.
+
+[Verify the credential →](https://www.credential.net/9620dcbe-7105-4be5-8040-e4ed1ecbed5b)
+
+**Lutron Certified**
+
+Lutron lighting control and motorized shades: designed, installed and programmed, with scenes for morning, movie night and away.
+
+**RTI Certified**
+
+RTI processors, remotes and touch panels programmed around the house: one control for TV, music, lights and climate.
+
+**Savant Certified**
+
+Savant whole-home automation: lighting, climate, audio, video, shades and security in one app, with scenes you can adjust yourself.
+
 What we believe
 
 ## The best smart home is the one you stop noticing.
