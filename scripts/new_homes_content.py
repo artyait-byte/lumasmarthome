@@ -27,9 +27,12 @@ AREA = {
     "region": True,
     "map_query": "Skye Ranch, Sarasota, Florida",
     # no geotagged photo of this area yet: the hero reuses the Lakewood Ranch
-    # place photo; the card shows a new two-story home we lit
+    # place photo. The house photo is a real Lake Club (Lakewood Ranch) home
+    # our crew lit in 2026, house number blurred. It shows seasonal lights,
+    # so it is never captioned as permanent lighting.
     "place": "lakewood-ranch",
-    "home_photo": "/assets/photos/cases/permanent-roofline/web-day.jpg",
+    "home_photo": "/assets/photos/projects/lakewood-ranch-roofline-palms.jpg",
+    "home_alt": "A Lakewood Ranch home we lit: roofline and two wrapped royal palms at dusk",
     "tagline": "Hawkstone, Skye Ranch, the Fruitville corridor and the new Lakewood Ranch villages.",
     "h1": "Smart home and lighting for new homes east of I-75",
     "title": "New Home Smart Lighting East of I-75, Sarasota | LUMA",
@@ -46,7 +49,7 @@ AREA = {
         "Windward and SkySail on the Fruitville Road corridor",
         "Lakewood Ranch villages such as Waterside, Lake Club, Star Farms and Azario",
     ],
-    "image": "/assets/photos/cases/permanent-roofline/web-hero.jpg",
+    "image": "/assets/photos/projects/lakewood-ranch-roofline-palms.jpg",
     "services": [],
     "sections": [
         {

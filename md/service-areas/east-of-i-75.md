@@ -16,7 +16,7 @@ We work in these communities as one trade: LED lighting in tray ceilings, kitche
 
 If the house already has its ceilings, start with [LED cove and tray-ceiling lighting](https://lumasmarthome.com/service-areas/east-of-i-75/lighting). If it is still being framed, read [what to wire before drywall](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota) first.
 
-![A new two-story home we lit](https://lumasmarthome.com/assets/photos/cases/permanent-roofline/web-day.webp?v=21)
+![A Lakewood Ranch home we lit: roofline and two wrapped royal palms at dusk](https://lumasmarthome.com/assets/photos/projects/lakewood-ranch-roofline-palms.webp?v=21)
 
 ## Just closed on a new home? What to do first
 

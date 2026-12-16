@@ -4040,7 +4040,7 @@ function ServiceAreasHub({navigate}){
           <div className="fx-panels fx-panels--static fx-panels--places">
             {Object.keys(cities).map(id => { const c = cities[id]; return (
               <NavLink key={id} page={cityPageId(id)} navigate={navigate} className="fx-panel-card">
-                <span className="fx-panel-img"><img src={cityHomePhoto(id, c)} alt={c.region ? 'A new home ' + cityWhere(c).slice(10) : 'A typical ' + c.name + ' house'} loading="lazy" decoding="async"/></span>
+                <span className="fx-panel-img"><img src={cityHomePhoto(id, c)} alt={c.home_alt || ('A typical ' + c.name + ' house')} loading="lazy" decoding="async"/></span>
                 <span className="fx-panel-body">
                   <small className="fx-panel-kicker">{c.county}</small>
                   <h3>{c.name}</h3>
@@ -4081,7 +4081,7 @@ function CityHubPage({cityId, navigate}){
               </div>
             </div>
             <div className="fx-row-media">
-              <img src={cityHomePhoto(cityId, city)} alt={city.region ? 'A new two-story home we lit' : 'A typical ' + city.name + ' house'} loading="lazy" decoding="async"/>
+              <img src={cityHomePhoto(cityId, city)} alt={city.home_alt || ('A typical ' + city.name + ' house')} loading="lazy" decoding="async"/>
             </div>
           </div>
         </div>
