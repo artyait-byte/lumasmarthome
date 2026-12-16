@@ -137,7 +137,7 @@ Send the plans or a quick note about the project, and we will come back with a s
 
 Keep reading
 
-[Start a project](https://lumasmarthome.com/contact)[Our work](https://lumasmarthome.com/work)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)
+[Smart home pre-wire for a new build](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)[Start a project](https://lumasmarthome.com/contact)[Our work](https://lumasmarthome.com/work)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)
 
 ---
 

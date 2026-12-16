@@ -1,0 +1,227 @@
+"""New-home communities east of I-75: one area hub, one lighting page, two articles.
+
+Who this is for: owners who just closed on (or are building) a new home in
+Hawkstone, Skye Ranch, Grand Park, Windward, SkySail or the newer Lakewood
+Ranch villages. Their first questions are tray-ceiling and kitchen lighting,
+Lutron with Apple Home, permanent roofline lighting and the HOA's ARC.
+
+Facts used here, and where they come from:
+  - Community names and locations: builder and listing pages (M/I Homes,
+    Taylor Morrison, Neal Communities, NewHomeSource), checked 2026-12-16.
+  - How we light a tray ceiling, drivers in closets, patching, step lights
+    only after an electrician's inspection: our own agreements for new homes
+    in Hawkstone (2026-11/12).
+  - Lutron Caseta and RadioRA 3 with Apple Home: Lutron support articles.
+  - ARC submissions with product sheets and a certificate of insurance: what
+    we sent for a Hawkstone permanent-lighting job (2026-11).
+No prices here: the budget estimator and line-item proposals carry them.
+"""
+
+AREA_ID = "east-of-i-75"
+
+AREA = {
+    "id": AREA_ID,
+    "name": "East of I-75",
+    "county": "Sarasota & Manatee Counties",
+    # a region of new communities, not a city: kept out of schema areaServed
+    "region": True,
+    "map_query": "Skye Ranch, Sarasota, Florida",
+    # no geotagged photo of this area yet: the hero reuses the Lakewood Ranch
+    # place photo; the card shows a new two-story home we lit
+    "place": "lakewood-ranch",
+    "home_photo": "/assets/photos/cases/permanent-roofline/web-day.jpg",
+    "tagline": "Hawkstone, Skye Ranch, the Fruitville corridor and the new Lakewood Ranch villages.",
+    "h1": "Smart home and lighting for new homes east of I-75",
+    "title": "New Home Smart Lighting East of I-75, Sarasota | LUMA",
+    "description": "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Windward, SkySail, Lakewood Ranch. Tray-ceiling coves, roofline, Lutron.",
+    "lede": "East of I-75 is where Sarasota is being built right now: Hawkstone off State Road 72, Skye Ranch and Grand Park next to it, Windward and SkySail along Fruitville Road, and the newer villages of Lakewood Ranch. The houses are new, the builder packages are basic, and most owners decide what the house should do in the first months after closing.",
+    "paragraphs": [
+        "We work in these communities as one trade: LED lighting in tray ceilings, kitchens and stairs, Lutron control that also shows up in Apple Home, permanent roofline lighting, Wi-Fi that reaches the bonus room, cameras and shades. Line-voltage work goes to a licensed electrician, and the low-voltage work is carried out with our Florida-licensed low-voltage partner.",
+        "If the house already has its ceilings, start with [LED cove and tray-ceiling lighting](sa-east-of-i-75-lighting). If it is still being framed, read [what to wire before drywall](journal-prewire-lwr) first.",
+    ],
+    "neighborhoods": [
+        "Hawkstone (M/I Homes, off State Road 72)",
+        "Skye Ranch: Cassia, Esplanade and The Towns",
+        "Grand Park",
+        "Windward and SkySail on the Fruitville Road corridor",
+        "Lakewood Ranch villages such as Waterside, Lake Club, Star Farms and Azario",
+    ],
+    "image": "/assets/photos/cases/permanent-roofline/web-hero.jpg",
+    "services": [],
+    "sections": [
+        {
+            "h2": "Just closed on a new home? What to do first",
+            "text": [
+                "A production home arrives with builder-grade lighting: switches, a handful of recessed cans, maybe a pendant over the island, and an internet provider's router in a closet. None of that is wrong. It is just the starting point, and the order you change things in decides how much drywall gets opened twice.",
+            ],
+            "bullets": [
+                "Walk the house at night once you have furniture in it. Note where it feels dark: the tray ceilings, the kitchen counters, the stairs, the lanai.",
+                "Decide the interior lighting first, because it is the only part that touches ceilings and walls.",
+                "Then the network: one access point per floor or zone, wired back to a small rack, so the bonus room and the lanai get real Wi-Fi.",
+                "Then the outside: roofline, fence and landscape lighting and cameras, which usually need HOA approval before anything goes up.",
+            ],
+        },
+        {
+            "h2": "Tray ceilings, kitchens and stairs: the lighting the builder left out",
+            "text": [
+                "Most homes here have a tray ceiling in the primary suite and often in the living room or bonus room, and nothing lighting it. A warm, dimmable LED line hidden in the tray, under the kitchen cabinets and along the stairs is the change owners notice most. We explain how we build it, what goes where and how it is controlled on [LED cove and tray-ceiling lighting east of I-75](sa-east-of-i-75-lighting), and the build itself in [LED cove lighting in a tray ceiling](journal-tray-ceiling-cove).",
+            ],
+        },
+        {
+            "h2": "The outside: roofline, fence, landscape and the ARC",
+            "text": [
+                "Permanent roofline lighting fits these houses well: long eaves, two storeys, a stucco facade that looks flat at night. The track sits under the eaves, warm white most evenings and colour for game days and December. See [permanent outdoor lighting](permanent-lighting) and a [finished colour-changing roofline](case-permanent) on a new two-story home.",
+                "These communities have an HOA with an architectural review committee, and exterior lighting, fixtures on the facade and cameras normally need its approval first. We prepare the submission with you: product sheets, photos of the house with the lights marked, the install method, and our certificate of insurance when the HOA asks for one. How long the board takes is up to the board, so we do not promise install dates until it answers.",
+            ],
+        },
+        {
+            "h2": "Still under construction? Wire it before drywall",
+            "text": [
+                "If the house is still at framing, the cheapest moment to plan lighting, network and shades is before insulation and drywall. Bring the plan set and we mark it up. The details are in [smart home pre-wire for a new build east of I-75](journal-prewire-lwr).",
+            ],
+        },
+    ],
+    "faq": [
+        {"q": "Which communities east of I-75 do you work in?", "a": "Hawkstone, Skye Ranch, Grand Park, Windward, SkySail and the Lakewood Ranch villages, and other new communities across Sarasota and Manatee Counties. If the house is in either county, we can come out."},
+        {"q": "Can you add LED cove lighting to a tray ceiling after closing?", "a": "Yes. Most production tray ceilings have no ledge to hide a light, so we add a cove molding or lighting cornice around the tray and set the LED strip in an aluminum channel behind it. The driver goes in the nearest closet, cable runs through the attic, and every opening is patched smooth, ready for paint."},
+        {"q": "Will my HOA let me put up permanent roofline lighting?", "a": "Usually it needs approval from the architectural review committee first. We put together the submission with product sheets, marked-up photos of the house and our certificate of insurance, and we install after the approval comes back."},
+        {"q": "Does Lutron work with Apple Home?", "a": "Yes. Lutron Caseta and RadioRA 3 both link to Apple Home through the Lutron app, so the lights and shades show up in the Home app and answer to Siri. Lutron recommends adding devices in the Lutron app rather than in Apple Home."},
+    ],
+}
+
+AREA_LIGHTING = {
+    "city": AREA_ID,
+    "service": "lighting",
+    "h1": "LED cove and tray-ceiling lighting for new homes east of I-75",
+    "title": "LED Cove & Tray Ceiling Lighting, Sarasota New Homes | LUMA",
+    "description": "LED cove lighting for tray ceilings, kitchens and stairs in new homes east of I-75: Hawkstone, Skye Ranch, Lakewood Ranch. Dimmable, warm, Apple Home.",
+    "photo": "/assets/photos/cases/huge-family/web-led-cove.jpg",
+    "faq_h2": "LED cove and tray-ceiling lighting: common questions",
+    "photo_alt": "Warm LED coves glowing along a wall in a new-construction home before move-in",
+    "lede": "The tray ceiling is already there. The builder just did not light it. A warm, dimmable LED line hidden in the tray, under the kitchen cabinets and along the stairs is the change that makes a new house feel finished at night.",
+    "paragraphs": [
+        "We design and install it as a system rather than tape from a box: 24-volt LED strip in aluminum channels, drivers placed where they can be reached and stay cool, and dimming on Lutron, so the coves, the cans and the pendants share one keypad and one scene. You choose the colour of the white, usually 2700K to 3000K in bedrooms and living areas.",
+        "Line-voltage work, such as a receptacle for the drivers in a closet, goes to a licensed electrician. Everything else is ours, from the drawing to the programming. Next: [new homes east of I-75](sa-east-of-i-75), [the lighting overview](lighting), or [book a walkthrough](contact).",
+    ],
+    "bullets": [
+        "Tray-ceiling coves in the primary suite, bonus room and living room",
+        "Under-cabinet and pantry lighting in the kitchen",
+        "Stair and step lights, after an electrician checks the stairs",
+        "Lutron Caseta or RadioRA 3, with Apple Home and Siri",
+    ],
+    "sections": [
+        {
+            "h2": "How we light a tray ceiling",
+            "text": [
+                "In most production homes the tray is a stepped drywall recess with no ledge to hide a light. We add a cove molding or lighting cornice around the tray, set the LED strip in an aluminum channel behind it so you see the glow and not the dots, and feed it from a driver in the nearest closet. Low-voltage cable goes through the attic, so no wiring shows in the room.",
+                "Every opening we make, for the feed, the pass-through or a new keypad, is patched smooth and left ready for paint. Floors and stairs are covered while we work. Painting itself stays with you or your painter.",
+            ],
+        },
+        {
+            "h2": "Kitchen, pantry and stairs",
+            "text": [
+                "Under-cabinet strips light the counters instead of the back of your head, and the drivers hide inside or above the cabinets. A butler's pantry or coffee bar gets the same treatment. An island is a separate question: on a slab, power may not reach it without opening the floor, so we check before we put it in a proposal.",
+                "Stair and step lights look simple and are not. Depending on how the stairs are built, the cable may need access under the treads or a few test holes. We price step lights only after an electrician has looked at the stairs, as a separate line, so nothing in the rest of the job waits on it.",
+            ],
+        },
+        {
+            "h2": "Control: Lutron and Apple Home",
+            "text": [
+                "For a few rooms, Lutron Caseta dimmers and Pico remotes are enough. For scenes across the house, such as Evening, Movie and Goodnight on one engraved keypad, we use RadioRA 3. Both link to Apple Home through the Lutron app, so the lights appear in the Home app, answer to Siri and join your Apple automations. We compare the two in [Lutron and Apple Home: Caseta or RadioRA 3](journal-lutron-apple-home).",
+            ],
+        },
+        {
+            "h2": "What it costs",
+            "text": [
+                "The price depends on the footage of LED, the number of zones and the control system. You get a line-item proposal: strip and channels, drivers, control, installation, programming and electrical as separate lines, so you can drop a room instead of cutting the whole job. For a rough frame before we visit, our [budget estimator](budget-calculator) shows ranges for lighting control, and [what Lutron RadioRA 3 costs](journal-lutron-cost) goes into the control side.",
+            ],
+        },
+    ],
+    "faq": [
+        {"q": "Can you add cove lighting to a finished tray ceiling?", "a": "Yes. We add a cove molding or lighting cornice around the tray and hide the LED strip in an aluminum channel behind it. The driver goes in a nearby closet and cable runs through the attic, so nothing shows in the room."},
+        {"q": "What colour of white should I choose?", "a": "Most owners choose 2700K to 3000K for bedrooms and living areas, which reads warm and calm at night. Tunable white that shifts through the day is possible, but it costs noticeably more, so we quote it as an option."},
+        {"q": "Will the lights work with Apple Home and Siri?", "a": "Yes, with Lutron Caseta or RadioRA 3. Both link to Apple Home through the Lutron app, so the coves show up in the Home app next to your other accessories."},
+        {"q": "Do I need an electrician?", "a": "For the line-voltage part, yes: the drivers need power, usually a receptacle in a closet or a switched feed. A licensed electrician does that, and we coordinate it inside the same proposal."},
+        {"q": "Do you only work in Hawkstone and Skye Ranch?", "a": "No. We work across Sarasota and Manatee Counties. This page is about the new communities east of I-75 because that is where tray ceilings without lighting are most common."},
+    ],
+}
+
+ARTICLES_NEW = [
+    {
+        "id": "journal-tray-ceiling-cove",
+        "slug": "led-cove-lighting-tray-ceiling",
+        "title": "LED Cove Lighting in a Tray Ceiling: How It Is Done | LUMA",
+        "h1": "LED cove lighting in a tray ceiling: how it is done in a new Florida home",
+        "description": "How LED cove lighting goes into a tray ceiling in a new Florida home: molding, channel, driver, attic route, dimming, Apple Home and what sets the price.",
+        "og": "/assets/photos/cases/huge-family/web-led-cove.jpg",
+        "date": "2026-12-16",
+        "category": "Lighting",
+        "dek": "Most new homes east of I-75 have a tray ceiling and nothing lighting it. Here is how a cove goes in after closing, step by step, and what the price depends on.",
+        "blocks": [
+            {"type": "p", "text": "Walk through a new home in Hawkstone, Skye Ranch or the newer Lakewood Ranch villages and you will see the same ceiling in the primary suite: a tray, one or two steps up from the flat ceiling, painted the same colour, lit by nothing. It is there because it makes the room feel taller. At night it is a dark rectangle. A warm LED line hidden in that step is the single change owners notice most once they have moved in."},
+            {"type": "p", "text": "This is how we add cove lighting to a tray ceiling in a finished new home, what can go wrong when it is done cheaply, and what the price depends on."},
+            {"type": "h2", "text": "Why a tray ceiling needs more than tape"},
+            {"type": "p", "text": "A cove works when you see the glow on the ceiling and never see the light itself. In a custom home the architect draws a ledge for that. In most production homes the tray is a stepped drywall recess with no ledge at all, so LED tape stuck to the drywall shows every dot, can peel away over time, and looks like an afterthought."},
+            {"type": "p", "text": "So the first decision is the detail that hides the light. We usually add a cove molding or a lighting cornice around the tray, painted to match the ceiling, with an aluminum channel behind it. The channel holds the strip straight, carries heat away from it, and its diffuser turns a row of dots into a smooth line."},
+            {"type": "h2", "text": "How the cove goes in, step by step"},
+            {"type": "ul", "items": [
+                "Measure the tray and mark where the molding sits and where the light should wash",
+                "Pick the driver location: the nearest closet or a spot reachable from the attic, never sealed behind drywall",
+                "Run low-voltage cable from the driver through the attic to the tray, so nothing shows in the room",
+                "Have a licensed electrician add a receptacle or a switched feed for the driver, if there is none",
+                "Mount the molding, set the channel and the strip, and test the full run before anything is closed",
+                "Patch every opening smooth and leave it ready for paint",
+                "Put the cove on the dimmer or keypad, and into the scenes, with you in the room",
+            ]},
+            {"type": "h2", "text": "Choosing the strip and the white"},
+            {"type": "p", "text": "We use 24-volt strip rather than 12-volt on runs of this length, because the light stays even from one end of the tray to the other. For the colour of the white, most owners choose 2700K to 3000K in bedrooms and living areas, which reads warm at night. Tunable white, which can move from a cooler daytime white to a candle-warm evening, is possible and looks lovely, but it costs noticeably more because the strip, the drivers and the control are all different. We quote it as an option, not the default."},
+            {"type": "h2", "text": "Dimming and control"},
+            {"type": "p", "text": "A cove that only switches on and off is half the job. On Lutron, the cove sits on its own dimmer and joins the scenes with the recessed cans and the pendants: bright for cleaning, low for reading, a faint line for the night. Lutron Caseta and RadioRA 3 both link to Apple Home, so the cove also shows up in the Home app and answers to Siri. The choice between the two is in [Lutron and Apple Home: Caseta or RadioRA 3](journal-lutron-apple-home)."},
+            {"type": "h2", "text": "What drives the price"},
+            {"type": "p", "text": "There is no honest flat price for a cove, because three things move it: the footage of strip and molding, the number of separately dimmed zones, and the control system. A single primary-suite tray on one dimmer is a small job. Every tray in the house, the kitchen counters and the stairs on a RadioRA 3 keypad system is a project."},
+            {"type": "p", "text": "What we can promise is a proposal you can read: strip and channels, molding, drivers, control, installation, programming and electrical as separate lines. If the total is more than you want to spend, you take out a room, not quality. The [budget estimator](budget-calculator) gives ranges for lighting control before we visit, and [LED cove and tray-ceiling lighting east of I-75](sa-east-of-i-75-lighting) shows what else we light in these homes."},
+            {"type": "h2", "text": "Frequently asked questions"},
+            {"type": "faq", "items": [
+                {"q": "Can cove lighting be added to a tray ceiling after the house is finished?", "a": "Yes. A cove molding or lighting cornice is added around the tray, the LED strip sits in an aluminum channel behind it, and the driver goes in a nearby closet with cable through the attic. Openings are patched and left ready for paint."},
+                {"q": "Why not just stick LED tape inside the tray?", "a": "Without a ledge or molding the dots show, adhesive tape can let go in Florida heat, and the light looks uneven. A channel and a molding hide the source and keep the line straight and cool."},
+                {"q": "Which colour temperature is best for a bedroom tray ceiling?", "a": "Usually 2700K to 3000K. It reads warm and calm at night. Tunable white is an option at a higher price."},
+                {"q": "Does a cove work with Apple Home?", "a": "Yes, when it is dimmed by Lutron Caseta or RadioRA 3. Both link to Apple Home through the Lutron app."},
+            ]},
+        ],
+    },
+    {
+        "id": "journal-lutron-apple-home",
+        "slug": "lutron-apple-home-caseta-radiora-3",
+        "title": "Lutron and Apple Home: Caseta or RadioRA 3? | LUMA",
+        "h1": "Lutron and Apple Home: Caseta or RadioRA 3 for a new home",
+        "description": "Lutron Caseta or RadioRA 3 with Apple Home in a new Florida home: how each links to the Home app and Siri, keypads, scenes, and which one fits your house.",
+        "og": "/assets/photos/lighting-scene.jpg",
+        "date": "2026-12-16",
+        "category": "Lighting",
+        "dek": "Both Lutron systems work with Apple Home. The difference is how many rooms, how many scenes, and whether you want engraved keypads on the wall.",
+        "blocks": [
+            {"type": "p", "text": "Many owners who call us from new homes east of I-75 already run their life on an iPhone and want the lights in the Home app with everything else. The good news is that Lutron, the lighting control we install, works with Apple Home on both of its residential systems we use most, Caseta and RadioRA 3. The question is which one fits the house."},
+            {"type": "h2", "text": "How Lutron links to Apple Home"},
+            {"type": "p", "text": "With either system, the lights and shades are set up in the Lutron app first, and the Lutron hub is linked to Apple Home from there. Lutron itself advises adding new Lutron devices in the Lutron app, not through Add Accessory in the Home app; once linked, they sync into Apple Home on their own. For control from away from home, Apple Home needs a home hub on the network, such as an Apple TV."},
+            {"type": "p", "text": "Once linked, the dimmers appear in the Home app, Siri can set them, and they can be part of Apple automations, for example lights to 30 percent when the last person leaves, or the porch on at sunset."},
+            {"type": "h2", "text": "Caseta: a few rooms, no wiring back to a panel"},
+            {"type": "p", "text": "Caseta replaces ordinary switches with wireless dimmers and adds Pico remotes where you want a switch without a wire, such as the bedside or the far end of a room. A Smart Bridge ties them together and links to Apple Home. It suits a house where you want a handful of rooms smart, the coves dimmable, and the porch on a schedule. In a Hawkstone home we are lighting now, Caseta keypads go by the kitchen entry, in the upstairs living room, in the primary bedroom and on the stairs, each with presets for the new LED coves."},
+            {"type": "h2", "text": "RadioRA 3: whole-house scenes and engraved keypads"},
+            {"type": "p", "text": "RadioRA 3 is the system for the whole house. Its processor runs scenes across many rooms, designer keypads replace banks of switches with engraved buttons such as Evening, Movie and Goodnight, and shades can join the same buttons. It links to Apple Home through the Lutron app as well. It is programmed by the installer, so the scenes are built with you, room by room."},
+            {"type": "h2", "text": "Which one fits a new home"},
+            {"type": "ul", "items": [
+                "A few rooms, a cove or two and a porch schedule: Caseta",
+                "Scenes that cover the whole floor, keypads you want to look like architecture, shades on the same buttons: RadioRA 3",
+                "Not sure yet: start with the rooms that matter most; both systems keep the wiring you have",
+            ]},
+            {"type": "p", "text": "What either one costs depends on the number of dimmers, keypads and programming hours; we break that down in [what Lutron RadioRA 3 costs in Sarasota](journal-lutron-cost). For new homes with tray ceilings, see [LED cove and tray-ceiling lighting east of I-75](sa-east-of-i-75-lighting), or [book a walkthrough](contact)."},
+            {"type": "h2", "text": "Frequently asked questions"},
+            {"type": "faq", "items": [
+                {"q": "Does Lutron RadioRA 3 work with Apple Home?", "a": "Yes. RadioRA 3 links to Apple Home through the Lutron app, and the lights and shades you choose sync into the Home app and work with Siri."},
+                {"q": "Does Lutron Caseta work with Apple Home?", "a": "Yes. Caseta links to Apple Home through its Smart Bridge and the Lutron app."},
+                {"q": "Should I add Lutron devices in the Apple Home app?", "a": "No. Lutron recommends adding devices in the Lutron app; once the system is linked, they appear in Apple Home on their own."},
+                {"q": "Can I control the lights when I am away from home?", "a": "Through the Lutron app, yes. Through Apple Home, you need a home hub such as an Apple TV on the home network."},
+            ]},
+        ],
+    },
+]

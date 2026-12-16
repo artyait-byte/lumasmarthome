@@ -30,13 +30,13 @@ Serving Lakewood Ranch
 
 ## Ready for a walkthrough?
 
-Tell us about the Lakewood Ranch house. We come out, walk it with you, and send a line-item proposal.
+Tell us about the house in Lakewood Ranch. We come out, walk it with you, and send a line-item proposal.
 
 [Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 
-[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
+[Smart home pre-wire for a new build](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)[Permanent vs seasonal lighting](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)[New homes east of I-75](https://lumasmarthome.com/service-areas/east-of-i-75)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

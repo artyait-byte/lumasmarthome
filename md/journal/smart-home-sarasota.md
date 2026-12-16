@@ -6,29 +6,29 @@ url: https://lumasmarthome.com/journal/smart-home-sarasota
 
 ## More from the journal
 
-[![Smart home hurricane preparation in Florida](https://lumasmarthome.com/assets/photos/live/sc-s-storm.webp?v=21)](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)
+[![Smart home for snowbirds in Florida: running a seasonal house from up north](https://lumasmarthome.com/assets/photos/live/a-away.webp?v=21)](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)
 
-Storm season October 24, 2026
+Seasonal homes December 16, 2026
 
-## [Smart home hurricane preparation in Florida](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)
+## [Smart home for snowbirds in Florida: running a seasonal house from up north](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)
 
-[Read more →](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)
+[Read more →](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)
 
-[![Cameras you own, footage you keep](https://lumasmarthome.com/assets/photos/hero-security-v2.webp?v=21)](https://lumasmarthome.com/journal/home-cameras-without-monthly-fees)
+[![Lutron RadioRA 3 cost in a Sarasota home](https://lumasmarthome.com/assets/photos/layers-lighting.webp?v=21)](https://lumasmarthome.com/journal/lutron-radiora-3-cost-sarasota)
 
-Security September 24, 2026
+Lighting December 16, 2026
 
-## [Cameras you own, footage you keep](https://lumasmarthome.com/journal/home-cameras-without-monthly-fees)
+## [Lutron RadioRA 3 cost in a Sarasota home](https://lumasmarthome.com/journal/lutron-radiora-3-cost-sarasota)
 
-[Read more →](https://lumasmarthome.com/journal/home-cameras-without-monthly-fees)
+[Read more →](https://lumasmarthome.com/journal/lutron-radiora-3-cost-sarasota)
 
-[![A home theater that survives Florida construction](https://lumasmarthome.com/assets/photos/hero-theater.webp?v=21)](https://lumasmarthome.com/journal/home-theater-sarasota)
+[![Permanent outdoor lighting in Sarasota: cost and how it compares to a seasonal install](https://lumasmarthome.com/assets/photos/permanent-holiday.webp?v=21)](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)
 
-Home theater September 17, 2026
+Outdoor lighting December 16, 2026
 
-## [A home theater that survives Florida construction](https://lumasmarthome.com/journal/home-theater-sarasota)
+## [Permanent outdoor lighting in Sarasota: cost and how it compares to a seasonal install](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)
 
-[Read more →](https://lumasmarthome.com/journal/home-theater-sarasota)
+[Read more →](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)
 
 ## Tell us what the house should do
 

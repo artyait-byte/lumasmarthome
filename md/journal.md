@@ -8,6 +8,66 @@ url: https://lumasmarthome.com/journal
 
 Notes from the studio on lighting, shades, theaters, cameras and networks in Gulf Coast houses.
 
+[![Smart home for snowbirds in Florida: running a seasonal house from up north](https://lumasmarthome.com/assets/photos/live/a-away.webp?v=21)](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)
+
+Seasonal homes December 16, 2026
+
+## [Smart home for snowbirds in Florida: running a seasonal house from up north](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)
+
+What to check when you arrive in the fall, what has to keep working while you are away, and how to close the house in April.
+
+[Read more →](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)
+
+[![Lutron RadioRA 3 cost in a Sarasota home](https://lumasmarthome.com/assets/photos/layers-lighting.webp?v=21)](https://lumasmarthome.com/journal/lutron-radiora-3-cost-sarasota)
+
+Lighting December 16, 2026
+
+## [Lutron RadioRA 3 cost in a Sarasota home](https://lumasmarthome.com/journal/lutron-radiora-3-cost-sarasota)
+
+Loads, keypads, wiring and programming decide the number, not the brand. Here is how to budget and what a quote should show.
+
+[Read more →](https://lumasmarthome.com/journal/lutron-radiora-3-cost-sarasota)
+
+[![Permanent outdoor lighting in Sarasota: cost and how it compares to a seasonal install](https://lumasmarthome.com/assets/photos/permanent-holiday.webp?v=21)](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)
+
+Outdoor lighting December 16, 2026
+
+## [Permanent outdoor lighting in Sarasota: cost and how it compares to a seasonal install](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)
+
+A clip-on holiday install goes up and comes down every year; a permanent channel stays on the fascia and does more than December. Here is how to weigh the two on a Gulf Coast house.
+
+[Read more →](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)
+
+[![Smart home pre-wire for a new build east of I-75: Lakewood Ranch, Skye Ranch, Hawkstone](https://lumasmarthome.com/assets/photos/trade-roughin.webp?v=21)](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)
+
+New construction December 16, 2026
+
+## [Smart home pre-wire for a new build east of I-75: Lakewood Ranch, Skye Ranch, Hawkstone](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)
+
+Cable, boxes and conduit are cheap before drywall and expensive after it. Here is what to run in a new build east of I-75 and when.
+
+[Read more →](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)
+
+[![LED cove lighting in a tray ceiling: how it is done in a new Florida home](https://lumasmarthome.com/assets/photos/cases/huge-family/web-led-cove.webp?v=21)](https://lumasmarthome.com/journal/led-cove-lighting-tray-ceiling)
+
+Lighting December 16, 2026
+
+## [LED cove lighting in a tray ceiling: how it is done in a new Florida home](https://lumasmarthome.com/journal/led-cove-lighting-tray-ceiling)
+
+Most new homes east of I-75 have a tray ceiling and nothing lighting it. Here is how a cove goes in after closing, step by step, and what the price depends on.
+
+[Read more →](https://lumasmarthome.com/journal/led-cove-lighting-tray-ceiling)
+
+[![Lutron and Apple Home: Caseta or RadioRA 3 for a new home](https://lumasmarthome.com/assets/photos/lighting-scene.webp?v=21)](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3)
+
+Lighting December 16, 2026
+
+## [Lutron and Apple Home: Caseta or RadioRA 3 for a new home](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3)
+
+Both Lutron systems work with Apple Home. The difference is how many rooms, how many scenes, and whether you want engraved keypads on the wall.
+
+[Read more →](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3)
+
 [![Smart home hurricane preparation in Florida](https://lumasmarthome.com/assets/photos/live/sc-s-storm.webp?v=21)](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)
 
 Storm season October 24, 2026
@@ -86,7 +146,7 @@ New build, rebuild, or a system you inherited and have never liked. Send the pla
 
 Keep reading
 
-[Smart home hurricane preparation](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)[What smart home Sarasota means](https://lumasmarthome.com/journal/smart-home-sarasota)[Choosing Lutron in Sarasota](https://lumasmarthome.com/journal/lutron-installer-sarasota)[Not luma.com / Luma AI / Luma cameras](https://lumasmarthome.com/journal/luma-smart-home-not-luma-com)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[This LUMA, not the others](https://lumasmarthome.com/luma-smart-home-sarasota)[Start a project](https://lumasmarthome.com/contact)
+[Lutron and Apple Home](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3)[LED cove lighting in a tray ceiling](https://lumasmarthome.com/journal/led-cove-lighting-tray-ceiling)[Smart home pre-wire for a new build](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)[Permanent vs seasonal lighting](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)[Lutron RadioRA 3 cost](https://lumasmarthome.com/journal/lutron-radiora-3-cost-sarasota)[Smart home for snowbirds](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)[Smart home hurricane preparation](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)[What smart home Sarasota means](https://lumasmarthome.com/journal/smart-home-sarasota)[Choosing Lutron in Sarasota](https://lumasmarthome.com/journal/lutron-installer-sarasota)[Not luma.com / Luma AI / Luma cameras](https://lumasmarthome.com/journal/luma-smart-home-not-luma-com)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[This LUMA, not the others](https://lumasmarthome.com/luma-smart-home-sarasota)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

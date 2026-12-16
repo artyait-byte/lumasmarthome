@@ -102,7 +102,7 @@ Tell us what's going wrong. If you're not sure which plan fits, we'll recommend 
 
 Keep reading
 
-[Start a project](https://lumasmarthome.com/contact)[About the studio](https://lumasmarthome.com/about)
+[Smart home for snowbirds](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)[Start a project](https://lumasmarthome.com/contact)[About the studio](https://lumasmarthome.com/about)
 
 ---
 

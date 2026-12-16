@@ -386,7 +386,9 @@ AREA_SERVED = [
     "Manatee County, FL",
 ]
 
-AREA_CITIES = [f"{c['name']}, FL" for c in CITIES]
+# regions such as "East of I-75" are not cities: keep them out of areaServed
+AREA_CITIES = [f"{c['name']}, FL" for c in CITIES if not c.get("region")]
+REGIONS = {c["id"]: c["county"] for c in CITIES if c.get("region")}
 
 
 def esc(value: str) -> str:
@@ -554,10 +556,11 @@ def json_ld(route: dict) -> str:
                 "name": f"{route.get('service_name') or route['h1']} in {route.get('city_name')}",
                 "description": route["description"],
                 "provider": {"@id": f"{SITE}/#business"},
-                "areaServed": {
-                    "@type": "City",
-                    "name": f"{route.get('city_name')}, FL",
-                },
+                "areaServed": (
+                    {"@type": "Place", "name": f"{route.get('city_name')}, {REGIONS[route['city']]}, FL"}
+                    if route.get("city") in REGIONS
+                    else {"@type": "City", "name": f"{route.get('city_name')}, FL"}
+                ),
                 "url": page_url,
             }
         )

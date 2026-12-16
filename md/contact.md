@@ -20,13 +20,13 @@ One studio in Sarasota, serving Sarasota and Manatee Counties.
 
 ### Sarasota County
 
-[Sarasota](https://lumasmarthome.com/service-areas/sarasota), [Lakewood Ranch](https://lumasmarthome.com/service-areas/lakewood-ranch), [Venice](https://lumasmarthome.com/service-areas/venice), [Siesta Key](https://lumasmarthome.com/service-areas/siesta-key), [Longboat Key](https://lumasmarthome.com/service-areas/longboat-key)
+[Sarasota](https://lumasmarthome.com/service-areas/sarasota), [Lakewood Ranch](https://lumasmarthome.com/service-areas/lakewood-ranch), [Venice](https://lumasmarthome.com/service-areas/venice), [Siesta Key](https://lumasmarthome.com/service-areas/siesta-key), [Longboat Key](https://lumasmarthome.com/service-areas/longboat-key), [East of I-75](https://lumasmarthome.com/service-areas/east-of-i-75)
 
 ![Manatee County](https://lumasmarthome.com/assets/photos/places/bradenton.webp?v=21)
 
 ### Manatee County
 
-[Bradenton](https://lumasmarthome.com/service-areas/bradenton), [Lakewood Ranch](https://lumasmarthome.com/service-areas/lakewood-ranch), [Longboat Key](https://lumasmarthome.com/service-areas/longboat-key), [Anna Maria Island](https://lumasmarthome.com/service-areas/anna-maria-island), [Palmetto](https://lumasmarthome.com/service-areas/palmetto)
+[Bradenton](https://lumasmarthome.com/service-areas/bradenton), [Lakewood Ranch](https://lumasmarthome.com/service-areas/lakewood-ranch), [Longboat Key](https://lumasmarthome.com/service-areas/longboat-key), [Anna Maria Island](https://lumasmarthome.com/service-areas/anna-maria-island), [Palmetto](https://lumasmarthome.com/service-areas/palmetto), [East of I-75](https://lumasmarthome.com/service-areas/east-of-i-75)
 
 ![Calling the studio](https://lumasmarthome.com/assets/photos/hand-phone.webp?v=21)
 

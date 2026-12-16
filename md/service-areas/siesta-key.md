@@ -38,13 +38,13 @@ Serving Siesta Key
 
 ## Ready for a walkthrough?
 
-Tell us about the Siesta Key house. We come out, walk it with you, and send a line-item proposal.
+Tell us about the house in Siesta Key. We come out, walk it with you, and send a line-item proposal.
 
 [Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 
-[Motorized shades on Siesta Key](https://lumasmarthome.com/service-areas/siesta-key/shading)[Motorized shades for Gulf sun](https://lumasmarthome.com/journal/motorized-shades-gulf-coast)[Smart home hurricane preparation](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[Start a project](https://lumasmarthome.com/contact)
+[Smart home for snowbirds](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)[Motorized shades on Siesta Key](https://lumasmarthome.com/service-areas/siesta-key/shading)[Motorized shades for Gulf sun](https://lumasmarthome.com/journal/motorized-shades-gulf-coast)[Smart home hurricane preparation](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

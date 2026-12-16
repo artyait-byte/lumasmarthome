@@ -3953,6 +3953,12 @@ const PLACE_PHOTO = (id) => lu('/assets/photos/places/' + id + '.jpg');
    place itself stays a real geotagged photo in the hero */
 const PLACE_HOME = (id) => lu('/assets/photos/homes/' + id + '.jpg');
 const CITY_CASES = { 'siesta-key': 'case-golf' };
+/* a region (e.g. east-of-i-75) has no geotagged photo of its own yet: it
+   borrows a place photo and shows a real photo of a home we worked on */
+const cityPlacePhoto = (id, c) => PLACE_PHOTO((c && c.place) || id);
+const cityHomePhoto = (id, c) => (c && c.home_photo) ? lu(c.home_photo) : PLACE_HOME(id);
+const cityWhere = (c) => c.region ? 'new homes ' + c.name.charAt(0).toLowerCase() + c.name.slice(1) : c.name;
+const cityMapQuery = (c) => c.map_query || (c.name + ', Florida');
 
 function FxInnerHero({kicker, h1, image, alt}){
   return (
@@ -4034,7 +4040,7 @@ function ServiceAreasHub({navigate}){
           <div className="fx-panels fx-panels--static fx-panels--places">
             {Object.keys(cities).map(id => { const c = cities[id]; return (
               <NavLink key={id} page={cityPageId(id)} navigate={navigate} className="fx-panel-card">
-                <span className="fx-panel-img"><img src={PLACE_HOME(id)} alt={'A typical ' + c.name + ' house'} loading="lazy" decoding="async"/></span>
+                <span className="fx-panel-img"><img src={cityHomePhoto(id, c)} alt={c.region ? 'A new home ' + cityWhere(c).slice(10) : 'A typical ' + c.name + ' house'} loading="lazy" decoding="async"/></span>
                 <span className="fx-panel-body">
                   <small className="fx-panel-kicker">{c.county}</small>
                   <h3>{c.name}</h3>
@@ -4064,7 +4070,7 @@ function CityHubPage({cityId, navigate}){
   const gallery = cityId === 'siesta-key' ? [PHOTOS.caseGfHero, PHOTOS.caseGfRoom, PHOTOS.caseGfScreen, PHOTOS.caseGfTee] : null;
   return (
     <div className="page">
-      <FxInnerHero kicker={city.county} h1={city.h1} image={PLACE_PHOTO(cityId)} alt={city.name}/>
+      <FxInnerHero kicker={city.county} h1={city.h1} image={cityPlacePhoto(cityId, city)} alt={city.name}/>
       <section className="fx-py-md">
         <div className="fx-wide">
           <div className="fx-row">
@@ -4075,7 +4081,7 @@ function CityHubPage({cityId, navigate}){
               </div>
             </div>
             <div className="fx-row-media">
-              <img src={PLACE_HOME(cityId)} alt={'A typical ' + city.name + ' house'} loading="lazy" decoding="async"/>
+              <img src={cityHomePhoto(cityId, city)} alt={city.region ? 'A new two-story home we lit' : 'A typical ' + city.name + ' house'} loading="lazy" decoding="async"/>
             </div>
           </div>
         </div>
@@ -4098,9 +4104,23 @@ function CityHubPage({cityId, navigate}){
         </section>
       )}
 
+      {city.sections && city.sections.length > 0 && (
+        <section className="fx-py-md">
+          <div className="fx-field">
+            {city.sections.map(sec=>(
+              <div key={sec.h2} className="fx-lede" style={{marginTop:32}}>
+                <h2 className="fx-d3">{sec.h2}</h2>
+                {(sec.text||[]).map((p,i)=><p key={i}><LinkedText text={p} navigate={navigate}/></p>)}
+                {sec.bullets && <ul className="fx-checks">{sec.bullets.map(b=><li key={b}><LinkedText text={b} navigate={navigate}/></li>)}</ul>}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       <section className="fx-areas">
         <div className="fx-field">
-          <h2 className="fx-d3">What we install in {city.name}</h2>
+          <h2 className="fx-d3">What we install in {cityWhere(city)}</h2>
           <p className="fx-lede">
             {Object.keys(services).filter(sid=>services[sid].listed!==false).map((sid,i,arr)=>(
               <React.Fragment key={sid}>
@@ -4120,9 +4140,25 @@ function CityHubPage({cityId, navigate}){
         </section>
       )}
 
-      <FxMap query={city.name + ', Florida'} title={'Map of ' + city.name}/>
+      {city.faq && city.faq.length > 0 && (
+        <section className="fx-py-md">
+          <div className="fx-field">
+            <h2 className="fx-d3">{city.region ? 'New homes ' + cityWhere(city).slice(10) : city.name}: common questions</h2>
+            <div className="fx-faq">
+              {city.faq.map((q,i)=>(
+                <details key={q.q} className="fx-faq-item" open={i===0}>
+                  <summary>{q.q}</summary>
+                  <p><LinkedText text={q.a} navigate={navigate}/></p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <FxMap query={cityMapQuery(city)} title={'Map of ' + city.name}/>
       <FxCallout navigate={navigate} kicker={'Serving ' + city.name} h2="Ready for a walkthrough?"
-        body={'Tell us about the ' + city.name + ' house. We come out, walk it with you, and send a line-item proposal.'}/>
+        body={'Tell us about the house' + (city.region ? '' : ' in ' + city.name) + '. We come out, walk it with you, and send a line-item proposal.'}/>
     </div>
   );
 }
@@ -4162,7 +4198,7 @@ function CityServicePage({cityId, serviceId, navigate}){
   );
   return (
     <div className="page">
-      <FxInnerHero kicker={city.name + ' · ' + svc.nav} h1={row.h1} image={PLACE_PHOTO(cityId)} alt={city.name}/>
+      <FxInnerHero kicker={city.name + ' · ' + svc.nav} h1={row.h1} image={cityPlacePhoto(cityId, city)} alt={city.name}/>
       <section className="fx-py-md">
         <div className="fx-wide">
           <div className="fx-row">
@@ -4181,7 +4217,7 @@ function CityServicePage({cityId, serviceId, navigate}){
       {row.faq && row.faq.length > 0 && (
         <section className="fx-py-md">
           <div className="fx-field">
-            <h2 className="fx-d3">{svc.nav} in {city.name}: common questions</h2>
+            <h2 className="fx-d3">{row.faq_h2 || (svc.nav + ' in ' + city.name + ': common questions')}</h2>
             <div className="fx-faq">
               {row.faq.map((q,i)=>(
                 <details key={q.q} className="fx-faq-item" open={i===0}>
@@ -4193,7 +4229,7 @@ function CityServicePage({cityId, serviceId, navigate}){
           </div>
         </section>
       )}
-      <FxMap query={city.name + ', Florida'} title={'Map of ' + city.name}/>
+      <FxMap query={cityMapQuery(city)} title={'Map of ' + city.name}/>
       <FxCallout navigate={navigate} kicker={city.name + ' · ' + svc.nav} h2="Ready for a walkthrough?"
         body={'Tell us about the house and what the ' + (svc.nav || 'system').toLowerCase() + ' should do. We come out, walk it with you, and send a line-item proposal.'}/>
     </div>

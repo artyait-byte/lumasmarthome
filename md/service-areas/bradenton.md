@@ -30,7 +30,7 @@ Serving Bradenton
 
 ## Ready for a walkthrough?
 
-Tell us about the Bradenton house. We come out, walk it with you, and send a line-item proposal.
+Tell us about the house in Bradenton. We come out, walk it with you, and send a line-item proposal.
 
 [Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
