@@ -1025,8 +1025,8 @@ window.LUMA_GEO = {
       "region": true,
       "map_query": "Skye Ranch, Sarasota, Florida",
       "place": "lakewood-ranch",
-      "home_photo": "/assets/photos/projects/lakewood-ranch-roofline-palms.jpg",
-      "home_alt": "A Lakewood Ranch home we lit: roofline and two wrapped royal palms at dusk",
+      "home_photo": "/assets/photos/homes/lakewood-ranch.jpg",
+      "home_alt": "A typical new home in Lakewood Ranch",
       "tagline": "Hawkstone, Skye Ranch, the Fruitville corridor and the new Lakewood Ranch villages.",
       "h1": "Smart home and lighting for new homes east of I-75",
       "title": "New Home Smart Lighting East of I-75, Sarasota | LUMA",
@@ -1043,7 +1043,7 @@ window.LUMA_GEO = {
         "Windward and SkySail on the Fruitville Road corridor",
         "Lakewood Ranch villages such as Waterside, Lake Club, Star Farms and Azario"
       ],
-      "image": "/assets/photos/projects/lakewood-ranch-roofline-palms.jpg",
+      "image": "/assets/photos/homes/lakewood-ranch.jpg",
       "services": [],
       "sections": [
         {
