@@ -153,8 +153,6 @@ What is included:
 
 [(941) 431-4640](tel:+19414314640)[Security cameras →](https://lumasmarthome.com/security)
 
-![A finished great room with recessed lighting and cove details](https://lumasmarthome.com/assets/photos/cases/huge-family/web-great-room.webp?v=21)
-
 ## Every package includes
 
 The same way of working whether it is one tray ceiling or the whole floor.

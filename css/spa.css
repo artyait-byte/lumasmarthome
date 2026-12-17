@@ -1774,6 +1774,8 @@ body{font-size:16px;line-height:1.5}
 /* designers: the deliverables as a two-column checklist on the teal panel,
    and the reference's two-column FAQ */
 .fx-checks--grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 32px}
+.fx-checks--four{grid-template-columns:repeat(4,1fr);gap:16px 32px}
+@media (max-width:1023px){.fx-checks--four{grid-template-columns:1fr 1fr}}
 .fx-values .fx-checks li{color:rgba(252,250,246,.9);font-size:17px}
 .fx-values .fx-checks li::before{border-color:#F0C39B}
 .fx-faq--two{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;border-top:none}

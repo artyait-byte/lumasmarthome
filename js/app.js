@@ -4133,16 +4133,11 @@ function RegionPage({cityId, city, navigate}){
       {city.includes && (
         <section className="fx-values">
           <div className="fx-wide">
-            <div className="fx-values-grid">
-              <div className="fx-values-photo"><img src={lu(city.includes_photo)} alt="A finished great room with recessed lighting and cove details" loading="lazy" decoding="async"/></div>
-              <div className="fx-values-copy">
-                <div>
-                  <h2 className="fx-d3">{city.includes_h2}</h2>
-                  <div className="fx-lede"><p>{city.includes_lede}</p></div>
-                </div>
-                <ul className="fx-checks fx-checks--grid">{city.includes.map(d => <li key={d}>{d}</li>)}</ul>
-              </div>
+            <div className="fx-heads" style={{marginBottom:40}}>
+              <h2 className="fx-d3" style={{color:'#FCFAF6'}}>{city.includes_h2}</h2>
+              <p className="fx-lede" style={{color:'rgba(252,250,246,.85)'}}>{city.includes_lede}</p>
             </div>
+            <ul className="fx-checks fx-checks--grid fx-checks--four">{city.includes.map(d => <li key={d}>{d}</li>)}</ul>
           </div>
         </section>
       )}
