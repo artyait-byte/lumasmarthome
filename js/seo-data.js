@@ -1050,6 +1050,8 @@ window.LUMA_GEO = {
       "packages": [
         {
           "id": "tray-kitchen",
+          "photo": "/assets/photos/cases/huge-family/web-led-cove.jpg",
+          "photo_alt": "Warm LED coves glowing in a new-construction home",
           "tag": "Most asked for",
           "name": "Tray-ceiling and kitchen glow",
           "fit": "Two tray ceilings and the kitchen counters, warm and dimmable.",
@@ -1068,6 +1070,8 @@ window.LUMA_GEO = {
         },
         {
           "id": "ra3",
+          "photo": "/assets/photos/lighting-lutron-hero.jpg",
+          "photo_alt": "A bright living room with Lutron lighting control",
           "tag": "Whole floor",
           "name": "Lutron RadioRA 3 lighting control",
           "fit": "Scenes across the main rooms on the wiring you already have.",
@@ -1086,6 +1090,8 @@ window.LUMA_GEO = {
         },
         {
           "id": "permanent",
+          "photo": "/assets/photos/outdoor/roofline.jpg",
+          "photo_alt": "Permanent lighting under the eaves of a Florida home at dusk",
           "tag": "Outside",
           "name": "Permanent roofline lighting",
           "fit": "Warm white every night, colour for game days and holidays.",
@@ -1104,6 +1110,8 @@ window.LUMA_GEO = {
         },
         {
           "id": "fence",
+          "photo": "/assets/photos/outdoor/landscape.jpg",
+          "photo_alt": "Low-voltage lights along the yard and fence at dusk",
           "tag": "Outside",
           "name": "Fence lighting",
           "fit": "A soft glow along the fence and posts, on a timer or in colour from an app.",
@@ -1122,6 +1130,8 @@ window.LUMA_GEO = {
         },
         {
           "id": "landscape",
+          "photo": "/assets/photos/landscape-white.jpg",
+          "photo_alt": "Palms and the entry of a Florida home lit at dusk",
           "tag": "Outside",
           "name": "Landscape lighting",
           "fit": "Palms, trees, beds and the lanai, lit after dark.",
@@ -1140,6 +1150,8 @@ window.LUMA_GEO = {
         },
         {
           "id": "cameras",
+          "photo": "/assets/photos/cameras/cam-kit-home4.jpg",
+          "photo_alt": "Four UniFi cameras and a recorder: the Home 4 kit",
           "tag": "Security",
           "name": "Home cameras, no monthly fee",
           "fit": "Four cameras covering the entry, driveway and lanai.",
@@ -1155,6 +1167,39 @@ window.LUMA_GEO = {
             "Security cameras"
           ]
         }
+      ],
+      "audiences": [
+        {
+          "title": "Just moved in",
+          "photo": "/assets/photos/lighting-day.jpg",
+          "alt": "A new Florida living room open to the pool",
+          "body": "Builder-grade switches, a few cans and a router in a closet. We start with the tray ceilings, the kitchen and the stairs, then the network and the outside."
+        },
+        {
+          "title": "Still building",
+          "photo": "/assets/photos/trade-roughin.jpg",
+          "alt": "Low-voltage rough-in on open studs before drywall",
+          "body": "Before insulation and drywall, cable and boxes are cheap. Bring the plan set and we mark where the lighting, keypads, Wi-Fi and shades go."
+        },
+        {
+          "title": "Outside and the HOA",
+          "photo": "/assets/photos/landscape-white.jpg",
+          "alt": "A Florida home and palms lit at dusk",
+          "body": "Roofline, fence and landscape lighting need the architectural review committee first. We prepare the submission with you and install after approval."
+        }
+      ],
+      "includes_h2": "Every package includes",
+      "includes_lede": "The same way of working whether it is one tray ceiling or the whole floor.",
+      "includes_photo": "/assets/photos/cases/huge-family/web-great-room.jpg",
+      "includes": [
+        "A free walkthrough at the house",
+        "A line-item proposal you can trim",
+        "Licensed electrician for line-voltage work",
+        "Our certificate of insurance for the HOA",
+        "Openings patched smooth, ready for paint",
+        "Programming done with you in the room",
+        "Apple Home and Siri where the system supports it",
+        "Scene tweaks after you move in"
       ],
       "sections": [
         {
