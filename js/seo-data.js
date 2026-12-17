@@ -1050,6 +1050,7 @@ window.LUMA_GEO = {
       "packages": [
         {
           "id": "tray-kitchen",
+          "group": "inside",
           "photo": "/assets/photos/cases/huge-family/web-led-cove.jpg",
           "photo_alt": "Warm LED coves glowing in a new-construction home",
           "tag": "Most asked for",
@@ -1070,6 +1071,7 @@ window.LUMA_GEO = {
         },
         {
           "id": "ra3",
+          "group": "inside",
           "photo": "/assets/photos/lighting-lutron-hero.jpg",
           "photo_alt": "A bright living room with Lutron lighting control",
           "tag": "Whole floor",
@@ -1089,7 +1091,29 @@ window.LUMA_GEO = {
           ]
         },
         {
+          "id": "shades",
+          "group": "inside",
+          "photo": "/assets/photos/hero-shading.jpg",
+          "photo_alt": "Motorized roller shades lowered over tall living-room windows",
+          "tag": "Inside",
+          "name": "Motorized shades on Lutron",
+          "fit": "The main first-floor windows, on a schedule and on the same keypads as the lights.",
+          "price": "from $10,000",
+          "price_note": "first-floor main windows, installed",
+          "items": [
+            "Lutron motorized roller shades, wired or battery",
+            "Solar screen by day, blackout where you sleep",
+            "Sunrise, sunset and away schedules",
+            "On the RadioRA 3 keypads and in Apple Home"
+          ],
+          "link": [
+            "shading",
+            "Motorized shades"
+          ]
+        },
+        {
           "id": "permanent",
+          "group": "outside",
           "photo": "/assets/photos/outdoor/roofline.jpg",
           "photo_alt": "Permanent lighting under the eaves of a Florida home at dusk",
           "tag": "Outside",
@@ -1110,6 +1134,7 @@ window.LUMA_GEO = {
         },
         {
           "id": "fence",
+          "group": "outside",
           "photo": "/assets/photos/outdoor/landscape.jpg",
           "photo_alt": "Low-voltage lights along the yard and fence at dusk",
           "tag": "Outside",
@@ -1130,6 +1155,7 @@ window.LUMA_GEO = {
         },
         {
           "id": "landscape",
+          "group": "outside",
           "photo": "/assets/photos/landscape-white.jpg",
           "photo_alt": "Palms and the entry of a Florida home lit at dusk",
           "tag": "Outside",
@@ -1150,6 +1176,7 @@ window.LUMA_GEO = {
         },
         {
           "id": "cameras",
+          "group": "security",
           "photo": "/assets/photos/cameras/cam-kit-home4.jpg",
           "photo_alt": "Four UniFi cameras and a recorder: the Home 4 kit",
           "tag": "Security",

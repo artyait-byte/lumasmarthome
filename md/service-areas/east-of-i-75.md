@@ -40,6 +40,8 @@ If the house already has its ceilings, start with [LED cove and tray-ceiling lig
 
 Most owners here start with one of these. Each is fitted to your house on a free walkthrough, and you get a line-item price before any work starts.
 
+### Inside the house
+
 ![Warm LED coves glowing in a new-construction home](https://lumasmarthome.com/assets/photos/cases/huge-family/web-led-cove.webp?v=21)
 
 Most asked for
@@ -77,6 +79,27 @@ What is included:
 - Works with Apple Home and Siri
 
 [(941) 431-4640](tel:+19414314640)[Caseta or RadioRA 3? →](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3)
+
+![Motorized roller shades lowered over tall living-room windows](https://lumasmarthome.com/assets/photos/hero-shading.webp?v=21)
+
+Inside
+
+### Motorized shades on Lutron
+
+The main first-floor windows, on a schedule and on the same keypads as the lights.
+
+- **from $10,000** · first-floor main windows, installed
+
+What is included:
+
+- Lutron motorized roller shades, wired or battery
+- Solar screen by day, blackout where you sleep
+- Sunrise, sunset and away schedules
+- On the RadioRA 3 keypads and in Apple Home
+
+[(941) 431-4640](tel:+19414314640)[Motorized shades →](https://lumasmarthome.com/shading)
+
+### Outside
 
 ![Permanent lighting under the eaves of a Florida home at dusk](https://lumasmarthome.com/assets/photos/outdoor/roofline.webp?v=21)
 
@@ -141,17 +164,9 @@ Security
 
 ### Home cameras, no monthly fee
 
-Four cameras covering the entry, driveway and lanai.
+Four cameras covering the entry, driveway and lanai. **from $2,500** + tax, equipment and installation.
 
-- **from $2,500** · + tax, equipment and installation
-
-What is included:
-
-- UniFi Protect cameras and a recorder at home
-- Phone app, no cloud subscription
-- Bigger systems from $4,200
-
-[(941) 431-4640](tel:+19414314640)[Security cameras →](https://lumasmarthome.com/security)
+[Security cameras →](https://lumasmarthome.com/security)
 
 ## Every package includes
 

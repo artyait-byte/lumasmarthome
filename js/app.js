@@ -4072,23 +4072,43 @@ function AreaPackages({city, navigate}){
           <h2 className="fx-d3">{city.packages_h2 || 'Packages'}</h2>
           {city.packages_lede && <p className="fx-lede">{city.packages_lede}</p>}
         </div>
-        <div className="pk-grid">
-          {city.packages.map((p,i) => (
-            <article key={p.id} className={'pk-card' + (i === 0 ? ' is-lead' : '')}>
-              {p.photo && <div className="pk-media"><img src={lu(p.photo)} alt={p.photo_alt || p.name} loading="lazy" decoding="async" width="1200" height="900"/></div>}
-              <div className="pk-body">
-                <p className="pk-tag">{p.tag}</p>
-                <h3 className="pk-name">{p.name}</h3>
-                <p className="pk-fit">{p.fit}</p>
-                <ul className="pk-opts"><li><span className="pk-dot" aria-hidden="true"></span><span>{p.price ? <strong>{p.price}</strong> : <strong>Fixed price after a walkthrough</strong>}{p.price_note ? ' · ' + p.price_note : ''}</span></li></ul>
-                <p className="pk-sub">What is included:</p>
-                <ul className="pk-list">{p.items.map(x => <li key={x}>{x}</li>)}</ul>
-                <a className="pk-call" href={nap.telHref}>{nap.telephoneDisplay.replace(/^\+1\s*/, '')}<span className="pk-call-ic"><CxIcon name="call" size={16}/></span></a>
-                {p.link && <NavLink page={p.link[0]} navigate={navigate} className="pk-plan">{p.link[1]} <span aria-hidden="true">→</span></NavLink>}
+        {[['inside','Inside the house'],['outside','Outside']].map(([grp,label]) => {
+          const list = city.packages.filter(p => p.group === grp);
+          if (!list.length) return null;
+          return (
+            <div key={grp} style={{marginBottom:48}}>
+              <h3 className="pk-group">{label}</h3>
+              <div className="pk-grid">
+                {list.map((p,i) => (
+                  <article key={p.id} className={'pk-card' + (grp === 'inside' && i === 0 ? ' is-lead' : '')}>
+                    {p.photo && <div className="pk-media"><img src={lu(p.photo)} alt={p.photo_alt || p.name} loading="lazy" decoding="async" width="1200" height="900"/></div>}
+                    <div className="pk-body">
+                      <p className="pk-tag">{p.tag}</p>
+                      <h3 className="pk-name">{p.name}</h3>
+                      <p className="pk-fit">{p.fit}</p>
+                      <ul className="pk-opts"><li><span className="pk-dot" aria-hidden="true"></span><span>{p.price ? <strong>{p.price}</strong> : <strong>Fixed price after a walkthrough</strong>}{p.price_note ? ' · ' + p.price_note : ''}</span></li></ul>
+                      <p className="pk-sub">What is included:</p>
+                      <ul className="pk-list">{p.items.map(x => <li key={x}>{x}</li>)}</ul>
+                      <a className="pk-call" href={nap.telHref}>{nap.telephoneDisplay.replace(/^\+1\s*/, '')}<span className="pk-call-ic"><CxIcon name="call" size={16}/></span></a>
+                      {p.link && <NavLink page={p.link[0]} navigate={navigate} className="pk-plan">{p.link[1]} <span aria-hidden="true">→</span></NavLink>}
+                    </div>
+                  </article>
+                ))}
               </div>
-            </article>
-          ))}
-        </div>
+            </div>
+          );
+        })}
+        {city.packages.filter(p => p.group === 'security').map(p => (
+          <div key={p.id} className="pk-strip">
+            {p.photo && <img src={lu(p.photo)} alt={p.photo_alt || p.name} loading="lazy" decoding="async"/>}
+            <div className="pk-strip-copy">
+              <p className="pk-tag">{p.tag}</p>
+              <h3 className="pk-name">{p.name}</h3>
+              <p className="pk-fit">{p.fit} <strong>{p.price}</strong>{p.price_note ? ' ' + p.price_note : ''}.</p>
+            </div>
+            {p.link && <NavLink page={p.link[0]} navigate={navigate} className="pk-plan">{p.link[1]} <span aria-hidden="true">→</span></NavLink>}
+          </div>
+        ))}
       </div>
     </section>
   );
