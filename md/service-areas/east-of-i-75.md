@@ -18,6 +18,111 @@ If the house already has its ceilings, start with [LED cove and tray-ceiling lig
 
 ![A typical new home in Lakewood Ranch](https://lumasmarthome.com/assets/photos/homes/lakewood-ranch.webp?v=21)
 
+## Packages for new homes east of I-75
+
+Most owners here start with one of these. Each is fitted to your house on a free walkthrough, and you get a line-item price before any work starts.
+
+Most asked for
+
+### Tray-ceiling and kitchen glow
+
+Two tray ceilings and the kitchen counters, warm and dimmable.
+
+- **from $9,500** · installed, with electrician and permit
+
+What is included:
+
+- LED coves in two tray ceilings (cove molding or aluminum profile)
+- Under-cabinet lighting in the kitchen
+- Drivers in a closet, cable through the attic, openings patched
+- Optional Lutron Caseta dimmers with Apple Home
+
+[(941) 431-4640](tel:+19414314640)[How we light a tray ceiling →](https://lumasmarthome.com/service-areas/east-of-i-75/lighting)
+
+Whole floor
+
+### Lutron RadioRA 3 lighting control
+
+Scenes across the main rooms on the wiring you already have.
+
+- **from $12,500** · installed and programmed
+
+What is included:
+
+- RadioRA 3 processor, dimmers and engraved keypads
+- Evening, Movie, Goodnight and Away scenes
+- LED coves on the same keypads, tunable white on request
+- Works with Apple Home and Siri
+
+[(941) 431-4640](tel:+19414314640)[Caseta or RadioRA 3? →](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3)
+
+Outside
+
+### Permanent roofline lighting
+
+Warm white every night, colour for game days and holidays.
+
+- **from $3,400** · front of a typical two-story home, installed
+
+What is included:
+
+- Track under the eaves, colour-matched to the fascia
+- Warm white and full colour from one app
+- Schedules and holiday presets
+- HOA submission prepared with you
+
+[(941) 431-4640](tel:+19414314640)[Permanent lighting →](https://lumasmarthome.com/permanent-lighting)
+
+Outside
+
+### Fence lighting
+
+A soft glow along the fence and posts, on a timer or in colour from an app.
+
+- **Fixed price after a walkthrough** · priced from your fence length
+
+What is included:
+
+- Low-voltage post or rail lights, warm white or colour
+- Transformers on the outdoor outlets you have
+- Licensed electrician for any new outlet
+- Solar option where there is no outlet nearby, from $1,500
+
+[(941) 431-4640](tel:+19414314640)[Request a quote →](https://lumasmarthome.com/contact)
+
+Outside
+
+### Landscape lighting
+
+Palms, trees, beds and the lanai, lit after dark.
+
+- **Fixed price after a walkthrough** · priced from the number of lights
+
+What is included:
+
+- Solid-brass low-voltage fixtures
+- Warm white on a sunset timer, or colour from an app
+- Cable buried, final aiming after dark
+- Solar option where there is no outlet nearby, from $1,500
+
+[(941) 431-4640](tel:+19414314640)[Request a quote →](https://lumasmarthome.com/contact)
+
+Security
+
+### Home cameras, no monthly fee
+
+Four cameras covering the entry, driveway and lanai.
+
+- **from $2,500** · + tax, equipment and installation
+
+What is included:
+
+- UniFi Protect cameras and a recorder at home
+- Phone app, no cloud subscription
+- Bigger systems from $4,200
+
+[(941) 431-4640](tel:+19414314640)[Security cameras →](https://lumasmarthome.com/security)
+
 ## Just closed on a new home? What to do first
 
 A production home arrives with builder-grade lighting: switches, a handful of recessed cans, maybe a pendant over the island, and an internet provider's router in a closet. None of that is wrong. It is just the starting point, and the order you change things in decides how much drywall gets opened twice.

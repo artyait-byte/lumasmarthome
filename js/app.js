@@ -4060,6 +4060,39 @@ function ServiceAreasHub({navigate}){
   );
 }
 
+/* Packages on an area page (e.g. east-of-i-75): same card look as the camera
+   packages, text only until real or labelled photos exist. A package without
+   a price shows its note and a quote link instead. */
+function AreaPackages({city, navigate}){
+  const nap = napInfo();
+  return (
+    <section className="fx-band fx-py-lg" id="packages">
+      <div className="fx-wide">
+        <div className="fx-heads" style={{marginBottom:40}}>
+          <h2 className="fx-d3">{city.packages_h2 || 'Packages'}</h2>
+          {city.packages_lede && <p className="fx-lede">{city.packages_lede}</p>}
+        </div>
+        <div className="pk-grid">
+          {city.packages.map((p,i) => (
+            <article key={p.id} className={'pk-card' + (i === 0 ? ' is-lead' : '')}>
+              <div className="pk-body">
+                <p className="pk-tag">{p.tag}</p>
+                <h3 className="pk-name">{p.name}</h3>
+                <p className="pk-fit">{p.fit}</p>
+                <ul className="pk-opts"><li><span className="pk-dot" aria-hidden="true"></span><span>{p.price ? <strong>{p.price}</strong> : <strong>Fixed price after a walkthrough</strong>}{p.price_note ? ' · ' + p.price_note : ''}</span></li></ul>
+                <p className="pk-sub">What is included:</p>
+                <ul className="pk-list">{p.items.map(x => <li key={x}>{x}</li>)}</ul>
+                <a className="pk-call" href={nap.telHref}>{nap.telephoneDisplay.replace(/^\+1\s*/, '')}<span className="pk-call-ic"><CxIcon name="call" size={16}/></span></a>
+                {p.link && <NavLink page={p.link[0]} navigate={navigate} className="pk-plan">{p.link[1]} <span aria-hidden="true">→</span></NavLink>}
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function CityHubPage({cityId, navigate}){
   const g = geoData();
   const city = (g.cities && g.cities[cityId]) || null;
@@ -4103,6 +4136,8 @@ function CityHubPage({cityId, navigate}){
           </div>
         </section>
       )}
+
+      {city.packages && city.packages.length > 0 && <AreaPackages city={city} navigate={navigate}/>}
 
       {city.sections && city.sections.length > 0 && (
         <section className="fx-py-md">
