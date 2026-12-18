@@ -1099,14 +1099,14 @@ window.LUMA_GEO = {
           "photo_alt": "",
           "tag": "Inside",
           "name": "Interior accent lighting",
-          "fit": "Light on the walls, art, niches and stairs, not just more cans in the ceiling.",
+          "fit": "Inside the house: light on the art, shelves and the TV wall, not just more cans in the ceiling.",
           "price": "",
           "price_note": "priced from the rooms and fixtures",
           "items": [
-            "Wall washers and art lights",
-            "Lit niches, shelves and the entry",
-            "Step and toe-kick lights",
-            "Dimmable, on Caseta or RadioRA 3"
+            "Picture lights over the art in the living and dining rooms",
+            "LED in built-in shelves and display niches",
+            "A soft glow behind the TV wall and under floating vanities",
+            "Indoor stair-tread lights, dimmable on Caseta or RadioRA 3"
           ],
           "link": [
             "sa-east-of-i-75-lighting",
