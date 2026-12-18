@@ -4122,7 +4122,7 @@ function RegionPage({cityId, city, navigate}){
   const services = g.services || {};
   return (
     <div className="page">
-      <FxInnerHero kicker={city.county} h1={city.h1} image={cityPlacePhoto(cityId, city)} alt={city.name}/>
+      <FxInnerHero kicker={city.county} h1={city.h1} image={city.hero ? lu(city.hero) : cityPlacePhoto(cityId, city)} alt={city.hero_alt || city.name}/>
 
       <section className="fx-band--plain fx-py-lg">
         <div className="fx-wide">

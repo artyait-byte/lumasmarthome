@@ -1025,6 +1025,8 @@ window.LUMA_GEO = {
       "region": true,
       "map_query": "Skye Ranch, Sarasota, Florida",
       "place": "lakewood-ranch",
+      "hero": "/assets/photos/new-homes/permanent-front-warm.jpg",
+      "hero_alt": "Visualization: a new two-story Sarasota home at dusk with warm white permanent lighting under the eaves",
       "home_photo": "/assets/photos/homes/lakewood-ranch.jpg",
       "home_alt": "A typical new home in Lakewood Ranch",
       "tagline": "Hawkstone, Skye Ranch, the Fruitville corridor and the new Lakewood Ranch villages.",
@@ -1043,7 +1045,7 @@ window.LUMA_GEO = {
         "Windward and SkySail on the Fruitville Road corridor",
         "Lakewood Ranch villages such as Waterside, Lake Club, Star Farms and Azario"
       ],
-      "image": "/assets/photos/homes/lakewood-ranch.jpg",
+      "image": "/assets/photos/new-homes/permanent-front-warm.jpg",
       "services": [],
       "packages_h2": "Packages for new homes east of I-75",
       "packages_lede": "Most owners here start with one of these. Each is fitted to your house on a free walkthrough, and you get a line-item price before any work starts.",
@@ -1114,8 +1116,8 @@ window.LUMA_GEO = {
         {
           "id": "permanent",
           "group": "outside",
-          "photo": "/assets/photos/outdoor/roofline.jpg",
-          "photo_alt": "Permanent lighting under the eaves of a Florida home at dusk",
+          "photo": "/assets/photos/new-homes/permanent-front-warm.jpg",
+          "photo_alt": "Visualization: warm white permanent lighting under the front eaves of a new two-story home",
           "tag": "Outside",
           "name": "Permanent roofline lighting",
           "fit": "Warm white every night, colour for game days and holidays.",

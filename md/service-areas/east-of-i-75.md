@@ -8,7 +8,7 @@ Sarasota & Manatee Counties
 
 # Smart home and lighting for new homes east of I-75
 
-![East of I-75](https://lumasmarthome.com/assets/photos/places/lakewood-ranch.webp?v=21)
+![Visualization: a new two-story Sarasota home at dusk with warm white permanent lighting under the eaves](https://lumasmarthome.com/assets/photos/new-homes/permanent-front-warm.webp?v=21)
 
 ## Who this is for
 
@@ -101,7 +101,7 @@ What is included:
 
 ### Outside
 
-![Permanent lighting under the eaves of a Florida home at dusk](https://lumasmarthome.com/assets/photos/outdoor/roofline.webp?v=21)
+![Visualization: warm white permanent lighting under the front eaves of a new two-story home](https://lumasmarthome.com/assets/photos/new-homes/permanent-front-warm.webp?v=21)
 
 Outside
 
