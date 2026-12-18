@@ -42,22 +42,20 @@ Most owners here start with one of these. Each is fitted to your house on a free
 
 ### Inside the house
 
-![Warm LED coves glowing in a new-construction home](https://lumasmarthome.com/assets/photos/cases/huge-family/web-led-cove.webp?v=21)
-
 Most asked for
 
-### Tray-ceiling and kitchen glow
+### LED cove and kitchen glow
 
-Two tray ceilings and the kitchen counters, warm and dimmable.
+Start with one zone: a tray ceiling, the kitchen counters or the stairs. Add zones later.
 
-- **from $9,500** · installed, with electrician and permit
+- **from $3,499** · per zone, installed
 
 What is included:
 
-- LED coves in two tray ceilings (cove molding or aluminum profile)
-- Under-cabinet lighting in the kitchen
-- Drivers in a closet, cable through the attic, openings patched
-- Optional Lutron Caseta dimmers with Apple Home
+- One zone: a tray-ceiling cove, kitchen under-cabinet or stair lighting
+- Warm, dot-free LED in an aluminum channel or cove molding
+- Driver in a closet, cable through the attic, openings patched
+- Dimmable; Lutron Caseta with Apple Home as an option
 
 [(941) 431-4640](tel:+19414314640)[How we light a tray ceiling →](https://lumasmarthome.com/service-areas/east-of-i-75/lighting)
 

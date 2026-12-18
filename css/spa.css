@@ -2206,7 +2206,7 @@ body{font-size:16px;line-height:1.5}
 .pk-card{background:#F3F1EE;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .pk-card.is-lead{box-shadow:0 0 0 2px var(--accent) inset}
 .pk-media{background:#ECEAE6;aspect-ratio:4/3;overflow:hidden}
-.pk-media img{width:100%;height:100%;object-fit:cover;display:block}
+.pk-media img,.pk-media video{width:100%;height:100%;object-fit:cover;display:block}
 .pk-body{padding:24px 28px 28px;display:flex;flex-direction:column;flex:1}
 .pk-tag{margin:0 0 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
 .pk-name{margin:0 0 10px;font-size:24px;line-height:1.2;font-weight:600;color:var(--dark)}

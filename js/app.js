@@ -4081,7 +4081,7 @@ function AreaPackages({city, navigate}){
               <div className={'pk-grid' + (list.length === 4 ? ' pk-grid--four' : '')}>
                 {list.map((p,i) => (
                   <article key={p.id} className={'pk-card' + (grp === 'inside' && i === 0 ? ' is-lead' : '')}>
-                    {p.photo && <div className="pk-media"><img src={lu(p.photo)} alt={p.photo_alt || p.name} loading="lazy" decoding="async" width="1200" height="900"/></div>}
+                    {p.photo && <div className="pk-media">{p.video ? <LazyVideo poster={lu(p.photo)} base={p.video} label={p.photo_alt || p.name}/> : <img src={lu(p.photo)} alt={p.photo_alt || p.name} loading="lazy" decoding="async" width="1200" height="900"/>}</div>}
                     <div className="pk-body">
                       <p className="pk-tag">{p.tag}</p>
                       <h3 className="pk-name">{p.name}</h3>
@@ -4340,7 +4340,7 @@ function CityServicePage({cityId, serviceId, navigate}){
   );
   return (
     <div className="page">
-      <FxInnerHero kicker={city.name + ' · ' + svc.nav} h1={row.h1} image={cityPlacePhoto(cityId, city)} alt={city.name}/>
+      <FxInnerHero kicker={city.name + ' · ' + svc.nav} h1={row.h1} image={row.hero ? lu(row.hero) : (city.hero ? lu(city.hero) : cityPlacePhoto(cityId, city))} alt={row.hero_alt || city.hero_alt || city.name}/>
       <section className="fx-py-md">
         <div className="fx-wide">
           <div className="fx-row">
@@ -4352,7 +4352,7 @@ function CityServicePage({cityId, serviceId, navigate}){
               {row.bullets && <ul className="fx-points fx-points--list">{row.bullets.map(b=><li key={b}>{b}</li>)}</ul>}
               {sections}{moreLinks}
             </div>
-            <div className="fx-row-media"><img src={photo} alt={row.photo_alt || svc.name} loading="lazy" decoding="async"/></div>
+            <div className="fx-row-media" style={row.video ? {alignSelf:'start'} : undefined}>{row.video ? <LazyVideo poster={photo} base={row.video} label={row.photo_alt || svc.name}/> : <img src={photo} alt={row.photo_alt || svc.name} loading="lazy" decoding="async"/>}</div>
           </div>
         </div>
       </section>

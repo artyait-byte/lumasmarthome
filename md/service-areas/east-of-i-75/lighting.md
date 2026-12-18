@@ -8,7 +8,7 @@ East of I-75 · Lighting
 
 # LED cove and tray-ceiling lighting for new homes east of I-75
 
-![East of I-75](https://lumasmarthome.com/assets/photos/places/lakewood-ranch.webp?v=21)
+![Visualization: LED above and under the kitchen cabinets, toe-kick glow and a tray-ceiling cove in a new Florida home](https://lumasmarthome.com/assets/photos/new-homes/kitchen-3layer.webp?v=21)
 
 **The tray ceiling is already there. The builder just did not light it. A warm, dimmable LED line hidden in the tray, under the kitchen cabinets and along the stairs is the change that makes a new house feel finished at night.**
 
@@ -42,8 +42,6 @@ For a few rooms, Lutron Caseta dimmers and Pico remotes are enough. For scenes a
 The price depends on the footage of LED, the number of zones and the control system. You get a line-item proposal: strip and channels, drivers, control, installation, programming and electrical as separate lines, so you can drop a room instead of cutting the whole job. For a rough frame before we visit, our [budget estimator](https://lumasmarthome.com/budget) shows ranges for lighting control, and [what Lutron RadioRA 3 costs](https://lumasmarthome.com/journal/lutron-radiora-3-cost-sarasota) goes into the control side.
 
 [Lighting overview →](https://lumasmarthome.com/lighting) · [Everything in East of I-75 →](https://lumasmarthome.com/service-areas/east-of-i-75)
-
-![Warm LED coves glowing along a wall in a new-construction home before move-in](https://lumasmarthome.com/assets/photos/cases/huge-family/web-led-cove.webp?v=21)
 
 ## LED cove and tray-ceiling lighting: common questions
 
