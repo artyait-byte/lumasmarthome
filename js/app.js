@@ -4078,7 +4078,7 @@ function AreaPackages({city, navigate}){
           return (
             <div key={grp} style={{marginBottom:48}}>
               <h3 className="pk-group">{label}</h3>
-              <div className="pk-grid">
+              <div className={'pk-grid' + (list.length === 4 ? ' pk-grid--four' : '')}>
                 {list.map((p,i) => (
                   <article key={p.id} className={'pk-card' + (grp === 'inside' && i === 0 ? ' is-lead' : '')}>
                     {p.photo && <div className="pk-media"><img src={lu(p.photo)} alt={p.photo_alt || p.name} loading="lazy" decoding="async" width="1200" height="900"/></div>}

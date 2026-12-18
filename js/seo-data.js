@@ -1093,6 +1093,27 @@ window.LUMA_GEO = {
           ]
         },
         {
+          "id": "accent",
+          "group": "inside",
+          "photo": "",
+          "photo_alt": "",
+          "tag": "Inside",
+          "name": "Interior accent lighting",
+          "fit": "Light on the walls, art, niches and stairs, not just more cans in the ceiling.",
+          "price": "",
+          "price_note": "priced from the rooms and fixtures",
+          "items": [
+            "Wall washers and art lights",
+            "Lit niches, shelves and the entry",
+            "Step and toe-kick lights",
+            "Dimmable, on Caseta or RadioRA 3"
+          ],
+          "link": [
+            "sa-east-of-i-75-lighting",
+            "Interior LED lighting"
+          ]
+        },
+        {
           "id": "shades",
           "group": "inside",
           "photo": "/assets/photos/hero-shading.jpg",
@@ -1137,8 +1158,8 @@ window.LUMA_GEO = {
         {
           "id": "fence",
           "group": "outside",
-          "photo": "/assets/photos/outdoor/landscape.jpg",
-          "photo_alt": "Low-voltage lights along the yard and fence at dusk",
+          "photo": "/assets/photos/new-homes/fence-warm.jpg",
+          "photo_alt": "Visualization: warm light under the top rail and in the post caps of a white vinyl fence at dusk",
           "tag": "Outside",
           "name": "Fence lighting",
           "fit": "A soft glow along the fence and posts, on a timer or in colour from an app.",
@@ -1158,8 +1179,8 @@ window.LUMA_GEO = {
         {
           "id": "landscape",
           "group": "outside",
-          "photo": "/assets/photos/landscape-white.jpg",
-          "photo_alt": "Palms and the entry of a Florida home lit at dusk",
+          "photo": "/assets/photos/new-homes/landscape-front.jpg",
+          "photo_alt": "Visualization: palm uplights, path lights and wall washers on a new two-story home at night",
           "tag": "Outside",
           "name": "Landscape lighting",
           "fit": "Palms, trees, beds and the lanai, lit after dark.",
@@ -1170,6 +1191,27 @@ window.LUMA_GEO = {
             "Warm white on a sunset timer, or colour from an app",
             "Cable buried, final aiming after dark",
             "Solar option where there is no outlet nearby, from $1,500"
+          ],
+          "link": [
+            "contact",
+            "Request a quote"
+          ]
+        },
+        {
+          "id": "pool",
+          "group": "outside",
+          "photo": "",
+          "photo_alt": "",
+          "tag": "Outside",
+          "name": "Pool and lanai lighting",
+          "fit": "The lanai, the screen cage and the pool deck, lit for evenings outside.",
+          "price": "",
+          "price_note": "priced from the lanai and pool layout",
+          "items": [
+            "Dimmable lights in the lanai ceiling",
+            "Soft light along the cage and pool deck",
+            "Colour pool light on the same app, through your pool contractor",
+            "Scenes for swimming, dinner and late night"
           ],
           "link": [
             "contact",

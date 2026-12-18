@@ -80,6 +80,23 @@ What is included:
 
 [(941) 431-4640](tel:+19414314640)[Caseta or RadioRA 3? →](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3)
 
+Inside
+
+### Interior accent lighting
+
+Light on the walls, art, niches and stairs, not just more cans in the ceiling.
+
+- **Fixed price after a walkthrough** · priced from the rooms and fixtures
+
+What is included:
+
+- Wall washers and art lights
+- Lit niches, shelves and the entry
+- Step and toe-kick lights
+- Dimmable, on Caseta or RadioRA 3
+
+[(941) 431-4640](tel:+19414314640)[Interior LED lighting →](https://lumasmarthome.com/service-areas/east-of-i-75/lighting)
+
 ![Motorized roller shades lowered over tall living-room windows](https://lumasmarthome.com/assets/photos/hero-shading.webp?v=21)
 
 Inside
@@ -120,7 +137,7 @@ What is included:
 
 [(941) 431-4640](tel:+19414314640)[Permanent lighting →](https://lumasmarthome.com/permanent-lighting)
 
-![Low-voltage lights along the yard and fence at dusk](https://lumasmarthome.com/assets/photos/outdoor/landscape.webp?v=21)
+![Visualization: warm light under the top rail and in the post caps of a white vinyl fence at dusk](https://lumasmarthome.com/assets/photos/new-homes/fence-warm.webp?v=21)
 
 Outside
 
@@ -139,7 +156,7 @@ What is included:
 
 [(941) 431-4640](tel:+19414314640)[Request a quote →](https://lumasmarthome.com/contact)
 
-![Palms and the entry of a Florida home lit at dusk](https://lumasmarthome.com/assets/photos/landscape-white.webp?v=21)
+![Visualization: palm uplights, path lights and wall washers on a new two-story home at night](https://lumasmarthome.com/assets/photos/new-homes/landscape-front.webp?v=21)
 
 Outside
 
@@ -155,6 +172,23 @@ What is included:
 - Warm white on a sunset timer, or colour from an app
 - Cable buried, final aiming after dark
 - Solar option where there is no outlet nearby, from $1,500
+
+[(941) 431-4640](tel:+19414314640)[Request a quote →](https://lumasmarthome.com/contact)
+
+Outside
+
+### Pool and lanai lighting
+
+The lanai, the screen cage and the pool deck, lit for evenings outside.
+
+- **Fixed price after a walkthrough** · priced from the lanai and pool layout
+
+What is included:
+
+- Dimmable lights in the lanai ceiling
+- Soft light along the cage and pool deck
+- Colour pool light on the same app, through your pool contractor
+- Scenes for swimming, dinner and late night
 
 [(941) 431-4640](tel:+19414314640)[Request a quote →](https://lumasmarthome.com/contact)
 
