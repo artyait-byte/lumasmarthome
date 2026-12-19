@@ -8,7 +8,7 @@ Sarasota County
 
 # Smart home and lighting for new homes in Nokomis
 
-![Visualization: a new Nokomis-area home's kitchen with LED above and under the cabinets](https://lumasmarthome.com/assets/photos/new-homes/kitchen-3layer.webp?v=21)
+![Visualization: new two-story townhomes in Nokomis at dusk, cove and kitchen lighting in the end unit](https://lumasmarthome.com/assets/photos/new-homes/hero-nokomis.webp?v=21)
 
 ## Who this is for
 

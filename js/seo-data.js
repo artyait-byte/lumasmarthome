@@ -1057,8 +1057,8 @@ window.LUMA_GEO = {
       "place": "lakewood-ranch",
       "hero": "/assets/photos/new-homes/permanent-front-warm.jpg",
       "hero_alt": "Visualization: a new two-story Sarasota home at dusk with warm white permanent lighting under the eaves",
-      "home_photo": "/assets/photos/homes/lakewood-ranch.jpg",
-      "home_alt": "A typical new home in Lakewood Ranch",
+      "home_photo": "/assets/photos/new-homes/permanent-front-warm.jpg",
+      "home_alt": "Visualization: a new two-story home east of I-75 at dusk with permanent roofline lighting",
       "tagline": "Hawkstone, Skye Ranch, Grand Park and the Fruitville Road corridor.",
       "h1": "Smart home and lighting for new homes east of I-75",
       "title": "New Home Smart Lighting East of I-75, Sarasota | LUMA",
@@ -1587,9 +1587,9 @@ window.LUMA_GEO = {
       "name": "Lakewood Ranch new homes",
       "county": "Manatee & Sarasota Counties",
       "map_query": "Lakewood Ranch, Florida",
-      "hero": "/assets/photos/new-homes/landscape-front.jpg",
-      "hero_alt": "Visualization: a new Lakewood Ranch home at night with palm uplights and path lights",
-      "home_alt": "Visualization: a new Lakewood Ranch home at night with landscape lighting",
+      "hero": "/assets/photos/new-homes/hero-lwr.jpg",
+      "hero_alt": "Visualization: a large new Lakewood Ranch home at dusk with permanent roofline lighting and lit royal palms",
+      "home_alt": "Visualization: a large new Lakewood Ranch home at dusk with roofline and palm lighting",
       "tagline": "Waterside, Star Farms, Azario, Palm Grove and Monterey.",
       "h1": "Smart home and lighting for new homes in Lakewood Ranch",
       "title": "New Home Lighting & Smart Home, Lakewood Ranch | LUMA",
@@ -1624,8 +1624,8 @@ window.LUMA_GEO = {
           "a": "Before drywall if you can, so cable and boxes go in while the walls are open. After closing works too: coves, keypads and shades can all be added to a finished house."
         }
       ],
-      "image": "/assets/photos/new-homes/landscape-front.jpg",
-      "home_photo": "/assets/photos/new-homes/landscape-front.jpg",
+      "image": "/assets/photos/new-homes/hero-lwr.jpg",
+      "home_photo": "/assets/photos/new-homes/hero-lwr.jpg",
       "communities_h2": "Communities we serve in Lakewood Ranch",
       "callout_kicker": "New homes in Lakewood Ranch",
       "packages_h2": "Packages for new homes in Lakewood Ranch"
@@ -1863,9 +1863,9 @@ window.LUMA_GEO = {
       "name": "Venice new homes",
       "county": "Sarasota County",
       "map_query": "Wellen Park, Venice, Florida",
-      "hero": "/assets/photos/new-homes/fence-warm.jpg",
-      "hero_alt": "Visualization: the back yard of a new Venice-area home at dusk with fence lighting by the pond",
-      "home_alt": "Visualization: a new home's back yard and pond at dusk with fence lighting",
+      "hero": "/assets/photos/new-homes/hero-venice.jpg",
+      "hero_alt": "Visualization: a new one-story coastal home in Wellen Park at dusk with roofline and path lighting",
+      "home_alt": "Visualization: a new coastal-style Venice home at dusk with roofline lighting",
       "tagline": "Wellen Park, Grand Palm, Venice Woodlands and North Venice.",
       "h1": "Smart home and lighting for new homes in Venice and Wellen Park",
       "title": "New Home Lighting & Smart Home, Venice & Wellen Park | LUMA",
@@ -1899,8 +1899,8 @@ window.LUMA_GEO = {
           "a": "Usually yes. We prepare the submission for the architectural review with product sheets, marked-up photos and our certificate of insurance, and install after approval."
         }
       ],
-      "image": "/assets/photos/new-homes/fence-warm.jpg",
-      "home_photo": "/assets/photos/new-homes/fence-warm.jpg",
+      "image": "/assets/photos/new-homes/hero-venice.jpg",
+      "home_photo": "/assets/photos/new-homes/hero-venice.jpg",
       "communities_h2": "Communities we serve in Venice",
       "callout_kicker": "New homes in Venice",
       "packages_h2": "Packages for new homes in Venice"
@@ -2138,9 +2138,9 @@ window.LUMA_GEO = {
       "name": "Nokomis new homes",
       "county": "Sarasota County",
       "map_query": "Laurel Road, Nokomis, Florida",
-      "hero": "/assets/photos/new-homes/kitchen-3layer.jpg",
-      "hero_alt": "Visualization: a new Nokomis-area home's kitchen with LED above and under the cabinets",
-      "home_alt": "Visualization: a new home's kitchen and great room with LED coves",
+      "hero": "/assets/photos/new-homes/hero-nokomis.jpg",
+      "hero_alt": "Visualization: new two-story townhomes in Nokomis at dusk, cove and kitchen lighting in the end unit",
+      "home_alt": "Visualization: new Nokomis townhomes at dusk with interior LED lighting",
       "tagline": "Laurel Road: Vistera, Magnolia Bay, Tiburon and Aqua Bella.",
       "h1": "Smart home and lighting for new homes in Nokomis",
       "title": "New Home Lighting & Smart Home, Nokomis FL | LUMA",
@@ -2175,8 +2175,8 @@ window.LUMA_GEO = {
           "a": "Where the builder allows an outside low-voltage contractor before closing, yes; otherwise we start right after. Check the builder's policy early, in writing."
         }
       ],
-      "image": "/assets/photos/new-homes/kitchen-3layer.jpg",
-      "home_photo": "/assets/photos/new-homes/kitchen-3layer.jpg",
+      "image": "/assets/photos/new-homes/hero-nokomis.jpg",
+      "home_photo": "/assets/photos/new-homes/hero-nokomis.jpg",
       "communities_h2": "Communities we serve in Nokomis",
       "callout_kicker": "New homes in Nokomis",
       "packages_h2": "Packages for new homes in Nokomis"

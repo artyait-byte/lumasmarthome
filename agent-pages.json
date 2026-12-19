@@ -189,7 +189,7 @@
   "title": "Service Areas | Sarasota & Manatee | LUMA Smart Home",
   "description": "LUMA Smart Home serves Sarasota and Manatee Counties: Sarasota, Bradenton, Lakewood Ranch, Venice, Siesta Key, Longboat Key, Anna Maria Island and Palmetto.",
   "kind": "areas-hub",
-  "words": 394
+  "words": 401
  },
  {
   "path": "/service-areas/sarasota",
@@ -269,7 +269,7 @@
   "title": "New Home Lighting & Smart Home, Lakewood Ranch | LUMA",
   "description": "Lighting, Lutron and smart home for new homes in Lakewood Ranch: Waterside, Star Farms, Azario, Palm Grove and Monterey. Coves, roofline, shades.",
   "kind": "city",
-  "words": 1383
+  "words": 1386
  },
  {
   "path": "/service-areas/new-homes-venice",
@@ -277,7 +277,7 @@
   "title": "New Home Lighting & Smart Home, Venice & Wellen Park | LUMA",
   "description": "Lighting, Lutron and smart home for new homes in Venice: Wellen Park villages, Grand Palm, Venice Woodlands and North Venice. Coves, roofline, shades.",
   "kind": "city",
-  "words": 1396
+  "words": 1395
  },
  {
   "path": "/service-areas/new-homes-nokomis",
@@ -285,7 +285,7 @@
   "title": "New Home Lighting & Smart Home, Nokomis FL | LUMA",
   "description": "Lighting, Lutron and smart home for new homes in Nokomis along Laurel Road: Vistera, Magnolia Bay and The Towns at Tiburon. Coves, roofline, cameras.",
   "kind": "city",
-  "words": 1335
+  "words": 1338
  },
  {
   "path": "/service-areas/sarasota/lighting",

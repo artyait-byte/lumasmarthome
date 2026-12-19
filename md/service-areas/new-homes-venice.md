@@ -8,7 +8,7 @@ Sarasota County
 
 # Smart home and lighting for new homes in Venice and Wellen Park
 
-![Visualization: the back yard of a new Venice-area home at dusk with fence lighting by the pond](https://lumasmarthome.com/assets/photos/new-homes/fence-warm.webp?v=21)
+![Visualization: a new one-story coastal home in Wellen Park at dusk with roofline and path lighting](https://lumasmarthome.com/assets/photos/new-homes/hero-venice.webp?v=21)
 
 ## Who this is for
 

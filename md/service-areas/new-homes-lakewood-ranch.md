@@ -8,7 +8,7 @@ Manatee & Sarasota Counties
 
 # Smart home and lighting for new homes in Lakewood Ranch
 
-![Visualization: a new Lakewood Ranch home at night with palm uplights and path lights](https://lumasmarthome.com/assets/photos/new-homes/landscape-front.webp?v=21)
+![Visualization: a large new Lakewood Ranch home at dusk with permanent roofline lighting and lit royal palms](https://lumasmarthome.com/assets/photos/new-homes/hero-lwr.webp?v=21)
 
 ## Who this is for
 
