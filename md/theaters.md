@@ -68,7 +68,7 @@ Tell us about the room: square footage, ceiling height, how you will use it. We 
 
 ### Home theaters across Sarasota & Manatee
 
-[Sarasota](https://lumasmarthome.com/service-areas/sarasota/theaters), [Bradenton](https://lumasmarthome.com/theaters), [Lakewood Ranch](https://lumasmarthome.com/theaters), [Venice](https://lumasmarthome.com/theaters), [Siesta Key](https://lumasmarthome.com/theaters), [Longboat Key](https://lumasmarthome.com/theaters), [Anna Maria Island](https://lumasmarthome.com/theaters), [Palmetto](https://lumasmarthome.com/theaters), [East of I-75](https://lumasmarthome.com/theaters). [All service areas →](https://lumasmarthome.com/service-areas)
+[Sarasota](https://lumasmarthome.com/service-areas/sarasota/theaters), [Bradenton](https://lumasmarthome.com/theaters), [Lakewood Ranch](https://lumasmarthome.com/theaters), [Venice](https://lumasmarthome.com/theaters), [Siesta Key](https://lumasmarthome.com/theaters), [Longboat Key](https://lumasmarthome.com/theaters), [Anna Maria Island](https://lumasmarthome.com/theaters), [Palmetto](https://lumasmarthome.com/theaters), [East of I-75](https://lumasmarthome.com/theaters), [Lakewood Ranch new homes](https://lumasmarthome.com/theaters), [Venice new homes](https://lumasmarthome.com/theaters), [Nokomis new homes](https://lumasmarthome.com/theaters). [All service areas →](https://lumasmarthome.com/service-areas)
 
 Keep reading
 

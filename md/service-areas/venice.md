@@ -36,7 +36,7 @@ Tell us about the house in Venice. We come out, walk it with you, and send a lin
 
 Keep reading
 
-[Permanent vs seasonal lighting](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
+[Permanent vs seasonal lighting](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)[New homes in Venice](https://lumasmarthome.com/service-areas/new-homes-venice)[New homes in Nokomis](https://lumasmarthome.com/service-areas/new-homes-nokomis)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

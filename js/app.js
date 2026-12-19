@@ -4164,7 +4164,7 @@ function RegionPage({cityId, city, navigate}){
 
       <section className="fx-areas">
         <div className="fx-field">
-          <h2 className="fx-d3">Communities we serve east of I-75</h2>
+          <h2 className="fx-d3">{city.communities_h2 || 'Communities we serve east of I-75'}</h2>
           <p className="fx-lede">{(city.neighborhoods||[]).join(' · ')}.</p>
           <p className="fx-lede" style={{marginTop:16}}>
             {Object.keys(services).filter(sid=>services[sid].listed!==false).map((sid,i,arr)=>(
@@ -4193,7 +4193,7 @@ function RegionPage({cityId, city, navigate}){
       )}
 
       <FxMap query={cityMapQuery(city)} title={'Map of ' + city.name}/>
-      <FxCallout navigate={navigate} kicker="New homes east of I-75" h2="Ready for a walkthrough?"
+      <FxCallout navigate={navigate} kicker={city.callout_kicker || 'New homes east of I-75'} h2="Ready for a walkthrough?"
         body="Tell us about the house and what you want it to do. We come out, walk it with you, and send a line-item proposal."/>
     </div>
   );

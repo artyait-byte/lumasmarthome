@@ -80,7 +80,7 @@ Send us the fixture schedule, or just the floor plan. We will come back with a c
 
 ### Lighting across Sarasota & Manatee
 
-[Sarasota](https://lumasmarthome.com/service-areas/sarasota/lighting), [Bradenton](https://lumasmarthome.com/service-areas/bradenton/lighting), [Lakewood Ranch](https://lumasmarthome.com/lighting), [Venice](https://lumasmarthome.com/lighting), [Siesta Key](https://lumasmarthome.com/lighting), [Longboat Key](https://lumasmarthome.com/lighting), [Anna Maria Island](https://lumasmarthome.com/lighting), [Palmetto](https://lumasmarthome.com/lighting), [East of I-75](https://lumasmarthome.com/service-areas/east-of-i-75/lighting). [All service areas →](https://lumasmarthome.com/service-areas)
+[Sarasota](https://lumasmarthome.com/service-areas/sarasota/lighting), [Bradenton](https://lumasmarthome.com/service-areas/bradenton/lighting), [Lakewood Ranch](https://lumasmarthome.com/lighting), [Venice](https://lumasmarthome.com/lighting), [Siesta Key](https://lumasmarthome.com/lighting), [Longboat Key](https://lumasmarthome.com/lighting), [Anna Maria Island](https://lumasmarthome.com/lighting), [Palmetto](https://lumasmarthome.com/lighting), [East of I-75](https://lumasmarthome.com/service-areas/east-of-i-75/lighting), [Lakewood Ranch new homes](https://lumasmarthome.com/lighting), [Venice new homes](https://lumasmarthome.com/lighting), [Nokomis new homes](https://lumasmarthome.com/lighting). [All service areas →](https://lumasmarthome.com/service-areas)
 
 Keep reading
 

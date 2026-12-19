@@ -68,7 +68,7 @@ Tell us how the house is used through the day. We map it to scenes, then show yo
 
 ### Automation across Sarasota & Manatee
 
-[Sarasota](https://lumasmarthome.com/service-areas/sarasota/automation), [Bradenton](https://lumasmarthome.com/automation), [Lakewood Ranch](https://lumasmarthome.com/automation), [Venice](https://lumasmarthome.com/automation), [Siesta Key](https://lumasmarthome.com/automation), [Longboat Key](https://lumasmarthome.com/automation), [Anna Maria Island](https://lumasmarthome.com/automation), [Palmetto](https://lumasmarthome.com/automation), [East of I-75](https://lumasmarthome.com/automation). [All service areas →](https://lumasmarthome.com/service-areas)
+[Sarasota](https://lumasmarthome.com/service-areas/sarasota/automation), [Bradenton](https://lumasmarthome.com/automation), [Lakewood Ranch](https://lumasmarthome.com/automation), [Venice](https://lumasmarthome.com/automation), [Siesta Key](https://lumasmarthome.com/automation), [Longboat Key](https://lumasmarthome.com/automation), [Anna Maria Island](https://lumasmarthome.com/automation), [Palmetto](https://lumasmarthome.com/automation), [East of I-75](https://lumasmarthome.com/automation), [Lakewood Ranch new homes](https://lumasmarthome.com/automation), [Venice new homes](https://lumasmarthome.com/automation), [Nokomis new homes](https://lumasmarthome.com/automation). [All service areas →](https://lumasmarthome.com/service-areas)
 
 Keep reading
 

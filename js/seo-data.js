@@ -336,11 +336,41 @@ window.LUMA_SEO = {
       "id": "sa-east-of-i-75",
       "path": "/service-areas/east-of-i-75",
       "title": "New Home Smart Lighting East of I-75, Sarasota | LUMA",
-      "description": "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Windward, SkySail, Lakewood Ranch. Tray-ceiling coves, roofline, Lutron.",
+      "description": "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Grand Park, Windward and SkySail. Tray-ceiling coves, roofline, Lutron.",
       "kind": "city",
       "city": "east-of-i-75",
       "service": null,
       "h1": "Smart home and lighting for new homes east of I-75"
+    },
+    "sa-new-homes-lakewood-ranch": {
+      "id": "sa-new-homes-lakewood-ranch",
+      "path": "/service-areas/new-homes-lakewood-ranch",
+      "title": "New Home Lighting & Smart Home, Lakewood Ranch | LUMA",
+      "description": "Lighting, Lutron and smart home for new homes in Lakewood Ranch: Waterside, Star Farms, Azario, Palm Grove and Monterey. Coves, roofline, shades.",
+      "kind": "city",
+      "city": "new-homes-lakewood-ranch",
+      "service": null,
+      "h1": "Smart home and lighting for new homes in Lakewood Ranch"
+    },
+    "sa-new-homes-venice": {
+      "id": "sa-new-homes-venice",
+      "path": "/service-areas/new-homes-venice",
+      "title": "New Home Lighting & Smart Home, Venice & Wellen Park | LUMA",
+      "description": "Lighting, Lutron and smart home for new homes in Venice: Wellen Park villages, Grand Palm, Venice Woodlands and North Venice. Coves, roofline, shades.",
+      "kind": "city",
+      "city": "new-homes-venice",
+      "service": null,
+      "h1": "Smart home and lighting for new homes in Venice and Wellen Park"
+    },
+    "sa-new-homes-nokomis": {
+      "id": "sa-new-homes-nokomis",
+      "path": "/service-areas/new-homes-nokomis",
+      "title": "New Home Lighting & Smart Home, Nokomis FL | LUMA",
+      "description": "Lighting, Lutron and smart home for new homes in Nokomis along Laurel Road: Vistera, Magnolia Bay and The Towns at Tiburon. Coves, roofline, cameras.",
+      "kind": "city",
+      "city": "new-homes-nokomis",
+      "service": null,
+      "h1": "Smart home and lighting for new homes in Nokomis"
     },
     "sa-sarasota-lighting": {
       "id": "sa-sarasota-lighting",
@@ -1029,11 +1059,11 @@ window.LUMA_GEO = {
       "hero_alt": "Visualization: a new two-story Sarasota home at dusk with warm white permanent lighting under the eaves",
       "home_photo": "/assets/photos/homes/lakewood-ranch.jpg",
       "home_alt": "A typical new home in Lakewood Ranch",
-      "tagline": "Hawkstone, Skye Ranch, the Fruitville corridor and the new Lakewood Ranch villages.",
+      "tagline": "Hawkstone, Skye Ranch, Grand Park and the Fruitville Road corridor.",
       "h1": "Smart home and lighting for new homes east of I-75",
       "title": "New Home Smart Lighting East of I-75, Sarasota | LUMA",
-      "description": "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Windward, SkySail, Lakewood Ranch. Tray-ceiling coves, roofline, Lutron.",
-      "lede": "East of I-75 is where Sarasota is being built right now: Hawkstone off State Road 72, Skye Ranch and Grand Park next to it, Windward and SkySail along Fruitville Road, and the newer villages of Lakewood Ranch. The houses are new, the builder packages are basic, and most owners decide what the house should do in the first months after closing.",
+      "description": "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Grand Park, Windward and SkySail. Tray-ceiling coves, roofline, Lutron.",
+      "lede": "East of I-75 is where Sarasota is being built right now: Hawkstone off State Road 72, Skye Ranch and Grand Park next to it, Windward and SkySail along Fruitville Road. The houses are new, the builder packages are basic, and most owners decide what the house should do in the first months after closing.",
       "paragraphs": [
         "We work in these communities as one trade: LED lighting in tray ceilings, kitchens and stairs, Lutron control that also shows up in Apple Home, permanent roofline lighting, Wi-Fi that reaches the bonus room, cameras and shades. Line-voltage work goes to a licensed electrician, and the low-voltage work is carried out with our Florida-licensed low-voltage partner.",
         "If the house already has its ceilings, start with [LED cove and tray-ceiling lighting](sa-east-of-i-75-lighting). If it is still being framed, read [what to wire before drywall](journal-prewire-lwr) first."
@@ -1042,8 +1072,7 @@ window.LUMA_GEO = {
         "Hawkstone (M/I Homes, off State Road 72)",
         "Skye Ranch: Cassia, Esplanade and The Towns",
         "Grand Park",
-        "Windward and SkySail on the Fruitville Road corridor",
-        "Lakewood Ranch villages such as Waterside, Lake Club, Star Farms and Azario"
+        "Windward and SkySail on the Fruitville Road corridor"
       ],
       "image": "/assets/photos/new-homes/permanent-front-warm.jpg",
       "services": [],
@@ -1309,7 +1338,7 @@ window.LUMA_GEO = {
       "faq": [
         {
           "q": "Which communities east of I-75 do you work in?",
-          "a": "Hawkstone, Skye Ranch, Grand Park, Windward, SkySail and the Lakewood Ranch villages, and other new communities across Sarasota and Manatee Counties. If the house is in either county, we can come out."
+          "a": "Hawkstone, Skye Ranch, Grand Park, Windward and SkySail, and other new communities across Sarasota and Manatee Counties; [Lakewood Ranch](sa-new-homes-lakewood-ranch), [Venice](sa-new-homes-venice) and [Nokomis](sa-new-homes-nokomis) have their own pages. If the house is in either county, we can come out."
         },
         {
           "q": "Can you add LED cove lighting to a tray ceiling after closing?",
@@ -1324,6 +1353,833 @@ window.LUMA_GEO = {
           "a": "Yes. Lutron Caseta and RadioRA 3 both link to Apple Home through the Lutron app, so the lights and shades show up in the Home app and answer to Siri. Lutron recommends adding devices in the Lutron app rather than in Apple Home."
         }
       ]
+    },
+    "new-homes-lakewood-ranch": {
+      "region": true,
+      "place": "lakewood-ranch",
+      "services": [],
+      "packages_lede": "Most owners here start with one of these. Each is fitted to your house on a free walkthrough, and you get a line-item price before any work starts.",
+      "packages": [
+        {
+          "id": "tray-kitchen",
+          "group": "inside",
+          "photo": "/assets/video/kitchen-zones-poster.jpg",
+          "video": "/assets/video/kitchen-zones",
+          "photo_alt": "Visualization: kitchen and tray-ceiling LED zones switching on one by one, then dimming to an evening scene",
+          "tag": "Most asked for",
+          "name": "LED cove and kitchen glow",
+          "fit": "Start with one zone: a tray ceiling, the kitchen counters or the stairs. Add zones later.",
+          "price": "from $3,499",
+          "price_note": "per zone, installed",
+          "items": [
+            "One zone: a tray-ceiling cove, kitchen under-cabinet or stair lighting",
+            "Warm, dot-free LED in an aluminum channel or cove molding",
+            "Driver in a closet, cable through the attic, openings patched",
+            "Dimmable; Lutron Caseta with Apple Home as an option"
+          ],
+          "link": [
+            "sa-east-of-i-75-lighting",
+            "How we light a tray ceiling"
+          ]
+        },
+        {
+          "id": "ra3",
+          "group": "inside",
+          "photo": "/assets/photos/lighting-lutron-hero.jpg",
+          "photo_alt": "A bright living room with Lutron lighting control",
+          "tag": "Whole floor",
+          "name": "Lutron RadioRA 3 lighting control",
+          "fit": "Scenes across the main rooms on the wiring you already have.",
+          "price": "from $12,500",
+          "price_note": "installed and programmed",
+          "items": [
+            "RadioRA 3 processor, dimmers and engraved keypads",
+            "Evening, Movie, Goodnight and Away scenes",
+            "LED coves on the same keypads, tunable white on request",
+            "Works with Apple Home and Siri"
+          ],
+          "link": [
+            "journal-lutron-apple-home",
+            "Caseta or RadioRA 3?"
+          ]
+        },
+        {
+          "id": "accent",
+          "group": "inside",
+          "photo": "",
+          "photo_alt": "",
+          "tag": "Inside",
+          "name": "Interior accent lighting",
+          "fit": "Inside the house: light on the art, shelves and the TV wall, not just more cans in the ceiling.",
+          "price": "",
+          "price_note": "priced from the rooms and fixtures",
+          "items": [
+            "Picture lights over the art in the living and dining rooms",
+            "LED in built-in shelves and display niches",
+            "A soft glow behind the TV wall and under floating vanities",
+            "Indoor stair-tread lights, dimmable on Caseta or RadioRA 3"
+          ],
+          "link": [
+            "sa-east-of-i-75-lighting",
+            "Interior LED lighting"
+          ]
+        },
+        {
+          "id": "shades",
+          "group": "inside",
+          "photo": "/assets/photos/hero-shading.jpg",
+          "photo_alt": "Motorized roller shades lowered over tall living-room windows",
+          "tag": "Inside",
+          "name": "Motorized shades on Lutron",
+          "fit": "The main first-floor windows, on a schedule and on the same keypads as the lights.",
+          "price": "from $10,000",
+          "price_note": "first-floor main windows, installed",
+          "items": [
+            "Lutron motorized roller shades, wired or battery",
+            "Solar screen by day, blackout where you sleep",
+            "Sunrise, sunset and away schedules",
+            "On the RadioRA 3 keypads and in Apple Home"
+          ],
+          "link": [
+            "shading",
+            "Motorized shades"
+          ]
+        },
+        {
+          "id": "permanent",
+          "group": "outside",
+          "photo": "/assets/photos/new-homes/permanent-front-warm.jpg",
+          "photo_alt": "Visualization: warm white permanent lighting under the front eaves of a new two-story home",
+          "tag": "Outside",
+          "name": "Permanent roofline lighting",
+          "fit": "Warm white every night, colour for game days and holidays.",
+          "price": "from $3,400",
+          "price_note": "front of a typical two-story home, installed",
+          "items": [
+            "Track under the eaves, colour-matched to the fascia",
+            "Warm white and full colour from one app",
+            "Schedules and holiday presets",
+            "HOA submission prepared with you"
+          ],
+          "link": [
+            "permanent-lighting",
+            "Permanent lighting"
+          ]
+        },
+        {
+          "id": "fence",
+          "group": "outside",
+          "photo": "/assets/photos/new-homes/fence-warm.jpg",
+          "photo_alt": "Visualization: warm light under the top rail and in the post caps of a white vinyl fence at dusk",
+          "tag": "Outside",
+          "name": "Fence lighting",
+          "fit": "A soft glow along the fence and posts, on a timer or in colour from an app.",
+          "price": "",
+          "price_note": "priced from your fence length",
+          "items": [
+            "Low-voltage post or rail lights, warm white or colour",
+            "Transformers on the outdoor outlets you have",
+            "Licensed electrician for any new outlet",
+            "Solar option where there is no outlet nearby, from $1,500"
+          ],
+          "link": [
+            "contact",
+            "Request a quote"
+          ]
+        },
+        {
+          "id": "landscape",
+          "group": "outside",
+          "photo": "/assets/photos/new-homes/landscape-front.jpg",
+          "photo_alt": "Visualization: palm uplights, path lights and wall washers on a new two-story home at night",
+          "tag": "Outside",
+          "name": "Landscape lighting",
+          "fit": "Palms, trees, beds and the lanai, lit after dark.",
+          "price": "",
+          "price_note": "priced from the number of lights",
+          "items": [
+            "Solid-brass low-voltage fixtures",
+            "Warm white on a sunset timer, or colour from an app",
+            "Cable buried, final aiming after dark",
+            "Solar option where there is no outlet nearby, from $1,500"
+          ],
+          "link": [
+            "contact",
+            "Request a quote"
+          ]
+        },
+        {
+          "id": "pool",
+          "group": "outside",
+          "photo": "",
+          "photo_alt": "",
+          "tag": "Outside",
+          "name": "Pool and lanai lighting",
+          "fit": "The lanai, the screen cage and the pool deck, lit for evenings outside.",
+          "price": "",
+          "price_note": "priced from the lanai and pool layout",
+          "items": [
+            "Dimmable lights in the lanai ceiling",
+            "Soft light along the cage and pool deck",
+            "Colour pool light on the same app, through your pool contractor",
+            "Scenes for swimming, dinner and late night"
+          ],
+          "link": [
+            "contact",
+            "Request a quote"
+          ]
+        },
+        {
+          "id": "cameras",
+          "group": "security",
+          "photo": "/assets/photos/cameras/cam-kit-home4.jpg",
+          "photo_alt": "Four UniFi cameras and a recorder: the Home 4 kit",
+          "tag": "Security",
+          "name": "Home cameras, no monthly fee",
+          "fit": "Four cameras covering the entry, driveway and lanai.",
+          "price": "from $2,500",
+          "price_note": "+ tax, equipment and installation",
+          "items": [
+            "UniFi Protect cameras and a recorder at home",
+            "Phone app, no cloud subscription",
+            "Bigger systems from $4,200"
+          ],
+          "link": [
+            "security",
+            "Security cameras"
+          ]
+        }
+      ],
+      "audiences": [
+        {
+          "title": "Just moved in",
+          "photo": "/assets/photos/lighting-day.jpg",
+          "alt": "A new Florida living room open to the pool",
+          "body": "Builder-grade switches, a few cans and a router in a closet. We start with the tray ceilings, the kitchen and the stairs, then the network and the outside."
+        },
+        {
+          "title": "Still building",
+          "photo": "/assets/photos/trade-roughin.jpg",
+          "alt": "Low-voltage rough-in on open studs before drywall",
+          "body": "Before insulation and drywall, cable and boxes are cheap. Bring the plan set and we mark where the lighting, keypads, Wi-Fi and shades go."
+        },
+        {
+          "title": "Outside and the HOA",
+          "photo": "/assets/photos/landscape-white.jpg",
+          "alt": "A Florida home and palms lit at dusk",
+          "body": "Roofline, fence and landscape lighting need the architectural review committee first. We prepare the submission with you and install after approval."
+        }
+      ],
+      "includes_h2": "Every package includes",
+      "includes_lede": "The same way of working whether it is one tray ceiling or the whole floor.",
+      "includes": [
+        "A free walkthrough at the house",
+        "A line-item proposal you can trim",
+        "Licensed electrician for line-voltage work",
+        "Our certificate of insurance for the HOA",
+        "Openings patched smooth, ready for paint",
+        "Programming done with you in the room",
+        "Apple Home and Siri where the system supports it",
+        "Scene tweaks after you move in"
+      ],
+      "id": "new-homes-lakewood-ranch",
+      "short": "Lakewood Ranch",
+      "name": "Lakewood Ranch new homes",
+      "county": "Manatee & Sarasota Counties",
+      "map_query": "Lakewood Ranch, Florida",
+      "hero": "/assets/photos/new-homes/landscape-front.jpg",
+      "hero_alt": "Visualization: a new Lakewood Ranch home at night with palm uplights and path lights",
+      "home_alt": "Visualization: a new Lakewood Ranch home at night with landscape lighting",
+      "tagline": "Waterside, Star Farms, Azario, Palm Grove and Monterey.",
+      "h1": "Smart home and lighting for new homes in Lakewood Ranch",
+      "title": "New Home Lighting & Smart Home, Lakewood Ranch | LUMA",
+      "description": "Lighting, Lutron and smart home for new homes in Lakewood Ranch: Waterside, Star Farms, Azario, Palm Grove and Monterey. Coves, roofline, shades.",
+      "lede": "Lakewood Ranch keeps adding villages: Waterside on Kingfisher Lake, Star Farms, Esplanade at Azario, Palm Grove and Monterey, the newest luxury community with its own lineup of custom builders. Many of these homes are large, the builders' lighting is basic, and the first year after closing is when owners decide what the house should do at night.",
+      "paragraphs": [
+        "We work here as one trade: LED coves in the tray ceilings and the kitchen, Lutron RadioRA 3 scenes across a big floor plan, motorized shades on the west windows, permanent roofline and landscape lighting outside. Line-voltage work goes to a licensed electrician; the low-voltage work is carried out with our Florida-licensed low-voltage partner.",
+        "Start with [LED cove and kitchen lighting](sa-east-of-i-75-lighting), or, if the house is still framed, with [what to wire before drywall](journal-prewire-lwr)."
+      ],
+      "neighborhoods": [
+        "Waterside: Kingfisher Estates, Wild Blue and the other neighborhoods on Kingfisher Lake",
+        "Star Farms",
+        "Esplanade at Azario",
+        "Palm Grove",
+        "Monterey and its luxury builders"
+      ],
+      "faq": [
+        {
+          "q": "Which Lakewood Ranch villages do you work in?",
+          "a": "All of them, including Waterside, Star Farms, Azario, Palm Grove and Monterey, and the finished villages too. We serve Sarasota and Manatee Counties."
+        },
+        {
+          "q": "Our house is large. Caseta or RadioRA 3?",
+          "a": "For a big floor plan with many rooms and scenes, RadioRA 3 is usually the better fit: one processor, engraved keypads, shades on the same buttons. Caseta suits a few rooms. Both work with Apple Home. See [Caseta or RadioRA 3](journal-lutron-apple-home)."
+        },
+        {
+          "q": "Do we need approval for roofline or landscape lighting?",
+          "a": "Usually yes: each village has its own architectural review. We prepare the submission with you, with product sheets, marked-up photos and our certificate of insurance, and install after approval."
+        },
+        {
+          "q": "We have not closed yet. When should we call?",
+          "a": "Before drywall if you can, so cable and boxes go in while the walls are open. After closing works too: coves, keypads and shades can all be added to a finished house."
+        }
+      ],
+      "image": "/assets/photos/new-homes/landscape-front.jpg",
+      "home_photo": "/assets/photos/new-homes/landscape-front.jpg",
+      "communities_h2": "Communities we serve in Lakewood Ranch",
+      "callout_kicker": "New homes in Lakewood Ranch",
+      "packages_h2": "Packages for new homes in Lakewood Ranch"
+    },
+    "new-homes-venice": {
+      "region": true,
+      "place": "lakewood-ranch",
+      "services": [],
+      "packages_lede": "Most owners here start with one of these. Each is fitted to your house on a free walkthrough, and you get a line-item price before any work starts.",
+      "packages": [
+        {
+          "id": "tray-kitchen",
+          "group": "inside",
+          "photo": "/assets/video/kitchen-zones-poster.jpg",
+          "video": "/assets/video/kitchen-zones",
+          "photo_alt": "Visualization: kitchen and tray-ceiling LED zones switching on one by one, then dimming to an evening scene",
+          "tag": "Most asked for",
+          "name": "LED cove and kitchen glow",
+          "fit": "Start with one zone: a tray ceiling, the kitchen counters or the stairs. Add zones later.",
+          "price": "from $3,499",
+          "price_note": "per zone, installed",
+          "items": [
+            "One zone: a tray-ceiling cove, kitchen under-cabinet or stair lighting",
+            "Warm, dot-free LED in an aluminum channel or cove molding",
+            "Driver in a closet, cable through the attic, openings patched",
+            "Dimmable; Lutron Caseta with Apple Home as an option"
+          ],
+          "link": [
+            "sa-east-of-i-75-lighting",
+            "How we light a tray ceiling"
+          ]
+        },
+        {
+          "id": "ra3",
+          "group": "inside",
+          "photo": "/assets/photos/lighting-lutron-hero.jpg",
+          "photo_alt": "A bright living room with Lutron lighting control",
+          "tag": "Whole floor",
+          "name": "Lutron RadioRA 3 lighting control",
+          "fit": "Scenes across the main rooms on the wiring you already have.",
+          "price": "from $12,500",
+          "price_note": "installed and programmed",
+          "items": [
+            "RadioRA 3 processor, dimmers and engraved keypads",
+            "Evening, Movie, Goodnight and Away scenes",
+            "LED coves on the same keypads, tunable white on request",
+            "Works with Apple Home and Siri"
+          ],
+          "link": [
+            "journal-lutron-apple-home",
+            "Caseta or RadioRA 3?"
+          ]
+        },
+        {
+          "id": "accent",
+          "group": "inside",
+          "photo": "",
+          "photo_alt": "",
+          "tag": "Inside",
+          "name": "Interior accent lighting",
+          "fit": "Inside the house: light on the art, shelves and the TV wall, not just more cans in the ceiling.",
+          "price": "",
+          "price_note": "priced from the rooms and fixtures",
+          "items": [
+            "Picture lights over the art in the living and dining rooms",
+            "LED in built-in shelves and display niches",
+            "A soft glow behind the TV wall and under floating vanities",
+            "Indoor stair-tread lights, dimmable on Caseta or RadioRA 3"
+          ],
+          "link": [
+            "sa-east-of-i-75-lighting",
+            "Interior LED lighting"
+          ]
+        },
+        {
+          "id": "shades",
+          "group": "inside",
+          "photo": "/assets/photos/hero-shading.jpg",
+          "photo_alt": "Motorized roller shades lowered over tall living-room windows",
+          "tag": "Inside",
+          "name": "Motorized shades on Lutron",
+          "fit": "The main first-floor windows, on a schedule and on the same keypads as the lights.",
+          "price": "from $10,000",
+          "price_note": "first-floor main windows, installed",
+          "items": [
+            "Lutron motorized roller shades, wired or battery",
+            "Solar screen by day, blackout where you sleep",
+            "Sunrise, sunset and away schedules",
+            "On the RadioRA 3 keypads and in Apple Home"
+          ],
+          "link": [
+            "shading",
+            "Motorized shades"
+          ]
+        },
+        {
+          "id": "permanent",
+          "group": "outside",
+          "photo": "/assets/photos/new-homes/permanent-front-warm.jpg",
+          "photo_alt": "Visualization: warm white permanent lighting under the front eaves of a new two-story home",
+          "tag": "Outside",
+          "name": "Permanent roofline lighting",
+          "fit": "Warm white every night, colour for game days and holidays.",
+          "price": "from $3,400",
+          "price_note": "front of a typical two-story home, installed",
+          "items": [
+            "Track under the eaves, colour-matched to the fascia",
+            "Warm white and full colour from one app",
+            "Schedules and holiday presets",
+            "HOA submission prepared with you"
+          ],
+          "link": [
+            "permanent-lighting",
+            "Permanent lighting"
+          ]
+        },
+        {
+          "id": "fence",
+          "group": "outside",
+          "photo": "/assets/photos/new-homes/fence-warm.jpg",
+          "photo_alt": "Visualization: warm light under the top rail and in the post caps of a white vinyl fence at dusk",
+          "tag": "Outside",
+          "name": "Fence lighting",
+          "fit": "A soft glow along the fence and posts, on a timer or in colour from an app.",
+          "price": "",
+          "price_note": "priced from your fence length",
+          "items": [
+            "Low-voltage post or rail lights, warm white or colour",
+            "Transformers on the outdoor outlets you have",
+            "Licensed electrician for any new outlet",
+            "Solar option where there is no outlet nearby, from $1,500"
+          ],
+          "link": [
+            "contact",
+            "Request a quote"
+          ]
+        },
+        {
+          "id": "landscape",
+          "group": "outside",
+          "photo": "/assets/photos/new-homes/landscape-front.jpg",
+          "photo_alt": "Visualization: palm uplights, path lights and wall washers on a new two-story home at night",
+          "tag": "Outside",
+          "name": "Landscape lighting",
+          "fit": "Palms, trees, beds and the lanai, lit after dark.",
+          "price": "",
+          "price_note": "priced from the number of lights",
+          "items": [
+            "Solid-brass low-voltage fixtures",
+            "Warm white on a sunset timer, or colour from an app",
+            "Cable buried, final aiming after dark",
+            "Solar option where there is no outlet nearby, from $1,500"
+          ],
+          "link": [
+            "contact",
+            "Request a quote"
+          ]
+        },
+        {
+          "id": "pool",
+          "group": "outside",
+          "photo": "",
+          "photo_alt": "",
+          "tag": "Outside",
+          "name": "Pool and lanai lighting",
+          "fit": "The lanai, the screen cage and the pool deck, lit for evenings outside.",
+          "price": "",
+          "price_note": "priced from the lanai and pool layout",
+          "items": [
+            "Dimmable lights in the lanai ceiling",
+            "Soft light along the cage and pool deck",
+            "Colour pool light on the same app, through your pool contractor",
+            "Scenes for swimming, dinner and late night"
+          ],
+          "link": [
+            "contact",
+            "Request a quote"
+          ]
+        },
+        {
+          "id": "cameras",
+          "group": "security",
+          "photo": "/assets/photos/cameras/cam-kit-home4.jpg",
+          "photo_alt": "Four UniFi cameras and a recorder: the Home 4 kit",
+          "tag": "Security",
+          "name": "Home cameras, no monthly fee",
+          "fit": "Four cameras covering the entry, driveway and lanai.",
+          "price": "from $2,500",
+          "price_note": "+ tax, equipment and installation",
+          "items": [
+            "UniFi Protect cameras and a recorder at home",
+            "Phone app, no cloud subscription",
+            "Bigger systems from $4,200"
+          ],
+          "link": [
+            "security",
+            "Security cameras"
+          ]
+        }
+      ],
+      "audiences": [
+        {
+          "title": "Just moved in",
+          "photo": "/assets/photos/lighting-day.jpg",
+          "alt": "A new Florida living room open to the pool",
+          "body": "Builder-grade switches, a few cans and a router in a closet. We start with the tray ceilings, the kitchen and the stairs, then the network and the outside."
+        },
+        {
+          "title": "Still building",
+          "photo": "/assets/photos/trade-roughin.jpg",
+          "alt": "Low-voltage rough-in on open studs before drywall",
+          "body": "Before insulation and drywall, cable and boxes are cheap. Bring the plan set and we mark where the lighting, keypads, Wi-Fi and shades go."
+        },
+        {
+          "title": "Outside and the HOA",
+          "photo": "/assets/photos/landscape-white.jpg",
+          "alt": "A Florida home and palms lit at dusk",
+          "body": "Roofline, fence and landscape lighting need the architectural review committee first. We prepare the submission with you and install after approval."
+        }
+      ],
+      "includes_h2": "Every package includes",
+      "includes_lede": "The same way of working whether it is one tray ceiling or the whole floor.",
+      "includes": [
+        "A free walkthrough at the house",
+        "A line-item proposal you can trim",
+        "Licensed electrician for line-voltage work",
+        "Our certificate of insurance for the HOA",
+        "Openings patched smooth, ready for paint",
+        "Programming done with you in the room",
+        "Apple Home and Siri where the system supports it",
+        "Scene tweaks after you move in"
+      ],
+      "id": "new-homes-venice",
+      "short": "Venice",
+      "name": "Venice new homes",
+      "county": "Sarasota County",
+      "map_query": "Wellen Park, Venice, Florida",
+      "hero": "/assets/photos/new-homes/fence-warm.jpg",
+      "hero_alt": "Visualization: the back yard of a new Venice-area home at dusk with fence lighting by the pond",
+      "home_alt": "Visualization: a new home's back yard and pond at dusk with fence lighting",
+      "tagline": "Wellen Park, Grand Palm, Venice Woodlands and North Venice.",
+      "h1": "Smart home and lighting for new homes in Venice and Wellen Park",
+      "title": "New Home Lighting & Smart Home, Venice & Wellen Park | LUMA",
+      "description": "Lighting, Lutron and smart home for new homes in Venice: Wellen Park villages, Grand Palm, Venice Woodlands and North Venice. Coves, roofline, shades.",
+      "lede": "Most new homes around Venice are going up in Wellen Park, in villages such as Brightmore, Sunstone and Everly around the Town Center, and in Grand Palm, with Venice Woodlands, Toscana Isles and Venetian River Club in North Venice. For owners who split the year between here and up north, being able to run lights, shades and cameras from a phone matters as much as the lighting itself.",
+      "paragraphs": [
+        "We work in these communities as one trade: LED coves and kitchen lighting, Lutron scenes and shades in Apple Home, permanent roofline and landscape lighting, cameras with no monthly fee. Line-voltage work goes to a licensed electrician; the low-voltage work is carried out with our Florida-licensed low-voltage partner.",
+        "Spending part of the year away? Read [running a seasonal house from up north](journal-snowbird-smart-home). For the lighting itself, start with [LED cove and kitchen lighting](sa-east-of-i-75-lighting)."
+      ],
+      "neighborhoods": [
+        "Wellen Park: Brightmore (55+), Sunstone, Everly and the villages around the Town Center",
+        "Grand Palm",
+        "Venice Woodlands (55+)",
+        "Toscana Isles and Venetian River Club in North Venice"
+      ],
+      "faq": [
+        {
+          "q": "Which Venice communities do you work in?",
+          "a": "Wellen Park and its villages, Grand Palm, Venice Woodlands, Toscana Isles, Venetian River Club and the rest of Venice and North Venice, plus older neighborhoods across Sarasota County."
+        },
+        {
+          "q": "We are here only part of the year. What should the house do while we are away?",
+          "a": "Lights on a lived-in schedule, shades that close against the summer sun, cameras and leak and humidity alerts you can check from a phone. We set it up before you leave and test it with you."
+        },
+        {
+          "q": "We live in an active-adult (55+) community. Is anything different?",
+          "a": "The work is the same; the review by the community board is the main step. Many owners ask for simple engraved keypads and a few clear scenes instead of more apps."
+        },
+        {
+          "q": "Do we need approval for outside lighting?",
+          "a": "Usually yes. We prepare the submission for the architectural review with product sheets, marked-up photos and our certificate of insurance, and install after approval."
+        }
+      ],
+      "image": "/assets/photos/new-homes/fence-warm.jpg",
+      "home_photo": "/assets/photos/new-homes/fence-warm.jpg",
+      "communities_h2": "Communities we serve in Venice",
+      "callout_kicker": "New homes in Venice",
+      "packages_h2": "Packages for new homes in Venice"
+    },
+    "new-homes-nokomis": {
+      "region": true,
+      "place": "lakewood-ranch",
+      "services": [],
+      "packages_lede": "Most owners here start with one of these. Each is fitted to your house on a free walkthrough, and you get a line-item price before any work starts.",
+      "packages": [
+        {
+          "id": "tray-kitchen",
+          "group": "inside",
+          "photo": "/assets/video/kitchen-zones-poster.jpg",
+          "video": "/assets/video/kitchen-zones",
+          "photo_alt": "Visualization: kitchen and tray-ceiling LED zones switching on one by one, then dimming to an evening scene",
+          "tag": "Most asked for",
+          "name": "LED cove and kitchen glow",
+          "fit": "Start with one zone: a tray ceiling, the kitchen counters or the stairs. Add zones later.",
+          "price": "from $3,499",
+          "price_note": "per zone, installed",
+          "items": [
+            "One zone: a tray-ceiling cove, kitchen under-cabinet or stair lighting",
+            "Warm, dot-free LED in an aluminum channel or cove molding",
+            "Driver in a closet, cable through the attic, openings patched",
+            "Dimmable; Lutron Caseta with Apple Home as an option"
+          ],
+          "link": [
+            "sa-east-of-i-75-lighting",
+            "How we light a tray ceiling"
+          ]
+        },
+        {
+          "id": "ra3",
+          "group": "inside",
+          "photo": "/assets/photos/lighting-lutron-hero.jpg",
+          "photo_alt": "A bright living room with Lutron lighting control",
+          "tag": "Whole floor",
+          "name": "Lutron RadioRA 3 lighting control",
+          "fit": "Scenes across the main rooms on the wiring you already have.",
+          "price": "from $12,500",
+          "price_note": "installed and programmed",
+          "items": [
+            "RadioRA 3 processor, dimmers and engraved keypads",
+            "Evening, Movie, Goodnight and Away scenes",
+            "LED coves on the same keypads, tunable white on request",
+            "Works with Apple Home and Siri"
+          ],
+          "link": [
+            "journal-lutron-apple-home",
+            "Caseta or RadioRA 3?"
+          ]
+        },
+        {
+          "id": "accent",
+          "group": "inside",
+          "photo": "",
+          "photo_alt": "",
+          "tag": "Inside",
+          "name": "Interior accent lighting",
+          "fit": "Inside the house: light on the art, shelves and the TV wall, not just more cans in the ceiling.",
+          "price": "",
+          "price_note": "priced from the rooms and fixtures",
+          "items": [
+            "Picture lights over the art in the living and dining rooms",
+            "LED in built-in shelves and display niches",
+            "A soft glow behind the TV wall and under floating vanities",
+            "Indoor stair-tread lights, dimmable on Caseta or RadioRA 3"
+          ],
+          "link": [
+            "sa-east-of-i-75-lighting",
+            "Interior LED lighting"
+          ]
+        },
+        {
+          "id": "shades",
+          "group": "inside",
+          "photo": "/assets/photos/hero-shading.jpg",
+          "photo_alt": "Motorized roller shades lowered over tall living-room windows",
+          "tag": "Inside",
+          "name": "Motorized shades on Lutron",
+          "fit": "The main first-floor windows, on a schedule and on the same keypads as the lights.",
+          "price": "from $10,000",
+          "price_note": "first-floor main windows, installed",
+          "items": [
+            "Lutron motorized roller shades, wired or battery",
+            "Solar screen by day, blackout where you sleep",
+            "Sunrise, sunset and away schedules",
+            "On the RadioRA 3 keypads and in Apple Home"
+          ],
+          "link": [
+            "shading",
+            "Motorized shades"
+          ]
+        },
+        {
+          "id": "permanent",
+          "group": "outside",
+          "photo": "/assets/photos/new-homes/permanent-front-warm.jpg",
+          "photo_alt": "Visualization: warm white permanent lighting under the front eaves of a new two-story home",
+          "tag": "Outside",
+          "name": "Permanent roofline lighting",
+          "fit": "Warm white every night, colour for game days and holidays.",
+          "price": "from $3,400",
+          "price_note": "front of a typical two-story home, installed",
+          "items": [
+            "Track under the eaves, colour-matched to the fascia",
+            "Warm white and full colour from one app",
+            "Schedules and holiday presets",
+            "HOA submission prepared with you"
+          ],
+          "link": [
+            "permanent-lighting",
+            "Permanent lighting"
+          ]
+        },
+        {
+          "id": "fence",
+          "group": "outside",
+          "photo": "/assets/photos/new-homes/fence-warm.jpg",
+          "photo_alt": "Visualization: warm light under the top rail and in the post caps of a white vinyl fence at dusk",
+          "tag": "Outside",
+          "name": "Fence lighting",
+          "fit": "A soft glow along the fence and posts, on a timer or in colour from an app.",
+          "price": "",
+          "price_note": "priced from your fence length",
+          "items": [
+            "Low-voltage post or rail lights, warm white or colour",
+            "Transformers on the outdoor outlets you have",
+            "Licensed electrician for any new outlet",
+            "Solar option where there is no outlet nearby, from $1,500"
+          ],
+          "link": [
+            "contact",
+            "Request a quote"
+          ]
+        },
+        {
+          "id": "landscape",
+          "group": "outside",
+          "photo": "/assets/photos/new-homes/landscape-front.jpg",
+          "photo_alt": "Visualization: palm uplights, path lights and wall washers on a new two-story home at night",
+          "tag": "Outside",
+          "name": "Landscape lighting",
+          "fit": "Palms, trees, beds and the lanai, lit after dark.",
+          "price": "",
+          "price_note": "priced from the number of lights",
+          "items": [
+            "Solid-brass low-voltage fixtures",
+            "Warm white on a sunset timer, or colour from an app",
+            "Cable buried, final aiming after dark",
+            "Solar option where there is no outlet nearby, from $1,500"
+          ],
+          "link": [
+            "contact",
+            "Request a quote"
+          ]
+        },
+        {
+          "id": "pool",
+          "group": "outside",
+          "photo": "",
+          "photo_alt": "",
+          "tag": "Outside",
+          "name": "Pool and lanai lighting",
+          "fit": "The lanai, the screen cage and the pool deck, lit for evenings outside.",
+          "price": "",
+          "price_note": "priced from the lanai and pool layout",
+          "items": [
+            "Dimmable lights in the lanai ceiling",
+            "Soft light along the cage and pool deck",
+            "Colour pool light on the same app, through your pool contractor",
+            "Scenes for swimming, dinner and late night"
+          ],
+          "link": [
+            "contact",
+            "Request a quote"
+          ]
+        },
+        {
+          "id": "cameras",
+          "group": "security",
+          "photo": "/assets/photos/cameras/cam-kit-home4.jpg",
+          "photo_alt": "Four UniFi cameras and a recorder: the Home 4 kit",
+          "tag": "Security",
+          "name": "Home cameras, no monthly fee",
+          "fit": "Four cameras covering the entry, driveway and lanai.",
+          "price": "from $2,500",
+          "price_note": "+ tax, equipment and installation",
+          "items": [
+            "UniFi Protect cameras and a recorder at home",
+            "Phone app, no cloud subscription",
+            "Bigger systems from $4,200"
+          ],
+          "link": [
+            "security",
+            "Security cameras"
+          ]
+        }
+      ],
+      "audiences": [
+        {
+          "title": "Just moved in",
+          "photo": "/assets/photos/lighting-day.jpg",
+          "alt": "A new Florida living room open to the pool",
+          "body": "Builder-grade switches, a few cans and a router in a closet. We start with the tray ceilings, the kitchen and the stairs, then the network and the outside."
+        },
+        {
+          "title": "Still building",
+          "photo": "/assets/photos/trade-roughin.jpg",
+          "alt": "Low-voltage rough-in on open studs before drywall",
+          "body": "Before insulation and drywall, cable and boxes are cheap. Bring the plan set and we mark where the lighting, keypads, Wi-Fi and shades go."
+        },
+        {
+          "title": "Outside and the HOA",
+          "photo": "/assets/photos/landscape-white.jpg",
+          "alt": "A Florida home and palms lit at dusk",
+          "body": "Roofline, fence and landscape lighting need the architectural review committee first. We prepare the submission with you and install after approval."
+        }
+      ],
+      "includes_h2": "Every package includes",
+      "includes_lede": "The same way of working whether it is one tray ceiling or the whole floor.",
+      "includes": [
+        "A free walkthrough at the house",
+        "A line-item proposal you can trim",
+        "Licensed electrician for line-voltage work",
+        "Our certificate of insurance for the HOA",
+        "Openings patched smooth, ready for paint",
+        "Programming done with you in the room",
+        "Apple Home and Siri where the system supports it",
+        "Scene tweaks after you move in"
+      ],
+      "id": "new-homes-nokomis",
+      "short": "Nokomis",
+      "name": "Nokomis new homes",
+      "county": "Sarasota County",
+      "map_query": "Laurel Road, Nokomis, Florida",
+      "hero": "/assets/photos/new-homes/kitchen-3layer.jpg",
+      "hero_alt": "Visualization: a new Nokomis-area home's kitchen with LED above and under the cabinets",
+      "home_alt": "Visualization: a new home's kitchen and great room with LED coves",
+      "tagline": "Laurel Road: Vistera, Magnolia Bay, Tiburon and Aqua Bella.",
+      "h1": "Smart home and lighting for new homes in Nokomis",
+      "title": "New Home Lighting & Smart Home, Nokomis FL | LUMA",
+      "description": "Lighting, Lutron and smart home for new homes in Nokomis along Laurel Road: Vistera, Magnolia Bay and The Towns at Tiburon. Coves, roofline, cameras.",
+      "lede": "In Nokomis the new building is along the Laurel Road corridor: Vistera of Venice by David Weekley Homes and Neal Communities, Magnolia Bay east of I-75, The Towns at Tiburon by Taylor Morrison off Honore Avenue, and Aqua Bella Villas. Townhomes and single-family homes side by side, most of them with basic builder lighting.",
+      "paragraphs": [
+        "We work here as one trade: LED coves and kitchen lighting, Lutron dimming in Apple Home, Wi-Fi that reaches every room, cameras with no monthly fee, and outside lighting where the HOA allows it. Line-voltage work goes to a licensed electrician; the low-voltage work is carried out with our Florida-licensed low-voltage partner.",
+        "Start with [LED cove and kitchen lighting](sa-east-of-i-75-lighting); one zone is often enough in a townhome."
+      ],
+      "neighborhoods": [
+        "Vistera of Venice",
+        "Magnolia Bay",
+        "The Towns at Tiburon",
+        "Aqua Bella Villas",
+        "other new homes along Laurel Road"
+      ],
+      "faq": [
+        {
+          "q": "Which Nokomis communities do you work in?",
+          "a": "Vistera, Magnolia Bay, The Towns at Tiburon, Aqua Bella Villas and the rest of Nokomis and North Venice, plus established neighborhoods across Sarasota County."
+        },
+        {
+          "q": "We bought a townhome. What can we do?",
+          "a": "Inside, everything: coves, kitchen lighting, Lutron dimming, Wi-Fi and cameras. Outside, the HOA usually controls the exterior, so roofline or fence lighting is case by case and needs its approval first."
+        },
+        {
+          "q": "Is one zone enough to start?",
+          "a": "Often, yes. A tray ceiling or the kitchen is a good first zone, from $3,499 installed, and more zones can be added later on the same dimmers."
+        },
+        {
+          "q": "Do you work with the builder before closing?",
+          "a": "Where the builder allows an outside low-voltage contractor before closing, yes; otherwise we start right after. Check the builder's policy early, in writing."
+        }
+      ],
+      "image": "/assets/photos/new-homes/kitchen-3layer.jpg",
+      "home_photo": "/assets/photos/new-homes/kitchen-3layer.jpg",
+      "communities_h2": "Communities we serve in Nokomis",
+      "callout_kicker": "New homes in Nokomis",
+      "packages_h2": "Packages for new homes in Nokomis"
     }
   },
   "cityServices": {
@@ -5221,8 +6077,8 @@ window.LUMA_GEO = {
         "label": "Permanent vs seasonal lighting"
       },
       {
-        "id": "sa-east-of-i-75",
-        "label": "New homes east of I-75"
+        "id": "sa-new-homes-lakewood-ranch",
+        "label": "New homes in Lakewood Ranch"
       },
       {
         "id": "lighting",
@@ -5247,16 +6103,20 @@ window.LUMA_GEO = {
         "label": "Permanent vs seasonal lighting"
       },
       {
+        "id": "sa-new-homes-venice",
+        "label": "New homes in Venice"
+      },
+      {
+        "id": "sa-new-homes-nokomis",
+        "label": "New homes in Nokomis"
+      },
+      {
         "id": "lighting",
         "label": "Lighting"
       },
       {
         "id": "service-areas",
         "label": "All service areas"
-      },
-      {
-        "id": "journal",
-        "label": "Journal"
       },
       {
         "id": "contact",
@@ -5371,6 +6231,72 @@ window.LUMA_GEO = {
       {
         "id": "case-permanent",
         "label": "Case: colour-changing roofline"
+      },
+      {
+        "id": "contact",
+        "label": "Start a project"
+      }
+    ],
+    "sa-new-homes-lakewood-ranch": [
+      {
+        "id": "sa-east-of-i-75-lighting",
+        "label": "LED cove and tray-ceiling lighting"
+      },
+      {
+        "id": "journal-tray-ceiling-cove",
+        "label": "LED cove lighting in a tray ceiling"
+      },
+      {
+        "id": "journal-lutron-apple-home",
+        "label": "Lutron and Apple Home"
+      },
+      {
+        "id": "permanent-lighting",
+        "label": "Permanent outdoor lighting"
+      },
+      {
+        "id": "contact",
+        "label": "Start a project"
+      }
+    ],
+    "sa-new-homes-venice": [
+      {
+        "id": "sa-east-of-i-75-lighting",
+        "label": "LED cove and tray-ceiling lighting"
+      },
+      {
+        "id": "journal-tray-ceiling-cove",
+        "label": "LED cove lighting in a tray ceiling"
+      },
+      {
+        "id": "journal-lutron-apple-home",
+        "label": "Lutron and Apple Home"
+      },
+      {
+        "id": "permanent-lighting",
+        "label": "Permanent outdoor lighting"
+      },
+      {
+        "id": "contact",
+        "label": "Start a project"
+      }
+    ],
+    "sa-new-homes-nokomis": [
+      {
+        "id": "sa-east-of-i-75-lighting",
+        "label": "LED cove and tray-ceiling lighting"
+      },
+      {
+        "id": "journal-tray-ceiling-cove",
+        "label": "LED cove lighting in a tray ceiling"
+      },
+      {
+        "id": "journal-lutron-apple-home",
+        "label": "Lutron and Apple Home"
+      },
+      {
+        "id": "permanent-lighting",
+        "label": "Permanent outdoor lighting"
       },
       {
         "id": "contact",

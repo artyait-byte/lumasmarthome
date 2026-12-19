@@ -37,11 +37,11 @@ AREA = {
     "hero_alt": "Visualization: a new two-story Sarasota home at dusk with warm white permanent lighting under the eaves",
     "home_photo": "/assets/photos/homes/lakewood-ranch.jpg",
     "home_alt": "A typical new home in Lakewood Ranch",
-    "tagline": "Hawkstone, Skye Ranch, the Fruitville corridor and the new Lakewood Ranch villages.",
+    "tagline": "Hawkstone, Skye Ranch, Grand Park and the Fruitville Road corridor.",
     "h1": "Smart home and lighting for new homes east of I-75",
     "title": "New Home Smart Lighting East of I-75, Sarasota | LUMA",
-    "description": "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Windward, SkySail, Lakewood Ranch. Tray-ceiling coves, roofline, Lutron.",
-    "lede": "East of I-75 is where Sarasota is being built right now: Hawkstone off State Road 72, Skye Ranch and Grand Park next to it, Windward and SkySail along Fruitville Road, and the newer villages of Lakewood Ranch. The houses are new, the builder packages are basic, and most owners decide what the house should do in the first months after closing.",
+    "description": "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Grand Park, Windward and SkySail. Tray-ceiling coves, roofline, Lutron.",
+    "lede": "East of I-75 is where Sarasota is being built right now: Hawkstone off State Road 72, Skye Ranch and Grand Park next to it, Windward and SkySail along Fruitville Road. The houses are new, the builder packages are basic, and most owners decide what the house should do in the first months after closing.",
     "paragraphs": [
         "We work in these communities as one trade: LED lighting in tray ceilings, kitchens and stairs, Lutron control that also shows up in Apple Home, permanent roofline lighting, Wi-Fi that reaches the bonus room, cameras and shades. Line-voltage work goes to a licensed electrician, and the low-voltage work is carried out with our Florida-licensed low-voltage partner.",
         "If the house already has its ceilings, start with [LED cove and tray-ceiling lighting](sa-east-of-i-75-lighting). If it is still being framed, read [what to wire before drywall](journal-prewire-lwr) first.",
@@ -51,7 +51,6 @@ AREA = {
         "Skye Ranch: Cassia, Esplanade and The Towns",
         "Grand Park",
         "Windward and SkySail on the Fruitville Road corridor",
-        "Lakewood Ranch villages such as Waterside, Lake Club, Star Farms and Azario",
     ],
     "image": "/assets/photos/new-homes/permanent-front-warm.jpg",
     "services": [],
@@ -164,7 +163,7 @@ AREA = {
         },
     ],
     "faq": [
-        {"q": "Which communities east of I-75 do you work in?", "a": "Hawkstone, Skye Ranch, Grand Park, Windward, SkySail and the Lakewood Ranch villages, and other new communities across Sarasota and Manatee Counties. If the house is in either county, we can come out."},
+        {"q": "Which communities east of I-75 do you work in?", "a": "Hawkstone, Skye Ranch, Grand Park, Windward and SkySail, and other new communities across Sarasota and Manatee Counties; [Lakewood Ranch](sa-new-homes-lakewood-ranch), [Venice](sa-new-homes-venice) and [Nokomis](sa-new-homes-nokomis) have their own pages. If the house is in either county, we can come out."},
         {"q": "Can you add LED cove lighting to a tray ceiling after closing?", "a": "Yes. Most production tray ceilings have no ledge to hide a light, so we add a cove molding or lighting cornice around the tray and set the LED strip in an aluminum channel behind it. The driver goes in the nearest closet, cable runs through the attic, and every opening is patched smooth, ready for paint."},
         {"q": "Will my HOA let me put up permanent roofline lighting?", "a": "Usually it needs approval from the architectural review committee first. We put together the submission with product sheets, marked-up photos of the house and our certificate of insurance, and we install after the approval comes back."},
         {"q": "Does Lutron work with Apple Home?", "a": "Yes. Lutron Caseta and RadioRA 3 both link to Apple Home through the Lutron app, so the lights and shades show up in the Home app and answer to Siri. Lutron recommends adding devices in the Lutron app rather than in Apple Home."},
@@ -335,3 +334,111 @@ ARTICLES_NEW = [
         ],
     },
 ]
+
+
+# ---------------------------------------------------------------------------
+# More new-home areas on the same layout. Facts checked 2026-12-19 on builder
+# and listing pages (Toll Brothers / TBBW on Monterey, homes.com, NewHomeSource,
+# BuildTB, local guides). Community lists are what is being built, not a claim
+# that we have worked in each one.
+_COMMON = {k: AREA[k] for k in ("region", "place", "services", "packages_lede", "packages",
+                                "audiences", "includes_h2", "includes_lede", "includes")}
+
+def _region(**kw):
+    r = dict(_COMMON); r.update(kw)
+    r.setdefault("image", r["hero"]); r.setdefault("home_photo", r["hero"])
+    r.setdefault("communities_h2", "Communities we serve in " + kw["short"])
+    r.setdefault("callout_kicker", "New homes in " + kw["short"])
+    r.setdefault("packages_h2", "Packages for new homes in " + kw["short"])
+    return r
+
+AREA_LWR = _region(
+    id="new-homes-lakewood-ranch", short="Lakewood Ranch", name="Lakewood Ranch new homes",
+    county="Manatee & Sarasota Counties", map_query="Lakewood Ranch, Florida",
+    hero="/assets/photos/new-homes/landscape-front.jpg",
+    hero_alt="Visualization: a new Lakewood Ranch home at night with palm uplights and path lights",
+    home_alt="Visualization: a new Lakewood Ranch home at night with landscape lighting",
+    tagline="Waterside, Star Farms, Azario, Palm Grove and Monterey.",
+    h1="Smart home and lighting for new homes in Lakewood Ranch",
+    title="New Home Lighting & Smart Home, Lakewood Ranch | LUMA",
+    description="Lighting, Lutron and smart home for new homes in Lakewood Ranch: Waterside, Star Farms, Azario, Palm Grove and Monterey. Coves, roofline, shades.",
+    lede="Lakewood Ranch keeps adding villages: Waterside on Kingfisher Lake, Star Farms, Esplanade at Azario, Palm Grove and Monterey, the newest luxury community with its own lineup of custom builders. Many of these homes are large, the builders' lighting is basic, and the first year after closing is when owners decide what the house should do at night.",
+    paragraphs=[
+        "We work here as one trade: LED coves in the tray ceilings and the kitchen, Lutron RadioRA 3 scenes across a big floor plan, motorized shades on the west windows, permanent roofline and landscape lighting outside. Line-voltage work goes to a licensed electrician; the low-voltage work is carried out with our Florida-licensed low-voltage partner.",
+        "Start with [LED cove and kitchen lighting](sa-east-of-i-75-lighting), or, if the house is still framed, with [what to wire before drywall](journal-prewire-lwr).",
+    ],
+    neighborhoods=[
+        "Waterside: Kingfisher Estates, Wild Blue and the other neighborhoods on Kingfisher Lake",
+        "Star Farms",
+        "Esplanade at Azario",
+        "Palm Grove",
+        "Monterey and its luxury builders",
+    ],
+    faq=[
+        {"q": "Which Lakewood Ranch villages do you work in?", "a": "All of them, including Waterside, Star Farms, Azario, Palm Grove and Monterey, and the finished villages too. We serve Sarasota and Manatee Counties."},
+        {"q": "Our house is large. Caseta or RadioRA 3?", "a": "For a big floor plan with many rooms and scenes, RadioRA 3 is usually the better fit: one processor, engraved keypads, shades on the same buttons. Caseta suits a few rooms. Both work with Apple Home. See [Caseta or RadioRA 3](journal-lutron-apple-home)."},
+        {"q": "Do we need approval for roofline or landscape lighting?", "a": "Usually yes: each village has its own architectural review. We prepare the submission with you, with product sheets, marked-up photos and our certificate of insurance, and install after approval."},
+        {"q": "We have not closed yet. When should we call?", "a": "Before drywall if you can, so cable and boxes go in while the walls are open. After closing works too: coves, keypads and shades can all be added to a finished house."},
+    ],
+)
+
+AREA_VENICE = _region(
+    id="new-homes-venice", short="Venice", name="Venice new homes",
+    county="Sarasota County", map_query="Wellen Park, Venice, Florida",
+    hero="/assets/photos/new-homes/fence-warm.jpg",
+    hero_alt="Visualization: the back yard of a new Venice-area home at dusk with fence lighting by the pond",
+    home_alt="Visualization: a new home's back yard and pond at dusk with fence lighting",
+    tagline="Wellen Park, Grand Palm, Venice Woodlands and North Venice.",
+    h1="Smart home and lighting for new homes in Venice and Wellen Park",
+    title="New Home Lighting & Smart Home, Venice & Wellen Park | LUMA",
+    description="Lighting, Lutron and smart home for new homes in Venice: Wellen Park villages, Grand Palm, Venice Woodlands and North Venice. Coves, roofline, shades.",
+    lede="Most new homes around Venice are going up in Wellen Park, in villages such as Brightmore, Sunstone and Everly around the Town Center, and in Grand Palm, with Venice Woodlands, Toscana Isles and Venetian River Club in North Venice. For owners who split the year between here and up north, being able to run lights, shades and cameras from a phone matters as much as the lighting itself.",
+    paragraphs=[
+        "We work in these communities as one trade: LED coves and kitchen lighting, Lutron scenes and shades in Apple Home, permanent roofline and landscape lighting, cameras with no monthly fee. Line-voltage work goes to a licensed electrician; the low-voltage work is carried out with our Florida-licensed low-voltage partner.",
+        "Spending part of the year away? Read [running a seasonal house from up north](journal-snowbird-smart-home). For the lighting itself, start with [LED cove and kitchen lighting](sa-east-of-i-75-lighting).",
+    ],
+    neighborhoods=[
+        "Wellen Park: Brightmore (55+), Sunstone, Everly and the villages around the Town Center",
+        "Grand Palm",
+        "Venice Woodlands (55+)",
+        "Toscana Isles and Venetian River Club in North Venice",
+    ],
+    faq=[
+        {"q": "Which Venice communities do you work in?", "a": "Wellen Park and its villages, Grand Palm, Venice Woodlands, Toscana Isles, Venetian River Club and the rest of Venice and North Venice, plus older neighborhoods across Sarasota County."},
+        {"q": "We are here only part of the year. What should the house do while we are away?", "a": "Lights on a lived-in schedule, shades that close against the summer sun, cameras and leak and humidity alerts you can check from a phone. We set it up before you leave and test it with you."},
+        {"q": "We live in an active-adult (55+) community. Is anything different?", "a": "The work is the same; the review by the community board is the main step. Many owners ask for simple engraved keypads and a few clear scenes instead of more apps."},
+        {"q": "Do we need approval for outside lighting?", "a": "Usually yes. We prepare the submission for the architectural review with product sheets, marked-up photos and our certificate of insurance, and install after approval."},
+    ],
+)
+
+AREA_NOKOMIS = _region(
+    id="new-homes-nokomis", short="Nokomis", name="Nokomis new homes",
+    county="Sarasota County", map_query="Laurel Road, Nokomis, Florida",
+    hero="/assets/photos/new-homes/kitchen-3layer.jpg",
+    hero_alt="Visualization: a new Nokomis-area home's kitchen with LED above and under the cabinets",
+    home_alt="Visualization: a new home's kitchen and great room with LED coves",
+    tagline="Laurel Road: Vistera, Magnolia Bay, Tiburon and Aqua Bella.",
+    h1="Smart home and lighting for new homes in Nokomis",
+    title="New Home Lighting & Smart Home, Nokomis FL | LUMA",
+    description="Lighting, Lutron and smart home for new homes in Nokomis along Laurel Road: Vistera, Magnolia Bay and The Towns at Tiburon. Coves, roofline, cameras.",
+    lede="In Nokomis the new building is along the Laurel Road corridor: Vistera of Venice by David Weekley Homes and Neal Communities, Magnolia Bay east of I-75, The Towns at Tiburon by Taylor Morrison off Honore Avenue, and Aqua Bella Villas. Townhomes and single-family homes side by side, most of them with basic builder lighting.",
+    paragraphs=[
+        "We work here as one trade: LED coves and kitchen lighting, Lutron dimming in Apple Home, Wi-Fi that reaches every room, cameras with no monthly fee, and outside lighting where the HOA allows it. Line-voltage work goes to a licensed electrician; the low-voltage work is carried out with our Florida-licensed low-voltage partner.",
+        "Start with [LED cove and kitchen lighting](sa-east-of-i-75-lighting); one zone is often enough in a townhome.",
+    ],
+    neighborhoods=[
+        "Vistera of Venice",
+        "Magnolia Bay",
+        "The Towns at Tiburon",
+        "Aqua Bella Villas",
+        "other new homes along Laurel Road",
+    ],
+    faq=[
+        {"q": "Which Nokomis communities do you work in?", "a": "Vistera, Magnolia Bay, The Towns at Tiburon, Aqua Bella Villas and the rest of Nokomis and North Venice, plus established neighborhoods across Sarasota County."},
+        {"q": "We bought a townhome. What can we do?", "a": "Inside, everything: coves, kitchen lighting, Lutron dimming, Wi-Fi and cameras. Outside, the HOA usually controls the exterior, so roofline or fence lighting is case by case and needs its approval first."},
+        {"q": "Is one zone enough to start?", "a": "Often, yes. A tray ceiling or the kitchen is a good first zone, from $3,499 installed, and more zones can be added later on the same dimmers."},
+        {"q": "Do you work with the builder before closing?", "a": "Where the builder allows an outside low-voltage contractor before closing, yes; otherwise we start right after. Check the builder's policy early, in writing."},
+    ],
+)
+
+REGIONS_MORE = [AREA_LWR, AREA_VENICE, AREA_NOKOMIS]

@@ -1559,9 +1559,10 @@ ARTICLES = [
 ]
 
 # New communities east of I-75 (hub, lighting page, two articles)
-from new_homes_content import AREA, AREA_LIGHTING, ARTICLES_NEW  # noqa: E402
+from new_homes_content import AREA, AREA_LIGHTING, ARTICLES_NEW, REGIONS_MORE  # noqa: E402
 
 CITIES.append(AREA)
+CITIES.extend(REGIONS_MORE)
 CITY_SERVICES.append(AREA_LIGHTING)
 ARTICLES.extend(ARTICLES_NEW)
 
@@ -1765,6 +1766,9 @@ def _page_label(page_id: str) -> str:
         "permanent-lighting": "Permanent outdoor lighting",
         "case-permanent": "Case: colour-changing roofline",
         "sa-east-of-i-75": "New homes east of I-75",
+        "sa-new-homes-lakewood-ranch": "New homes in Lakewood Ranch",
+        "sa-new-homes-venice": "New homes in Venice",
+        "sa-new-homes-nokomis": "New homes in Nokomis",
         "sa-east-of-i-75-lighting": "LED cove and tray-ceiling lighting",
     }
     if page_id in static:
@@ -1877,7 +1881,11 @@ def related_map() -> dict:
         elif city["id"] == "east-of-i-75":
             extra = ["journal-tray-ceiling-cove", "journal-prewire-lwr", "permanent-lighting", "case-permanent", "contact"]
         elif city["id"] == "lakewood-ranch":
-            extra = ["sa-east-of-i-75", "lighting", "service-areas", "journal", "contact"]
+            extra = ["sa-new-homes-lakewood-ranch", "lighting", "service-areas", "journal", "contact"]
+        elif city["id"] == "venice":
+            extra = ["sa-new-homes-venice", "sa-new-homes-nokomis", "lighting", "service-areas", "contact"]
+        elif city["id"] in ("new-homes-lakewood-ranch", "new-homes-venice", "new-homes-nokomis"):
+            extra = ["sa-east-of-i-75-lighting", "journal-tray-ceiling-cove", "journal-lutron-apple-home", "permanent-lighting", "contact"]
         rel[f"sa-{city['id']}"] = _rel(*ids, *extra)
     business = {"business-security", *[k for k, v in SERVICES.items() if v.get("listed") is False]}
     for row in CITY_SERVICES:

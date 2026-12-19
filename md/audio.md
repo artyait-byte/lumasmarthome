@@ -48,7 +48,7 @@ Tell us about the home and the rooms that matter most. We'll send a zone plan wi
 
 ### Audio & video across Sarasota & Manatee
 
-[Sarasota](https://lumasmarthome.com/service-areas/sarasota/audio), [Bradenton](https://lumasmarthome.com/audio), [Lakewood Ranch](https://lumasmarthome.com/audio), [Venice](https://lumasmarthome.com/audio), [Siesta Key](https://lumasmarthome.com/audio), [Longboat Key](https://lumasmarthome.com/audio), [Anna Maria Island](https://lumasmarthome.com/audio), [Palmetto](https://lumasmarthome.com/audio), [East of I-75](https://lumasmarthome.com/audio). [All service areas →](https://lumasmarthome.com/service-areas)
+[Sarasota](https://lumasmarthome.com/service-areas/sarasota/audio), [Bradenton](https://lumasmarthome.com/audio), [Lakewood Ranch](https://lumasmarthome.com/audio), [Venice](https://lumasmarthome.com/audio), [Siesta Key](https://lumasmarthome.com/audio), [Longboat Key](https://lumasmarthome.com/audio), [Anna Maria Island](https://lumasmarthome.com/audio), [Palmetto](https://lumasmarthome.com/audio), [East of I-75](https://lumasmarthome.com/audio), [Lakewood Ranch new homes](https://lumasmarthome.com/audio), [Venice new homes](https://lumasmarthome.com/audio), [Nokomis new homes](https://lumasmarthome.com/audio). [All service areas →](https://lumasmarthome.com/service-areas)
 
 Keep reading
 

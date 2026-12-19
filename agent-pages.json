@@ -5,7 +5,7 @@
   "title": "Smart Home Installation Sarasota, FL | LUMA Smart Home",
   "description": "Smart home installation in Sarasota & Manatee: Lutron lighting control, motorized shades, whole-home audio, security cameras and Wi-Fi by a local studio.",
   "kind": "home",
-  "words": 1312
+  "words": 1351
  },
  {
   "path": "/lighting",
@@ -13,7 +13,7 @@
   "title": "Smart Lighting Control | Lutron & Ketra | LUMA Smart Home",
   "description": "Decorative and architectural lighting under one control spec. Lutron RadioRA 3, Ketra, warm-dim scenes, and designer keypads for Gulf Coast homes.",
   "kind": "service",
-  "words": 507
+  "words": 517
  },
  {
   "path": "/shading",
@@ -21,7 +21,7 @@
   "title": "Motorized Window Shades | Somfy & Lutron Sivoia | LUMA",
   "description": "Motorized shades and drapery for Gulf Coast sun: solar screens, blackout, and Lutron Sivoia QS / Somfy, programmed to the hour of the day.",
   "kind": "service",
-  "words": 385
+  "words": 395
  },
  {
   "path": "/theaters",
@@ -29,7 +29,7 @@
   "title": "Home Theater Design & Installation | Sarasota | LUMA",
   "description": "Dedicated cinema rooms designed from the walls out — acoustics, sightlines, calibration, and seating for Gulf Coast residences.",
   "kind": "service",
-  "words": 442
+  "words": 452
  },
  {
   "path": "/automation",
@@ -37,7 +37,7 @@
   "title": "Home Automation | Control4, Lutron, Josh.ai | LUMA Sarasota",
   "description": "One-press scenes that move lighting, shades, climate, audio, and security together. Open platforms — Control4, Lutron, Josh.ai — for Gulf Coast homes.",
   "kind": "service",
-  "words": 445
+  "words": 455
  },
  {
   "path": "/audio",
@@ -45,7 +45,7 @@
   "title": "Whole-Home Audio & Video | Sonos, Sonance | LUMA Smart Home",
   "description": "Invisible in-ceiling, in-wall, and outdoor audio tuned to each room, with one app across every zone. Sarasota & Manatee Counties.",
   "kind": "service",
-  "words": 332
+  "words": 342
  },
  {
   "path": "/security",
@@ -53,7 +53,7 @@
   "title": "Security Cameras & Video Surveillance Sarasota | LUMA",
   "description": "Security cameras and video surveillance for homes and businesses in Sarasota & Manatee: UniFi Protect, on-site recorder, no monthly fees.",
   "kind": "service",
-  "words": 2840
+  "words": 2850
  },
  {
   "path": "/networking",
@@ -61,7 +61,7 @@
   "title": "Wi-Fi 6/7 & Structured Cabling | UniFi | LUMA Smart Home",
   "description": "Enterprise-grade UniFi Wi-Fi and Cat6A structured cabling designed before drywall. Wired spine first, wireless where it belongs.",
   "kind": "service",
-  "words": 410
+  "words": 420
  },
  {
   "path": "/permanent-lighting",
@@ -101,7 +101,7 @@
   "title": "Start a Project | Contact LUMA Smart Home | Sarasota, FL",
   "description": "Book a consultation with LUMA Smart Home for lighting, shades, AV, security or Wi-Fi in Sarasota and Manatee Counties. Call +1 (941) 431-4640.",
   "kind": "contact",
-  "words": 117
+  "words": 131
  },
  {
   "path": "/budget",
@@ -189,7 +189,7 @@
   "title": "Service Areas | Sarasota & Manatee | LUMA Smart Home",
   "description": "LUMA Smart Home serves Sarasota and Manatee Counties: Sarasota, Bradenton, Lakewood Ranch, Venice, Siesta Key, Longboat Key, Anna Maria Island and Palmetto.",
   "kind": "areas-hub",
-  "words": 311
+  "words": 394
  },
  {
   "path": "/service-areas/sarasota",
@@ -221,7 +221,7 @@
   "title": "Venice FL Smart Home Installer | LUMA Smart Home",
   "description": "Lutron lighting, motorized shades, and UniFi networking for Venice, Casey Key, and south Sarasota County homes. Designed for gulf sun and older electrical.",
   "kind": "city",
-  "words": 238
+  "words": 244
  },
  {
   "path": "/service-areas/siesta-key",
@@ -259,9 +259,33 @@
   "path": "/service-areas/east-of-i-75",
   "url": "https://lumasmarthome.com/service-areas/east-of-i-75",
   "title": "New Home Smart Lighting East of I-75, Sarasota | LUMA",
-  "description": "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Windward, SkySail, Lakewood Ranch. Tray-ceiling coves, roofline, Lutron.",
+  "description": "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Grand Park, Windward and SkySail. Tray-ceiling coves, roofline, Lutron.",
   "kind": "city",
-  "words": 1460
+  "words": 1445
+ },
+ {
+  "path": "/service-areas/new-homes-lakewood-ranch",
+  "url": "https://lumasmarthome.com/service-areas/new-homes-lakewood-ranch",
+  "title": "New Home Lighting & Smart Home, Lakewood Ranch | LUMA",
+  "description": "Lighting, Lutron and smart home for new homes in Lakewood Ranch: Waterside, Star Farms, Azario, Palm Grove and Monterey. Coves, roofline, shades.",
+  "kind": "city",
+  "words": 1383
+ },
+ {
+  "path": "/service-areas/new-homes-venice",
+  "url": "https://lumasmarthome.com/service-areas/new-homes-venice",
+  "title": "New Home Lighting & Smart Home, Venice & Wellen Park | LUMA",
+  "description": "Lighting, Lutron and smart home for new homes in Venice: Wellen Park villages, Grand Palm, Venice Woodlands and North Venice. Coves, roofline, shades.",
+  "kind": "city",
+  "words": 1396
+ },
+ {
+  "path": "/service-areas/new-homes-nokomis",
+  "url": "https://lumasmarthome.com/service-areas/new-homes-nokomis",
+  "title": "New Home Lighting & Smart Home, Nokomis FL | LUMA",
+  "description": "Lighting, Lutron and smart home for new homes in Nokomis along Laurel Road: Vistera, Magnolia Bay and The Towns at Tiburon. Coves, roofline, cameras.",
+  "kind": "city",
+  "words": 1335
  },
  {
   "path": "/service-areas/sarasota/lighting",

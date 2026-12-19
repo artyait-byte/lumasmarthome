@@ -1,6 +1,6 @@
 ---
 title: "New Home Smart Lighting East of I-75, Sarasota | LUMA"
-description: "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Windward, SkySail, Lakewood Ranch. Tray-ceiling coves, roofline, Lutron."
+description: "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Grand Park, Windward and SkySail. Tray-ceiling coves, roofline, Lutron."
 url: https://lumasmarthome.com/service-areas/east-of-i-75
 ---
 
@@ -12,7 +12,7 @@ Sarasota & Manatee Counties
 
 ## Who this is for
 
-East of I-75 is where Sarasota is being built right now: Hawkstone off State Road 72, Skye Ranch and Grand Park next to it, Windward and SkySail along Fruitville Road, and the newer villages of Lakewood Ranch. The houses are new, the builder packages are basic, and most owners decide what the house should do in the first months after closing.
+East of I-75 is where Sarasota is being built right now: Hawkstone off State Road 72, Skye Ranch and Grand Park next to it, Windward and SkySail along Fruitville Road. The houses are new, the builder packages are basic, and most owners decide what the house should do in the first months after closing.
 
 ![A new Florida living room open to the pool](https://lumasmarthome.com/assets/photos/lighting-day.webp?v=21)
 
@@ -215,7 +215,7 @@ The same way of working whether it is one tray ceiling or the whole floor.
 
 ## Communities we serve east of I-75
 
-Hawkstone (M/I Homes, off State Road 72) · Skye Ranch: Cassia, Esplanade and The Towns · Grand Park · Windward and SkySail on the Fruitville Road corridor · Lakewood Ranch villages such as Waterside, Lake Club, Star Farms and Azario.
+Hawkstone (M/I Homes, off State Road 72) · Skye Ranch: Cassia, Esplanade and The Towns · Grand Park · Windward and SkySail on the Fruitville Road corridor.
 
 [Smart lighting control](https://lumasmarthome.com/service-areas/east-of-i-75/lighting) · [Motorized window treatments](https://lumasmarthome.com/shading) · [Home theater design](https://lumasmarthome.com/theaters) · [Whole-home audio](https://lumasmarthome.com/audio) · [Security & cameras](https://lumasmarthome.com/security) · [Wi-Fi & structured cabling](https://lumasmarthome.com/networking) · [Business security cameras](https://lumasmarthome.com/security) · [Home automation](https://lumasmarthome.com/automation)
 
@@ -223,7 +223,7 @@ Hawkstone (M/I Homes, off State Road 72) · Skye Ranch: Cassia, Esplanade and Th
 
 ### Which communities east of I-75 do you work in? +
 
-Hawkstone, Skye Ranch, Grand Park, Windward, SkySail and the Lakewood Ranch villages, and other new communities across Sarasota and Manatee Counties. If the house is in either county, we can come out.
+Hawkstone, Skye Ranch, Grand Park, Windward and SkySail, and other new communities across Sarasota and Manatee Counties; [Lakewood Ranch](https://lumasmarthome.com/service-areas/new-homes-lakewood-ranch), [Venice](https://lumasmarthome.com/service-areas/new-homes-venice) and [Nokomis](https://lumasmarthome.com/service-areas/new-homes-nokomis) have their own pages. If the house is in either county, we can come out.
 
 ### Can you add LED cove lighting to a tray ceiling after closing? +
 
