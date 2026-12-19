@@ -3246,6 +3246,41 @@ window.LUMA_GEO = {
       "hero": "/assets/photos/new-homes/kitchen-3layer.jpg",
       "hero_alt": "Visualization: LED above and under the kitchen cabinets, toe-kick glow and a tray-ceiling cove in a new Florida home",
       "faq_h2": "LED cove and tray-ceiling lighting: common questions",
+      "price": "from $3,499",
+      "price_note": "per zone, installed",
+      "zones_h2": "Pick your first zone",
+      "zones": [
+        {
+          "title": "Tray ceiling",
+          "photo": "/assets/photos/new-homes/zone-tray.jpg",
+          "alt": "Visualization: warm LED cove in a great-room tray ceiling",
+          "body": "A cove molding or aluminum channel around the tray, a warm dot-free line, the driver in a closet and the cable through the attic."
+        },
+        {
+          "title": "Kitchen",
+          "photo": "/assets/photos/new-homes/zone-kitchen.jpg",
+          "alt": "Visualization: LED above and under the upper cabinets and at the toe-kick",
+          "body": "Light on top of the upper cabinets, under them on the counters, and a toe-kick glow under the cabinets and the island."
+        },
+        {
+          "title": "Dimming and scenes",
+          "photo": "/assets/photos/new-homes/zone-dimmed.jpg",
+          "alt": "Visualization: the same kitchen dimmed to an evening scene",
+          "body": "Every zone on a dimmer: bright for cooking, low for the evening, a faint line at night. Caseta or RadioRA 3, in Apple Home."
+        }
+      ],
+      "includes_h2": "Every zone includes",
+      "includes_lede": "One tray ceiling or the whole floor, the work is the same.",
+      "includes": [
+        "A free walkthrough at the house",
+        "Aluminum channel or cove molding",
+        "Warm 2700K to 3000K, dot-free",
+        "Driver in a closet, cable via the attic",
+        "Licensed electrician for line voltage",
+        "Openings patched smooth, ready for paint",
+        "Dimming set up with you in the room",
+        "Apple Home with Lutron Caseta"
+      ],
       "photo_alt": "Warm LED coves glowing along a wall in a new-construction home before move-in",
       "lede": "The tray ceiling is already there. The builder just did not light it. A warm, dimmable LED line hidden in the tray, under the kitchen cabinets and along the stairs is the change that makes a new house feel finished at night.",
       "paragraphs": [
@@ -3302,6 +3337,10 @@ window.LUMA_GEO = {
         {
           "q": "Do I need an electrician?",
           "a": "For the line-voltage part, yes: the drivers need power, usually a receptacle in a closet or a switched feed. A licensed electrician does that, and we coordinate it inside the same proposal."
+        },
+        {
+          "q": "Can you light the stairs too?",
+          "a": "Yes. Stair and step lights depend on how the stairs are built, so a licensed electrician looks at them first and we price them as a separate line. Nothing else in the job waits on it."
         },
         {
           "q": "Do you only work in Hawkstone and Skye Ranch?",

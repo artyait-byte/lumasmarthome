@@ -2494,3 +2494,5 @@ details.pq-bom li b{color:#fff;font-weight:500;white-space:nowrap}
 .pk-grid--four{grid-template-columns:repeat(4,1fr);gap:20px}
 @media (max-width:1279px){.pk-grid--four{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:767px){.pk-grid--four{grid-template-columns:1fr}}
+.rs-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:28px}
+.rs-actions .rs-call{margin:0;min-width:240px}

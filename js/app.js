@@ -4305,6 +4305,90 @@ function CityHubPage({cityId, navigate}){
   );
 }
 
+/* Service page inside a region (east-of-i-75/lighting): the area-page blocks,
+   not long copy. Intro with the clip and the price, zone cards, the teal
+   "includes" panel, two-column FAQ, map, callout. */
+function RegionServicePage({cityId, serviceId, city, svc, row, navigate}){
+  const nap = napInfo();
+  return (
+    <div className="page">
+      <FxInnerHero kicker={city.name + ' · ' + svc.nav} h1={row.h1} image={row.hero ? lu(row.hero) : lu(city.hero)} alt={row.hero_alt || row.h1}/>
+
+      <section className="fx-py-md">
+        <div className="fx-wide">
+          <div className="fx-row">
+            <div className="fx-row-copy">
+              <div className="fx-lede">
+                <p><strong style={{color:'var(--dark)'}}><LinkedText text={row.lede} navigate={navigate}/></strong></p>
+                {(row.paragraphs||[]).slice(0,1).map((p,i)=><p key={i}><LinkedText text={p} navigate={navigate}/></p>)}
+              </div>
+              {row.price && (
+                <ul className="pk-opts" style={{marginTop:24}}><li><span className="pk-dot" aria-hidden="true"></span><span><strong>{row.price}</strong>{row.price_note ? ' · ' + row.price_note : ''}</span></li></ul>
+              )}
+              <div className="rs-actions">
+                <NavLink page="contact" navigate={navigate} className="btn-solid">Book a walkthrough →</NavLink>
+                <a className="pk-call rs-call" href={nap.telHref}>{nap.telephoneDisplay.replace(/^\+1\s*/, '')}<span className="pk-call-ic"><CxIcon name="call" size={16}/></span></a>
+              </div>
+            </div>
+            <div className="fx-row-media" style={{alignSelf:'start'}}>{row.video ? <LazyVideo poster={lu(row.photo)} base={row.video} label={row.photo_alt || row.h1}/> : <img src={lu(row.photo)} alt={row.photo_alt || row.h1} loading="lazy" decoding="async"/>}</div>
+          </div>
+        </div>
+      </section>
+
+      {row.zones && (
+        <section className="fx-band fx-py-lg">
+          <div className="fx-wide">
+            <div className="fx-heads" style={{marginBottom:40}}><h2 className="fx-d3">{row.zones_h2}</h2></div>
+            <div className="fx-panels fx-panels--static fx-panels--three">
+              {row.zones.map(z => (
+                <div key={z.title} className="fx-panel-card">
+                  <span className="fx-panel-img"><img src={lu(z.photo)} alt={z.alt} loading="lazy" decoding="async"/></span>
+                  <span className="fx-panel-body">
+                    <h3>{z.title}</h3>
+                    <i className="fx-panel-rule" aria-hidden="true"/>
+                    <p>{z.body}</p>
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {row.includes && (
+        <section className="fx-values">
+          <div className="fx-wide">
+            <div className="fx-heads" style={{marginBottom:40}}>
+              <h2 className="fx-d3" style={{color:'#FCFAF6'}}>{row.includes_h2}</h2>
+              <p className="fx-lede" style={{color:'rgba(252,250,246,.85)'}}>{row.includes_lede}</p>
+            </div>
+            <ul className="fx-checks fx-checks--grid fx-checks--four">{row.includes.map(d => <li key={d}>{d}</li>)}</ul>
+          </div>
+        </section>
+      )}
+
+      {row.faq && row.faq.length > 0 && (
+        <section className="fx-band fx-py-lg">
+          <div className="fx-wide">
+            <div className="fx-heads" style={{marginBottom:32}}><h2 className="fx-d3">Frequently asked questions</h2></div>
+            <div className="fx-faq fx-faq--two">
+              {row.faq.map(q => (
+                <details key={q.q} className="fx-faq-item">
+                  <summary>{q.q}<i aria-hidden="true">+</i></summary>
+                  <p><LinkedText text={q.a} navigate={navigate}/></p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <FxCallout navigate={navigate} kicker={city.name + ' · ' + svc.nav} h2="Ready for a walkthrough?"
+        body="Tell us which zone to start with. We come out, walk it with you, and send a line-item proposal."/>
+    </div>
+  );
+}
+
 function CityServicePage({cityId, serviceId, navigate}){
   const g = geoData();
   const city = (g.cities && g.cities[cityId]) || {};
@@ -4312,6 +4396,7 @@ function CityServicePage({cityId, serviceId, navigate}){
   const row = (g.cityServices && g.cityServices[cityId+'/'+serviceId]) || null;
   if (!row) return <CityHubPage cityId={cityId} navigate={navigate}/>;
   if (row.cam) return <CameraSectionPage cityId={cityId} serviceId={serviceId} row={row} navigate={navigate}/>;
+  if (city.region && row.zones) return <RegionServicePage cityId={cityId} serviceId={serviceId} city={city} svc={svc} row={row} navigate={navigate}/>;
   const photo = lu(row.photo || svc.og || '/assets/photos/lighting-scene.jpg');
   const sections = (row.sections||[]).map(sec=>(
     <div key={sec.h2} className="fx-lede" style={{marginTop:32}}>
