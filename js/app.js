@@ -1062,6 +1062,7 @@ function HomePage({navigate}) {
     <div className="page">
       <FxHero/>
       <FxIntro navigate={navigate}/>
+      <FxCertStrip/>
       <FxSolutions navigate={navigate}/>
       <FxScenes/>
       <FxSupport navigate={navigate}/>
@@ -3331,6 +3332,34 @@ function PartnerCerts() {
             );
           })}
         </div>
+      </div>
+    </section>
+  );
+}
+
+/* Home: the same certifications as a compact strip under the intro. */
+function FxCertStrip() {
+  return (
+    <section className="fx-band--plain fx-certstrip-band" aria-label="Certifications">
+      <div className="fx-wide fx-certstrip">
+        <p className="fx-cert-kicker">Certified installation team</p>
+        <ul className="fx-certstrip-list">
+          {PARTNER_CERTS.map(c => {
+            let mark = <span className="fx-cert-word">CEDIA</span>;
+            if (c.logo) {
+              const [slug, ext, ratio] = c.logo, h = Math.min(26, 120 / ratio);
+              mark = <img src={lu('/assets/brands/'+slug+'.'+ext)} alt="" loading="lazy" decoding="async"
+                          style={{width:Math.round(h*ratio), height:Math.round(h)}}/>;
+            }
+            return (
+              <li key={c.title}>
+                <span className="fx-cert-mark" aria-hidden="true">{mark}</span>
+                <span>{c.title}</span>
+              </li>
+            );
+          })}
+        </ul>
+        <a href="/about#certifications" className="fx-cert-link">About our certifications →</a>
       </div>
     </section>
   );
