@@ -75,6 +75,7 @@ What is included:
 - Evening, Movie, Goodnight and Away scenes
 - LED coves on the same keypads, tunable white on request
 - Works with Apple Home and Siri
+- Installed and programmed by our Lutron-certified team
 
 [(941) 431-4640](tel:+19414314640)[Caseta or RadioRA 3? →](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3)
 

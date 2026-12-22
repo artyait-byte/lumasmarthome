@@ -75,6 +75,7 @@ What is included:
 - Evening, Movie, Goodnight and Away scenes
 - LED coves on the same keypads, tunable white on request
 - Works with Apple Home and Siri
+- Installed and programmed by our Lutron-certified team
 
 [(941) 431-4640](tel:+19414314640)[Caseta or RadioRA 3? →](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3)
 
@@ -236,6 +237,14 @@ Usually it needs approval from the architectural review committee first. We put 
 ### Does Lutron work with Apple Home? +
 
 Yes. Lutron Caseta and RadioRA 3 both link to Apple Home through the Lutron app, so the lights and shades show up in the Home app and answer to Siri. Lutron recommends adding devices in the Lutron app rather than in Apple Home.
+
+### Who installs and programs the Lutron system? +
+
+Our installation team, which holds Lutron certification. Ask and we will show you the certificate. Line-voltage work goes to a licensed electrician. See [the team's certifications](https://lumasmarthome.com/about).
+
+### Caseta or RadioRA 3? +
+
+Caseta suits a few rooms. RadioRA 3 suits a whole house: one processor, engraved keypads and scenes that cover every room. We compare them in [Lutron and Apple Home](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3).
 
 New homes east of I-75
 

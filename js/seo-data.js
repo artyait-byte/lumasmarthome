@@ -1115,7 +1115,8 @@ window.LUMA_GEO = {
             "RadioRA 3 processor, dimmers and engraved keypads",
             "Evening, Movie, Goodnight and Away scenes",
             "LED coves on the same keypads, tunable white on request",
-            "Works with Apple Home and Siri"
+            "Works with Apple Home and Siri",
+            "Installed and programmed by our Lutron-certified team"
           ],
           "link": [
             "journal-lutron-apple-home",
@@ -1351,6 +1352,14 @@ window.LUMA_GEO = {
         {
           "q": "Does Lutron work with Apple Home?",
           "a": "Yes. Lutron Caseta and RadioRA 3 both link to Apple Home through the Lutron app, so the lights and shades show up in the Home app and answer to Siri. Lutron recommends adding devices in the Lutron app rather than in Apple Home."
+        },
+        {
+          "q": "Who installs and programs the Lutron system?",
+          "a": "Our installation team, which holds Lutron certification. Ask and we will show you the certificate. Line-voltage work goes to a licensed electrician. See [the team's certifications](about)."
+        },
+        {
+          "q": "Caseta or RadioRA 3?",
+          "a": "Caseta suits a few rooms. RadioRA 3 suits a whole house: one processor, engraved keypads and scenes that cover every room. We compare them in [Lutron and Apple Home](journal-lutron-apple-home)."
         }
       ]
     },
@@ -1396,7 +1405,8 @@ window.LUMA_GEO = {
             "RadioRA 3 processor, dimmers and engraved keypads",
             "Evening, Movie, Goodnight and Away scenes",
             "LED coves on the same keypads, tunable white on request",
-            "Works with Apple Home and Siri"
+            "Works with Apple Home and Siri",
+            "Installed and programmed by our Lutron-certified team"
           ],
           "link": [
             "journal-lutron-apple-home",
@@ -1672,7 +1682,8 @@ window.LUMA_GEO = {
             "RadioRA 3 processor, dimmers and engraved keypads",
             "Evening, Movie, Goodnight and Away scenes",
             "LED coves on the same keypads, tunable white on request",
-            "Works with Apple Home and Siri"
+            "Works with Apple Home and Siri",
+            "Installed and programmed by our Lutron-certified team"
           ],
           "link": [
             "journal-lutron-apple-home",
@@ -1947,7 +1958,8 @@ window.LUMA_GEO = {
             "RadioRA 3 processor, dimmers and engraved keypads",
             "Evening, Movie, Goodnight and Away scenes",
             "LED coves on the same keypads, tunable white on request",
-            "Works with Apple Home and Siri"
+            "Works with Apple Home and Siri",
+            "Installed and programmed by our Lutron-certified team"
           ],
           "link": [
             "journal-lutron-apple-home",
@@ -5423,6 +5435,10 @@ window.LUMA_GEO = {
             {
               "q": "Can I control the lights when I am away from home?",
               "a": "Through the Lutron app, yes. Through Apple Home, you need a home hub such as an Apple TV on the home network."
+            },
+            {
+              "q": "Who installs and programs Lutron for LUMA?",
+              "a": "Our installation team, which holds Lutron certification. The certificate is available on request."
             }
           ]
         }
