@@ -3294,7 +3294,7 @@ const ABOUT_FAQ = [
 
 /* Certifications held by the installation team that does LUMA installs
    (permanent subcontractor, by agreement). Worded as the team's credentials,
-   not as LUMA company dealer status. Proof shown to clients on request. */
+   not as LUMA company dealer status. */
 const PARTNER_CERTS = [
   {logo:null, title:'CEDIA Certified IST',
    desc:'Integrated Systems Technician: a proctored exam covering pre-wire, trim-out, racks, networks, audio and video, control, lighting and testing. Renewed every three years, accredited by ANAB to ISO/IEC 17024.'},
@@ -3312,7 +3312,7 @@ function PartnerCerts() {
       <div className="fx-wide">
         <p className="fx-cert-kicker">Certified installation</p>
         <h2 id="certs-h" className="fx-d3">Installed and programmed by a certified team.</h2>
-        <p className="fx-certs-lead">Every system is installed and programmed by our installation team, which holds the industry and manufacturer certifications below. Certificates are available on request.</p>
+        <p className="fx-certs-lead">Every system is installed and programmed by our certified installation team.</p>
         <div className="fx-certs">
           {PARTNER_CERTS.map(c => {
             let mark = <span className="fx-cert-word">CEDIA</span>;

@@ -1355,7 +1355,7 @@ window.LUMA_GEO = {
         },
         {
           "q": "Who installs and programs the Lutron system?",
-          "a": "Our installation team, which holds Lutron certification. Ask and we will show you the certificate. Line-voltage work goes to a licensed electrician. See [the team's certifications](about)."
+          "a": "Our Lutron-certified installation team. Line-voltage work goes to a licensed electrician. See [the team's certifications](about)."
         },
         {
           "q": "Caseta or RadioRA 3?",
@@ -5438,7 +5438,7 @@ window.LUMA_GEO = {
             },
             {
               "q": "Who installs and programs Lutron for LUMA?",
-              "a": "Our installation team, which holds Lutron certification. The certificate is available on request."
+              "a": "Our Lutron-certified installation team."
             }
           ]
         }

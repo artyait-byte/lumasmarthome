@@ -42,7 +42,7 @@ Certified installation
 
 ## Installed and programmed by a certified team.
 
-Every system is installed and programmed by our installation team, which holds the industry and manufacturer certifications below. Certificates are available on request.
+Every system is installed and programmed by our certified installation team.
 
 CEDIA
 
