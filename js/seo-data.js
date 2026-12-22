@@ -1355,7 +1355,7 @@ window.LUMA_GEO = {
         },
         {
           "q": "Who installs and programs the Lutron system?",
-          "a": "Our Lutron-certified installation team. Line-voltage work goes to a licensed electrician. See [the team's certifications](about)."
+          "a": "Our Lutron-certified installation team. LUMA is a Lutron Preferred Pro. Line-voltage work goes to a licensed electrician. See [the team's certifications](about)."
         },
         {
           "q": "Caseta or RadioRA 3?",
@@ -2201,7 +2201,7 @@ window.LUMA_GEO = {
       "h1": "Lutron lighting control in Sarasota",
       "title": "Lutron Installer Sarasota FL | Ketra & RadioRA 3 | LUMA",
       "description": "Sarasota Lutron installer for RadioRA 3, HomeWorks, and Ketra. Decorative and architectural lighting under one spec — gulf-hour scenes, not a wall of dimmers.",
-      "lede": "Sarasota light changes fast: white-hot noon on the bay, then a long gold hour that makes cheap LEDs look sickly. We spec Lutron so the fixtures you already chose — or the ones your designer is drawing — dim, warm, and scene without a second app. Installed and programmed by our Lutron-certified team.",
+      "lede": "Sarasota light changes fast: white-hot noon on the bay, then a long gold hour that makes cheap LEDs look sickly. We spec Lutron so the fixtures you already chose — or the ones your designer is drawing — dim, warm, and scene without a second app. LUMA is a Lutron Preferred Pro. Installed and programmed by our Lutron-certified team.",
       "paragraphs": [
         "Most Sarasota houses we see are not empty lots. They are finished electrical with a story of three remodel eras. RadioRA 3 is the honest overlay: designer keypads, occupancy where it belongs, and phone control without ripping every switch. New construction and deep remodels get HomeWorks or a Ketra conversation when the architecture is doing real color work.",
         "We program to how you live here — Good morning on the kitchen and lanai, Away that looks occupied without looking theatrical, Evening that keeps the art lit and the TV wall calm. The same crew that lands the processors still does scene tweaks after you move in. Next: [the lighting overview](lighting), [Our Work](work), or [a walkthrough](contact)."
@@ -4317,7 +4317,7 @@ window.LUMA_GEO = {
         },
         {
           "type": "p",
-          "text": "Installed and programmed by our Lutron-certified team. We spec the system and stay after the install. More on [lighting control in Sarasota](sa-sarasota-lighting), or [start a project](contact)."
+          "text": "Installed and programmed by our Lutron-certified team. LUMA is a Lutron Preferred Pro. We spec the system and stay after the install. More on [lighting control in Sarasota](sa-sarasota-lighting), or [start a project](contact)."
         }
       ]
     },
@@ -5438,7 +5438,7 @@ window.LUMA_GEO = {
             },
             {
               "q": "Who installs and programs Lutron for LUMA?",
-              "a": "Our Lutron-certified installation team."
+              "a": "Our Lutron-certified installation team. LUMA is a Lutron Preferred Pro."
             }
           ]
         }

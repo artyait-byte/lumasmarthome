@@ -42,7 +42,7 @@ Certified installation
 
 ## Installed and programmed by a certified team.
 
-Every system is installed and programmed by our certified installation team.
+Every system is installed and programmed by our certified installation team. LUMA Smart Home is a Lutron Preferred Pro.
 
 CEDIA
 
