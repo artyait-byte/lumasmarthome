@@ -1248,7 +1248,7 @@ function LightingPage({navigate}) {
       image: PHOTOS.lightingKetra, primaryLabel:'Start your lighting project →', primaryAction:()=>navigate('contact'),
       secondaryLabel:'For designers & builders', secondaryAction:()=>navigate('designers')}}
     intro={{lead:'Light is six layers, not one switch.',
-      body:'Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to.'}}
+      body:'Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to. Installed and programmed by our Lutron-certified team.'}}
     values={{h2:'What the system <em>does for you</em>',
       lead:'Four things you feel the first evening, none of which need a manual.',
       diagram:{image:lu('/assets/photos/layers-lighting.jpg'), alt:'Cutaway of a great room at evening: warm downlights, a glowing ceiling cove, a keypad and touch panel by the door, uplit palms on the lanai', pins:[[35,17],[14.2,43.7],[22,21],[84.4,52]], base:'base',

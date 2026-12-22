@@ -63,7 +63,7 @@ Most owners choose 2700K to 3000K for bedrooms and living areas, which reads war
 
 ### Will the lights work with Apple Home and Siri? +
 
-Yes, with Lutron Caseta or RadioRA 3. Both link to Apple Home through the Lutron app, so the coves show up in the Home app next to your other accessories.
+Yes, with Lutron Caseta or RadioRA 3. Both link to Apple Home through the Lutron app, so the coves show up in the Home app next to your other accessories. Installed and programmed by our Lutron-certified team.
 
 ### Do I need an electrician? +
 

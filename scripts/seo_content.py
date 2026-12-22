@@ -315,7 +315,7 @@ CITY_SERVICES = [
         "h1": "Lutron lighting control in Sarasota",
         "title": "Lutron Installer Sarasota FL | Ketra & RadioRA 3 | LUMA",
         "description": "Sarasota Lutron installer for RadioRA 3, HomeWorks, and Ketra. Decorative and architectural lighting under one spec — gulf-hour scenes, not a wall of dimmers.",
-        "lede": "Sarasota light changes fast: white-hot noon on the bay, then a long gold hour that makes cheap LEDs look sickly. We spec Lutron so the fixtures you already chose — or the ones your designer is drawing — dim, warm, and scene without a second app.",
+        "lede": "Sarasota light changes fast: white-hot noon on the bay, then a long gold hour that makes cheap LEDs look sickly. We spec Lutron so the fixtures you already chose — or the ones your designer is drawing — dim, warm, and scene without a second app. Installed and programmed by our Lutron-certified team.",
         "paragraphs": [
             "Most Sarasota houses we see are not empty lots. They are finished electrical with a story of three remodel eras. RadioRA 3 is the honest overlay: designer keypads, occupancy where it belongs, and phone control without ripping every switch. New construction and deep remodels get HomeWorks or a Ketra conversation when the architecture is doing real color work.",
             "We program to how you live here — Good morning on the kitchen and lanai, Away that looks occupied without looking theatrical, Evening that keeps the art lit and the TV wall calm. The same crew that lands the processors still does scene tweaks after you move in. Next: [the lighting overview](lighting), [Our Work](work), or [a walkthrough](contact).",
@@ -525,7 +525,7 @@ CITY_SERVICES = [
         "h1": "Lighting control in Bradenton",
         "title": "Lutron Lighting Installer Bradenton FL | LUMA Smart Home",
         "description": "Lutron RadioRA 3 and lighting scenes for Bradenton and Manatee County homes — lanai, landscape, and the rooms you actually use.",
-        "lede": "Bradenton lighting jobs are often 'the switches never made sense after the remodel.' We overlay RadioRA 3, name the keypads in your words, and put the lanai on the same scene as the kitchen.",
+        "lede": "Bradenton lighting jobs are often 'the switches never made sense after the remodel.' We overlay RadioRA 3, name the keypads in your words, and put the lanai on the same scene as the kitchen. Installed and programmed by our Lutron-certified team.",
         "paragraphs": [
             "River and bay lots pick up glare later than Siesta, but the lanai is still the living room. Path lights, under-eave, and interior loads belong on one keypad, not three apps. Existing Manatee electrical is usually a RadioRA 3 job; new Lakewood Ranch construction can go further if we catch the drawings.",
             "Same Sarasota studio, same line-item proposal. Manatee is not a 'service trip extra' we invent after you sign.",
@@ -672,7 +672,7 @@ ARTICLES = [
                 "How landscape and path lighting join interior scenes",
                 "Who programs Good morning / Away / Evening, and how you change it later",
             ]},
-            {"type": "p", "text": "We spec it, program it and stay after the install. More on [lighting control in Sarasota](sa-sarasota-lighting), or [start a project](contact)."},
+            {"type": "p", "text": "Installed and programmed by our Lutron-certified team. We spec the system and stay after the install. More on [lighting control in Sarasota](sa-sarasota-lighting), or [start a project](contact)."},
         ],
     },
     {
@@ -1024,7 +1024,7 @@ ARTICLES = [
                                   'are leaning toward RadioRA 3 and want to understand the budget.'},
                       {'type': 'h2', 'text': 'What you are actually paying for in a RadioRA 3 system'},
                       {   'type': 'p',
-                          'text': 'A RadioRA 3 job has four parts, and every honest quote shows all four.'},
+                          'text': 'A RadioRA 3 job has four parts, and every honest quote shows all four. Ours are installed and programmed by our Lutron-certified team.'},
                       {   'type': 'ul',
                           'items': [   'Hardware: the processor, dimmers and switches, keypads, any plug-in or '
                                        'lamp modules, sensors, and the wallplates that finish them',
