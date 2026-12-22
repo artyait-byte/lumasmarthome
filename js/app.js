@@ -1248,7 +1248,7 @@ function LightingPage({navigate}) {
       image: PHOTOS.lightingKetra, primaryLabel:'Start your lighting project →', primaryAction:()=>navigate('contact'),
       secondaryLabel:'For designers & builders', secondaryAction:()=>navigate('designers')}}
     intro={{lead:'Light is six layers, not one switch.',
-      body:'Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to. Installed and programmed by our Lutron-certified team.'}}
+      body:'Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to. LUMA is a Lutron Preferred Pro. Installed and programmed by our Lutron-certified team.'}}
     values={{h2:'What the system <em>does for you</em>',
       lead:'Four things you feel the first evening, none of which need a manual.',
       diagram:{image:lu('/assets/photos/layers-lighting.jpg'), alt:'Cutaway of a great room at evening: warm downlights, a glowing ceiling cove, a keypad and touch panel by the door, uplit palms on the lanai', pins:[[35,17],[14.2,43.7],[22,21],[84.4,52]], base:'base',
@@ -1333,7 +1333,7 @@ const DB_FAQ = [
   {q:'Do you work with our electrician?', a:'Yes. The electrician gets one rough-in package and installs in one pass; we walk the job with them before insulation and before drywall.'},
   {q:'Can you work from our drawings?', a:'Yes. We mark up your plan set and return submittals, cut sheets and wiring diagrams as PDF or Revit.'},
   {q:'What do you cover?', a:'Lighting control, shading, audio and video, security and networking, under one contractor, one schedule and one RFI queue.'},
-  {q:'Are you licensed and insured?', a:'LUMA is a Florida licensed low-voltage contractor carrying general liability and workers\' comp. A certificate of insurance is available on request.'},
+  {q:'Are you licensed and insured?', a:'Low-voltage work is carried out with our Florida-licensed low-voltage partner. LUMA carries general liability insurance, and a certificate of insurance is available on request.'},
   {q:'Do you pay referral fees?', a:'Yes, on signed contracts, paid at commissioning. Ask us for the one-page agreement.'},
   {q:'Where do you work?', a:'Sarasota and Manatee Counties: Sarasota, Bradenton, Lakewood Ranch, Venice, Siesta Key, Longboat Key, Anna Maria Island and Palmetto.'},
   {q:'What does the client get at the end?', a:'A verified system, a 60-minute orientation, a printed quick-reference card, and a service team that already knows the house.'},
@@ -3294,7 +3294,7 @@ const ABOUT_FAQ = [
 
 /* Certifications held by the installation team that does LUMA installs
    (permanent subcontractor, by agreement). Worded as the team's credentials,
-   not as LUMA company dealer status. Proof shown to clients on request. */
+   not as LUMA company dealer status. */
 const PARTNER_CERTS = [
   {logo:null, title:'CEDIA Certified IST',
    desc:'Integrated Systems Technician: a proctored exam covering pre-wire, trim-out, racks, networks, audio and video, control, lighting and testing. Renewed every three years, accredited by ANAB to ISO/IEC 17024.'},
@@ -3312,7 +3312,7 @@ function PartnerCerts() {
       <div className="fx-wide">
         <p className="fx-cert-kicker">Certified installation</p>
         <h2 id="certs-h" className="fx-d3">Installed and programmed by a certified team.</h2>
-        <p className="fx-certs-lead">Every system is installed and programmed by our installation team, which holds the industry and manufacturer certifications below. Certificates are available on request.</p>
+        <p className="fx-certs-lead">Every system is installed and programmed by our certified installation team. LUMA Smart Home is a Lutron Preferred Pro.</p>
         <div className="fx-certs">
           {PARTNER_CERTS.map(c => {
             let mark = <span className="fx-cert-word">CEDIA</span>;

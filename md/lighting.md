@@ -10,7 +10,7 @@ Your fixtures. *Our controls.*
 
 ![Lighting control](https://lumasmarthome.com/assets/photos/lighting-scene.webp?v=21)
 
-**Light is six layers, not one switch.** Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to. Installed and programmed by our Lutron-certified team.
+**Light is six layers, not one switch.** Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to. LUMA is a Lutron Preferred Pro. Installed and programmed by our Lutron-certified team.
 
 ## What the system does for you
 

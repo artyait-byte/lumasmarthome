@@ -167,7 +167,7 @@ AREA = {
         {"q": "Can you add LED cove lighting to a tray ceiling after closing?", "a": "Yes. Most production tray ceilings have no ledge to hide a light, so we add a cove molding or lighting cornice around the tray and set the LED strip in an aluminum channel behind it. The driver goes in the nearest closet, cable runs through the attic, and every opening is patched smooth, ready for paint."},
         {"q": "Will my HOA let me put up permanent roofline lighting?", "a": "Usually it needs approval from the architectural review committee first. We put together the submission with product sheets, marked-up photos of the house and our certificate of insurance, and we install after the approval comes back."},
         {"q": "Does Lutron work with Apple Home?", "a": "Yes. Lutron Caseta and RadioRA 3 both link to Apple Home through the Lutron app, so the lights and shades show up in the Home app and answer to Siri. Lutron recommends adding devices in the Lutron app rather than in Apple Home."},
-        {"q": "Who installs and programs the Lutron system?", "a": "Our installation team, which holds Lutron certification. Ask and we will show you the certificate. Line-voltage work goes to a licensed electrician. See [the team's certifications](about)."},
+        {"q": "Who installs and programs the Lutron system?", "a": "Our Lutron-certified installation team. LUMA is a Lutron Preferred Pro. Line-voltage work goes to a licensed electrician. See [the team's certifications](about)."},
         {"q": "Caseta or RadioRA 3?", "a": "Caseta suits a few rooms. RadioRA 3 suits a whole house: one processor, engraved keypads and scenes that cover every room. We compare them in [Lutron and Apple Home](journal-lutron-apple-home)."},
     ],
 }
@@ -332,7 +332,7 @@ ARTICLES_NEW = [
                 {"q": "Does Lutron Caseta work with Apple Home?", "a": "Yes. Caseta links to Apple Home through its Smart Bridge and the Lutron app."},
                 {"q": "Should I add Lutron devices in the Apple Home app?", "a": "No. Lutron recommends adding devices in the Lutron app; once the system is linked, they appear in Apple Home on their own."},
                 {"q": "Can I control the lights when I am away from home?", "a": "Through the Lutron app, yes. Through Apple Home, you need a home hub such as an Apple TV on the home network."},
-                {"q": "Who installs and programs Lutron for LUMA?", "a": "Our installation team, which holds Lutron certification. The certificate is available on request."},
+                {"q": "Who installs and programs Lutron for LUMA?", "a": "Our Lutron-certified installation team. LUMA is a Lutron Preferred Pro."},
             ]},
         ],
     },

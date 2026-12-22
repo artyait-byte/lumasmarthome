@@ -240,7 +240,7 @@ Yes. Lutron Caseta and RadioRA 3 both link to Apple Home through the Lutron app,
 
 ### Who installs and programs the Lutron system? +
 
-Our installation team, which holds Lutron certification. Ask and we will show you the certificate. Line-voltage work goes to a licensed electrician. See [the team's certifications](https://lumasmarthome.com/about).
+Our Lutron-certified installation team. LUMA is a Lutron Preferred Pro. Line-voltage work goes to a licensed electrician. See [the team's certifications](https://lumasmarthome.com/about).
 
 ### Caseta or RadioRA 3? +
 
