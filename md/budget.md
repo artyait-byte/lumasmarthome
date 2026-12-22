@@ -91,7 +91,7 @@ Tell us about the property and the systems that matter. We'll send a tailored pr
 
 Keep reading
 
-[Start a project](https://lumasmarthome.com/contact)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)
+[Lutron RadioRA 3 cost](https://lumasmarthome.com/journal/lutron-radiora-3-cost-sarasota)[Start a project](https://lumasmarthome.com/contact)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)
 
 ---
 

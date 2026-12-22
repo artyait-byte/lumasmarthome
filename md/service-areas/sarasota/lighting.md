@@ -10,7 +10,7 @@ Sarasota · Lighting
 
 ![Sarasota](https://lumasmarthome.com/assets/photos/places/sarasota.webp?v=21)
 
-**Sarasota light changes fast: white-hot noon on the bay, then a long gold hour that makes cheap LEDs look sickly. We spec Lutron so the fixtures you already chose — or the ones your designer is drawing — dim, warm, and scene without a second app.**
+**Sarasota light changes fast: white-hot noon on the bay, then a long gold hour that makes cheap LEDs look sickly. We spec Lutron so the fixtures you already chose — or the ones your designer is drawing — dim, warm, and scene without a second app. Installed and programmed by our Lutron-certified team.**
 
 Most Sarasota houses we see are not empty lots. They are finished electrical with a story of three remodel eras. RadioRA 3 is the honest overlay: designer keypads, occupancy where it belongs, and phone control without ripping every switch. New construction and deep remodels get HomeWorks or a Ketra conversation when the architecture is doing real color work.
 
@@ -65,7 +65,7 @@ Tell us about the house and what the lighting should do. We come out, walk it wi
 
 Keep reading
 
-[Lighting](https://lumasmarthome.com/lighting)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[Choosing Lutron in Sarasota](https://lumasmarthome.com/journal/lutron-installer-sarasota)[All service areas](https://lumasmarthome.com/service-areas)[Our work](https://lumasmarthome.com/work)[Start a project](https://lumasmarthome.com/contact)
+[Lutron and Apple Home](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3)[Lutron RadioRA 3 cost](https://lumasmarthome.com/journal/lutron-radiora-3-cost-sarasota)[Lighting](https://lumasmarthome.com/lighting)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[Choosing Lutron in Sarasota](https://lumasmarthome.com/journal/lutron-installer-sarasota)[All service areas](https://lumasmarthome.com/service-areas)[Our work](https://lumasmarthome.com/work)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

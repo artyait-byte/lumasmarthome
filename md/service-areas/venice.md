@@ -30,13 +30,13 @@ Serving Venice
 
 ## Ready for a walkthrough?
 
-Tell us about the Venice house. We come out, walk it with you, and send a line-item proposal.
+Tell us about the house in Venice. We come out, walk it with you, and send a line-item proposal.
 
 [Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 
-[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
+[Permanent vs seasonal lighting](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)[New homes in Venice](https://lumasmarthome.com/service-areas/new-homes-venice)[New homes in Nokomis](https://lumasmarthome.com/service-areas/new-homes-nokomis)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

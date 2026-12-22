@@ -32,7 +32,7 @@ Serving Sarasota
 
 ## Ready for a walkthrough?
 
-Tell us about the Sarasota house. We come out, walk it with you, and send a line-item proposal.
+Tell us about the house in Sarasota. We come out, walk it with you, and send a line-item proposal.
 
 [Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 

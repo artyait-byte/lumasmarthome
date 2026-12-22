@@ -10,7 +10,7 @@ Bradenton · Lighting
 
 ![Bradenton](https://lumasmarthome.com/assets/photos/places/bradenton.webp?v=21)
 
-**Bradenton lighting jobs are often 'the switches never made sense after the remodel.' We overlay RadioRA 3, name the keypads in your words, and put the lanai on the same scene as the kitchen.**
+**Bradenton lighting jobs are often 'the switches never made sense after the remodel.' We overlay RadioRA 3, name the keypads in your words, and put the lanai on the same scene as the kitchen. Installed and programmed by our Lutron-certified team.**
 
 River and bay lots pick up glare later than Siesta, but the lanai is still the living room. Path lights, under-eave, and interior loads belong on one keypad, not three apps. Existing Manatee electrical is usually a RadioRA 3 job; new Lakewood Ranch construction can go further if we catch the drawings.
 

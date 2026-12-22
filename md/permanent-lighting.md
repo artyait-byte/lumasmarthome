@@ -126,6 +126,10 @@ Send a photo of the front of the house. We will come back with a run plan, a cha
 
 [Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
+Keep reading
+
+[Permanent vs seasonal lighting](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)
+
 ---
 
 LUMA Smart Home · Sarasota, FL · +1 (941) 431-4640 · hello@lumasmarthome.com · Mon–Sat · 9am – 6pm

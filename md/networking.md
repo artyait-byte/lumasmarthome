@@ -70,11 +70,11 @@ Tell us about the home, the floor plan, and the timeline. We'll send a cabling p
 
 ### Networking across Sarasota & Manatee
 
-[Sarasota](https://lumasmarthome.com/service-areas/sarasota/networking), [Bradenton](https://lumasmarthome.com/networking), [Lakewood Ranch](https://lumasmarthome.com/networking), [Venice](https://lumasmarthome.com/networking), [Siesta Key](https://lumasmarthome.com/networking), [Longboat Key](https://lumasmarthome.com/networking), [Anna Maria Island](https://lumasmarthome.com/networking), [Palmetto](https://lumasmarthome.com/networking). [All service areas →](https://lumasmarthome.com/service-areas)
+[Sarasota](https://lumasmarthome.com/service-areas/sarasota/networking), [Bradenton](https://lumasmarthome.com/networking), [Lakewood Ranch](https://lumasmarthome.com/networking), [Venice](https://lumasmarthome.com/networking), [Siesta Key](https://lumasmarthome.com/networking), [Longboat Key](https://lumasmarthome.com/networking), [Anna Maria Island](https://lumasmarthome.com/networking), [Palmetto](https://lumasmarthome.com/networking), [East of I-75](https://lumasmarthome.com/networking), [Lakewood Ranch new homes](https://lumasmarthome.com/networking), [Venice new homes](https://lumasmarthome.com/networking), [Nokomis new homes](https://lumasmarthome.com/networking). [All service areas →](https://lumasmarthome.com/service-areas)
 
 Keep reading
 
-[Wi-Fi & structured cabling in Sarasota](https://lumasmarthome.com/service-areas/sarasota/networking)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[Smart home hurricane preparation](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
+[Smart home pre-wire for a new build](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)[Wi-Fi & structured cabling in Sarasota](https://lumasmarthome.com/service-areas/sarasota/networking)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[Smart home hurricane preparation](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

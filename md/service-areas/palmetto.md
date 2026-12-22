@@ -30,7 +30,7 @@ Serving Palmetto
 
 ## Ready for a walkthrough?
 
-Tell us about the Palmetto house. We come out, walk it with you, and send a line-item proposal.
+Tell us about the house in Palmetto. We come out, walk it with you, and send a line-item proposal.
 
 [Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 

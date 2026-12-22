@@ -408,7 +408,7 @@ Tell us about the property, the areas you want covered and how long footage shou
 
 ### Security across Sarasota & Manatee
 
-[Sarasota](https://lumasmarthome.com/service-areas/sarasota/security), [Bradenton](https://lumasmarthome.com/service-areas/bradenton/security), [Lakewood Ranch](https://lumasmarthome.com/security), [Venice](https://lumasmarthome.com/security), [Siesta Key](https://lumasmarthome.com/security), [Longboat Key](https://lumasmarthome.com/security), [Anna Maria Island](https://lumasmarthome.com/security), [Palmetto](https://lumasmarthome.com/security). [All service areas →](https://lumasmarthome.com/service-areas)
+[Sarasota](https://lumasmarthome.com/service-areas/sarasota/security), [Bradenton](https://lumasmarthome.com/service-areas/bradenton/security), [Lakewood Ranch](https://lumasmarthome.com/security), [Venice](https://lumasmarthome.com/security), [Siesta Key](https://lumasmarthome.com/security), [Longboat Key](https://lumasmarthome.com/security), [Anna Maria Island](https://lumasmarthome.com/security), [Palmetto](https://lumasmarthome.com/security), [East of I-75](https://lumasmarthome.com/security), [Lakewood Ranch new homes](https://lumasmarthome.com/security), [Venice new homes](https://lumasmarthome.com/security), [Nokomis new homes](https://lumasmarthome.com/security). [All service areas →](https://lumasmarthome.com/service-areas)
 
 Keep reading
 

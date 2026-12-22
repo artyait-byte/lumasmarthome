@@ -64,7 +64,7 @@ Tell us which windows fight you and when. We will come back with a shade plan, f
 
 ### Shading across Sarasota & Manatee
 
-[Sarasota](https://lumasmarthome.com/service-areas/sarasota/shading), [Bradenton](https://lumasmarthome.com/shading), [Lakewood Ranch](https://lumasmarthome.com/shading), [Venice](https://lumasmarthome.com/shading), [Siesta Key](https://lumasmarthome.com/service-areas/siesta-key/shading), [Longboat Key](https://lumasmarthome.com/service-areas/longboat-key/shading), [Anna Maria Island](https://lumasmarthome.com/shading), [Palmetto](https://lumasmarthome.com/shading). [All service areas →](https://lumasmarthome.com/service-areas)
+[Sarasota](https://lumasmarthome.com/service-areas/sarasota/shading), [Bradenton](https://lumasmarthome.com/shading), [Lakewood Ranch](https://lumasmarthome.com/shading), [Venice](https://lumasmarthome.com/shading), [Siesta Key](https://lumasmarthome.com/service-areas/siesta-key/shading), [Longboat Key](https://lumasmarthome.com/service-areas/longboat-key/shading), [Anna Maria Island](https://lumasmarthome.com/shading), [Palmetto](https://lumasmarthome.com/shading), [East of I-75](https://lumasmarthome.com/shading), [Lakewood Ranch new homes](https://lumasmarthome.com/shading), [Venice new homes](https://lumasmarthome.com/shading), [Nokomis new homes](https://lumasmarthome.com/shading). [All service areas →](https://lumasmarthome.com/service-areas)
 
 Keep reading
 

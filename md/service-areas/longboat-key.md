@@ -30,13 +30,13 @@ Serving Longboat Key
 
 ## Ready for a walkthrough?
 
-Tell us about the Longboat Key house. We come out, walk it with you, and send a line-item proposal.
+Tell us about the house in Longboat Key. We come out, walk it with you, and send a line-item proposal.
 
 [Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 
-[Motorized shades on Longboat Key](https://lumasmarthome.com/service-areas/longboat-key/shading)[Smart home hurricane preparation](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)[Security](https://lumasmarthome.com/security)[All service areas](https://lumasmarthome.com/service-areas)[Start a project](https://lumasmarthome.com/contact)
+[Smart home for snowbirds](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)[Motorized shades on Longboat Key](https://lumasmarthome.com/service-areas/longboat-key/shading)[Smart home hurricane preparation](https://lumasmarthome.com/journal/smart-home-hurricane-preparation-florida)[Security](https://lumasmarthome.com/security)[All service areas](https://lumasmarthome.com/service-areas)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

@@ -1248,7 +1248,7 @@ function LightingPage({navigate}) {
       image: PHOTOS.lightingKetra, primaryLabel:'Start your lighting project →', primaryAction:()=>navigate('contact'),
       secondaryLabel:'For designers & builders', secondaryAction:()=>navigate('designers')}}
     intro={{lead:'Light is six layers, not one switch.',
-      body:'Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to.'}}
+      body:'Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to. Installed and programmed by our Lutron-certified team.'}}
     values={{h2:'What the system <em>does for you</em>',
       lead:'Four things you feel the first evening, none of which need a manual.',
       diagram:{image:lu('/assets/photos/layers-lighting.jpg'), alt:'Cutaway of a great room at evening: warm downlights, a glowing ceiling cove, a keypad and touch panel by the door, uplit palms on the lanai', pins:[[35,17],[14.2,43.7],[22,21],[84.4,52]], base:'base',
@@ -3953,6 +3953,12 @@ const PLACE_PHOTO = (id) => lu('/assets/photos/places/' + id + '.jpg');
    place itself stays a real geotagged photo in the hero */
 const PLACE_HOME = (id) => lu('/assets/photos/homes/' + id + '.jpg');
 const CITY_CASES = { 'siesta-key': 'case-golf' };
+/* a region (e.g. east-of-i-75) has no geotagged photo of its own yet: it
+   borrows a place photo and shows a real photo of a home we worked on */
+const cityPlacePhoto = (id, c) => PLACE_PHOTO((c && c.place) || id);
+const cityHomePhoto = (id, c) => (c && c.home_photo) ? lu(c.home_photo) : PLACE_HOME(id);
+const cityWhere = (c) => c.region ? 'new homes ' + c.name.charAt(0).toLowerCase() + c.name.slice(1) : c.name;
+const cityMapQuery = (c) => c.map_query || (c.name + ', Florida');
 
 function FxInnerHero({kicker, h1, image, alt}){
   return (
@@ -4034,7 +4040,7 @@ function ServiceAreasHub({navigate}){
           <div className="fx-panels fx-panels--static fx-panels--places">
             {Object.keys(cities).map(id => { const c = cities[id]; return (
               <NavLink key={id} page={cityPageId(id)} navigate={navigate} className="fx-panel-card">
-                <span className="fx-panel-img"><img src={PLACE_HOME(id)} alt={'A typical ' + c.name + ' house'} loading="lazy" decoding="async"/></span>
+                <span className="fx-panel-img"><img src={cityHomePhoto(id, c)} alt={c.home_alt || ('A typical ' + c.name + ' house')} loading="lazy" decoding="async"/></span>
                 <span className="fx-panel-body">
                   <small className="fx-panel-kicker">{c.county}</small>
                   <h3>{c.name}</h3>
@@ -4054,17 +4060,157 @@ function ServiceAreasHub({navigate}){
   );
 }
 
+/* Packages on an area page (e.g. east-of-i-75): same card look as the camera
+   packages, text only until real or labelled photos exist. A package without
+   a price shows its note and a quote link instead. */
+function AreaPackages({city, navigate}){
+  const nap = napInfo();
+  return (
+    <section className="fx-band fx-py-lg" id="packages">
+      <div className="fx-wide">
+        <div className="fx-heads" style={{marginBottom:40}}>
+          <h2 className="fx-d3">{city.packages_h2 || 'Packages'}</h2>
+          {city.packages_lede && <p className="fx-lede">{city.packages_lede}</p>}
+        </div>
+        {[['inside','Inside the house'],['outside','Outside']].map(([grp,label]) => {
+          const list = city.packages.filter(p => p.group === grp);
+          if (!list.length) return null;
+          return (
+            <div key={grp} style={{marginBottom:48}}>
+              <h3 className="pk-group">{label}</h3>
+              <div className={'pk-grid' + (list.length === 4 ? ' pk-grid--four' : '')}>
+                {list.map((p,i) => (
+                  <article key={p.id} className={'pk-card' + (grp === 'inside' && i === 0 ? ' is-lead' : '')}>
+                    {p.photo && <div className="pk-media">{p.video ? <LazyVideo poster={lu(p.photo)} base={p.video} label={p.photo_alt || p.name}/> : <img src={lu(p.photo)} alt={p.photo_alt || p.name} loading="lazy" decoding="async" width="1200" height="900"/>}</div>}
+                    <div className="pk-body">
+                      <p className="pk-tag">{p.tag}</p>
+                      <h3 className="pk-name">{p.name}</h3>
+                      <p className="pk-fit">{p.fit}</p>
+                      <ul className="pk-opts"><li><span className="pk-dot" aria-hidden="true"></span><span>{p.price ? <strong>{p.price}</strong> : <strong>Fixed price after a walkthrough</strong>}{p.price_note ? ' · ' + p.price_note : ''}</span></li></ul>
+                      <p className="pk-sub">What is included:</p>
+                      <ul className="pk-list">{p.items.map(x => <li key={x}>{x}</li>)}</ul>
+                      <a className="pk-call" href={nap.telHref}>{nap.telephoneDisplay.replace(/^\+1\s*/, '')}<span className="pk-call-ic"><CxIcon name="call" size={16}/></span></a>
+                      {p.link && <NavLink page={p.link[0]} navigate={navigate} className="pk-plan">{p.link[1]} <span aria-hidden="true">→</span></NavLink>}
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </div>
+          );
+        })}
+        {city.packages.filter(p => p.group === 'security').map(p => (
+          <div key={p.id} className="pk-strip">
+            {p.photo && <img src={lu(p.photo)} alt={p.photo_alt || p.name} loading="lazy" decoding="async"/>}
+            <div className="pk-strip-copy">
+              <p className="pk-tag">{p.tag}</p>
+              <h3 className="pk-name">{p.name}</h3>
+              <p className="pk-fit">{p.fit} <strong>{p.price}</strong>{p.price_note ? ' ' + p.price_note : ''}.</p>
+            </div>
+            {p.link && <NavLink page={p.link[0]} navigate={navigate} className="pk-plan">{p.link[1]} <span aria-hidden="true">→</span></NavLink>}
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+/* A region of new communities (east-of-i-75) on the Designers / Fusion
+   audience pattern: hero, centred intro + audience cards, packages, the teal
+   "every package includes" panel, communities, two-column FAQ, map, callout. */
+function RegionPage({cityId, city, navigate}){
+  const g = geoData();
+  const services = g.services || {};
+  return (
+    <div className="page">
+      <FxInnerHero kicker={city.county} h1={city.h1} image={city.hero ? lu(city.hero) : cityPlacePhoto(cityId, city)} alt={city.hero_alt || city.name}/>
+
+      <section className="fx-band--plain fx-py-lg">
+        <div className="fx-wide">
+          <div className="fx-heads" style={{marginBottom:48}}>
+            <h2 className="sr-only">Who this is for</h2>
+            <p className="fx-lede" style={{maxWidth:820,margin:'0 auto',color:'var(--dark)'}}><LinkedText text={city.lede} navigate={navigate}/></p>
+          </div>
+          <div className="fx-panels fx-panels--static fx-panels--three">
+            {(city.audiences||[]).map(a => (
+              <div key={a.title} className="fx-panel-card">
+                <span className="fx-panel-img"><img src={lu(a.photo)} alt={a.alt} loading="lazy" decoding="async"/></span>
+                <span className="fx-panel-body">
+                  <h3>{a.title}</h3>
+                  <i className="fx-panel-rule" aria-hidden="true"/>
+                  <p>{a.body}</p>
+                </span>
+              </div>
+            ))}
+          </div>
+          <div className="fx-lede" style={{maxWidth:820,margin:'40px auto 0',textAlign:'center'}}>
+            {(city.paragraphs||[]).map((p,i)=><p key={i}><LinkedText text={p} navigate={navigate}/></p>)}
+          </div>
+        </div>
+      </section>
+
+      {city.packages && city.packages.length > 0 && <AreaPackages city={city} navigate={navigate}/>}
+
+      {city.includes && (
+        <section className="fx-values">
+          <div className="fx-wide">
+            <div className="fx-heads" style={{marginBottom:40}}>
+              <h2 className="fx-d3" style={{color:'#FCFAF6'}}>{city.includes_h2}</h2>
+              <p className="fx-lede" style={{color:'rgba(252,250,246,.85)'}}>{city.includes_lede}</p>
+            </div>
+            <ul className="fx-checks fx-checks--grid fx-checks--four">{city.includes.map(d => <li key={d}>{d}</li>)}</ul>
+          </div>
+        </section>
+      )}
+
+      <section className="fx-areas">
+        <div className="fx-field">
+          <h2 className="fx-d3">{city.communities_h2 || 'Communities we serve east of I-75'}</h2>
+          <p className="fx-lede">{(city.neighborhoods||[]).join(' · ')}.</p>
+          <p className="fx-lede" style={{marginTop:16}}>
+            {Object.keys(services).filter(sid=>services[sid].listed!==false).map((sid,i,arr)=>(
+              <React.Fragment key={sid}>
+                <NavLink page={servicePageForCity(cityId, sid)} navigate={navigate} className="fx-inline">{services[sid].name}</NavLink>{i < arr.length-1 ? ' · ' : ''}
+              </React.Fragment>
+            ))}
+          </p>
+        </div>
+      </section>
+
+      {city.faq && city.faq.length > 0 && (
+        <section className="fx-band fx-py-lg">
+          <div className="fx-wide">
+            <div className="fx-heads" style={{marginBottom:32}}><h2 className="fx-d3">Frequently asked questions</h2></div>
+            <div className="fx-faq fx-faq--two">
+              {city.faq.map(q => (
+                <details key={q.q} className="fx-faq-item">
+                  <summary>{q.q}<i aria-hidden="true">+</i></summary>
+                  <p><LinkedText text={q.a} navigate={navigate}/></p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <FxMap query={cityMapQuery(city)} title={'Map of ' + city.name}/>
+      <FxCallout navigate={navigate} kicker={city.callout_kicker || 'New homes east of I-75'} h2="Ready for a walkthrough?"
+        body="Tell us about the house and what you want it to do. We come out, walk it with you, and send a line-item proposal."/>
+    </div>
+  );
+}
+
 function CityHubPage({cityId, navigate}){
   const g = geoData();
   const city = (g.cities && g.cities[cityId]) || null;
   const services = g.services || {};
   if (!city) return <ServiceAreasHub navigate={navigate}/>;
+  if (city.region) return <RegionPage cityId={cityId} city={city} navigate={navigate}/>;
   const caseId = CITY_CASES[cityId];
   const kase = caseId && LUMA_CASES[caseId];
   const gallery = cityId === 'siesta-key' ? [PHOTOS.caseGfHero, PHOTOS.caseGfRoom, PHOTOS.caseGfScreen, PHOTOS.caseGfTee] : null;
   return (
     <div className="page">
-      <FxInnerHero kicker={city.county} h1={city.h1} image={PLACE_PHOTO(cityId)} alt={city.name}/>
+      <FxInnerHero kicker={city.county} h1={city.h1} image={cityPlacePhoto(cityId, city)} alt={city.name}/>
       <section className="fx-py-md">
         <div className="fx-wide">
           <div className="fx-row">
@@ -4075,7 +4221,7 @@ function CityHubPage({cityId, navigate}){
               </div>
             </div>
             <div className="fx-row-media">
-              <img src={PLACE_HOME(cityId)} alt={'A typical ' + city.name + ' house'} loading="lazy" decoding="async"/>
+              <img src={cityHomePhoto(cityId, city)} alt={city.home_alt || ('A typical ' + city.name + ' house')} loading="lazy" decoding="async"/>
             </div>
           </div>
         </div>
@@ -4098,9 +4244,25 @@ function CityHubPage({cityId, navigate}){
         </section>
       )}
 
+      {city.packages && city.packages.length > 0 && <AreaPackages city={city} navigate={navigate}/>}
+
+      {city.sections && city.sections.length > 0 && (
+        <section className="fx-py-md">
+          <div className="fx-field">
+            {city.sections.map(sec=>(
+              <div key={sec.h2} className="fx-lede" style={{marginTop:32}}>
+                <h2 className="fx-d3">{sec.h2}</h2>
+                {(sec.text||[]).map((p,i)=><p key={i}><LinkedText text={p} navigate={navigate}/></p>)}
+                {sec.bullets && <ul className="fx-checks">{sec.bullets.map(b=><li key={b}><LinkedText text={b} navigate={navigate}/></li>)}</ul>}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       <section className="fx-areas">
         <div className="fx-field">
-          <h2 className="fx-d3">What we install in {city.name}</h2>
+          <h2 className="fx-d3">What we install in {cityWhere(city)}</h2>
           <p className="fx-lede">
             {Object.keys(services).filter(sid=>services[sid].listed!==false).map((sid,i,arr)=>(
               <React.Fragment key={sid}>
@@ -4120,9 +4282,109 @@ function CityHubPage({cityId, navigate}){
         </section>
       )}
 
-      <FxMap query={city.name + ', Florida'} title={'Map of ' + city.name}/>
+      {city.faq && city.faq.length > 0 && (
+        <section className="fx-py-md">
+          <div className="fx-field">
+            <h2 className="fx-d3">{city.region ? 'New homes ' + cityWhere(city).slice(10) : city.name}: common questions</h2>
+            <div className="fx-faq">
+              {city.faq.map((q,i)=>(
+                <details key={q.q} className="fx-faq-item" open={i===0}>
+                  <summary>{q.q}</summary>
+                  <p><LinkedText text={q.a} navigate={navigate}/></p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <FxMap query={cityMapQuery(city)} title={'Map of ' + city.name}/>
       <FxCallout navigate={navigate} kicker={'Serving ' + city.name} h2="Ready for a walkthrough?"
-        body={'Tell us about the ' + city.name + ' house. We come out, walk it with you, and send a line-item proposal.'}/>
+        body={'Tell us about the house' + (city.region ? '' : ' in ' + city.name) + '. We come out, walk it with you, and send a line-item proposal.'}/>
+    </div>
+  );
+}
+
+/* Service page inside a region (east-of-i-75/lighting): the area-page blocks,
+   not long copy. Intro with the clip and the price, zone cards, the teal
+   "includes" panel, two-column FAQ, map, callout. */
+function RegionServicePage({cityId, serviceId, city, svc, row, navigate}){
+  const nap = napInfo();
+  return (
+    <div className="page">
+      <FxInnerHero kicker={city.name + ' · ' + svc.nav} h1={row.h1} image={row.hero ? lu(row.hero) : lu(city.hero)} alt={row.hero_alt || row.h1}/>
+
+      <section className="fx-py-md">
+        <div className="fx-wide">
+          <div className="fx-row">
+            <div className="fx-row-copy">
+              <div className="fx-lede">
+                <p><strong style={{color:'var(--dark)'}}><LinkedText text={row.lede} navigate={navigate}/></strong></p>
+                {(row.paragraphs||[]).slice(0,1).map((p,i)=><p key={i}><LinkedText text={p} navigate={navigate}/></p>)}
+              </div>
+              {row.price && (
+                <ul className="pk-opts" style={{marginTop:24}}><li><span className="pk-dot" aria-hidden="true"></span><span><strong>{row.price}</strong>{row.price_note ? ' · ' + row.price_note : ''}</span></li></ul>
+              )}
+              <div className="rs-actions">
+                <NavLink page="contact" navigate={navigate} className="btn-solid">Book a walkthrough →</NavLink>
+                <a className="pk-call rs-call" href={nap.telHref}>{nap.telephoneDisplay.replace(/^\+1\s*/, '')}<span className="pk-call-ic"><CxIcon name="call" size={16}/></span></a>
+              </div>
+            </div>
+            <div className="fx-row-media" style={{alignSelf:'start'}}>{row.video ? <LazyVideo poster={lu(row.photo)} base={row.video} label={row.photo_alt || row.h1}/> : <img src={lu(row.photo)} alt={row.photo_alt || row.h1} loading="lazy" decoding="async"/>}</div>
+          </div>
+        </div>
+      </section>
+
+      {row.zones && (
+        <section className="fx-band fx-py-lg">
+          <div className="fx-wide">
+            <div className="fx-heads" style={{marginBottom:40}}><h2 className="fx-d3">{row.zones_h2}</h2></div>
+            <div className="fx-panels fx-panels--static fx-panels--three">
+              {row.zones.map(z => (
+                <div key={z.title} className="fx-panel-card">
+                  <span className="fx-panel-img"><img src={lu(z.photo)} alt={z.alt} loading="lazy" decoding="async"/></span>
+                  <span className="fx-panel-body">
+                    <h3>{z.title}</h3>
+                    <i className="fx-panel-rule" aria-hidden="true"/>
+                    <p>{z.body}</p>
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {row.includes && (
+        <section className="fx-values">
+          <div className="fx-wide">
+            <div className="fx-heads" style={{marginBottom:40}}>
+              <h2 className="fx-d3" style={{color:'#FCFAF6'}}>{row.includes_h2}</h2>
+              <p className="fx-lede" style={{color:'rgba(252,250,246,.85)'}}>{row.includes_lede}</p>
+            </div>
+            <ul className="fx-checks fx-checks--grid fx-checks--four">{row.includes.map(d => <li key={d}>{d}</li>)}</ul>
+          </div>
+        </section>
+      )}
+
+      {row.faq && row.faq.length > 0 && (
+        <section className="fx-band fx-py-lg">
+          <div className="fx-wide">
+            <div className="fx-heads" style={{marginBottom:32}}><h2 className="fx-d3">Frequently asked questions</h2></div>
+            <div className="fx-faq fx-faq--two">
+              {row.faq.map(q => (
+                <details key={q.q} className="fx-faq-item">
+                  <summary>{q.q}<i aria-hidden="true">+</i></summary>
+                  <p><LinkedText text={q.a} navigate={navigate}/></p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <FxCallout navigate={navigate} kicker={city.name + ' · ' + svc.nav} h2="Ready for a walkthrough?"
+        body="Tell us which zone to start with. We come out, walk it with you, and send a line-item proposal."/>
     </div>
   );
 }
@@ -4134,6 +4396,7 @@ function CityServicePage({cityId, serviceId, navigate}){
   const row = (g.cityServices && g.cityServices[cityId+'/'+serviceId]) || null;
   if (!row) return <CityHubPage cityId={cityId} navigate={navigate}/>;
   if (row.cam) return <CameraSectionPage cityId={cityId} serviceId={serviceId} row={row} navigate={navigate}/>;
+  if (city.region && row.zones) return <RegionServicePage cityId={cityId} serviceId={serviceId} city={city} svc={svc} row={row} navigate={navigate}/>;
   const photo = lu(row.photo || svc.og || '/assets/photos/lighting-scene.jpg');
   const sections = (row.sections||[]).map(sec=>(
     <div key={sec.h2} className="fx-lede" style={{marginTop:32}}>
@@ -4162,7 +4425,7 @@ function CityServicePage({cityId, serviceId, navigate}){
   );
   return (
     <div className="page">
-      <FxInnerHero kicker={city.name + ' · ' + svc.nav} h1={row.h1} image={PLACE_PHOTO(cityId)} alt={city.name}/>
+      <FxInnerHero kicker={city.name + ' · ' + svc.nav} h1={row.h1} image={row.hero ? lu(row.hero) : (city.hero ? lu(city.hero) : cityPlacePhoto(cityId, city))} alt={row.hero_alt || city.hero_alt || city.name}/>
       <section className="fx-py-md">
         <div className="fx-wide">
           <div className="fx-row">
@@ -4174,14 +4437,14 @@ function CityServicePage({cityId, serviceId, navigate}){
               {row.bullets && <ul className="fx-points fx-points--list">{row.bullets.map(b=><li key={b}>{b}</li>)}</ul>}
               {sections}{moreLinks}
             </div>
-            <div className="fx-row-media"><img src={photo} alt={row.photo_alt || svc.name} loading="lazy" decoding="async"/></div>
+            <div className="fx-row-media" style={row.video ? {alignSelf:'start'} : undefined}>{row.video ? <LazyVideo poster={photo} base={row.video} label={row.photo_alt || svc.name}/> : <img src={photo} alt={row.photo_alt || svc.name} loading="lazy" decoding="async"/>}</div>
           </div>
         </div>
       </section>
       {row.faq && row.faq.length > 0 && (
         <section className="fx-py-md">
           <div className="fx-field">
-            <h2 className="fx-d3">{svc.nav} in {city.name}: common questions</h2>
+            <h2 className="fx-d3">{row.faq_h2 || (svc.nav + ' in ' + city.name + ': common questions')}</h2>
             <div className="fx-faq">
               {row.faq.map((q,i)=>(
                 <details key={q.q} className="fx-faq-item" open={i===0}>
@@ -4193,7 +4456,7 @@ function CityServicePage({cityId, serviceId, navigate}){
           </div>
         </section>
       )}
-      <FxMap query={city.name + ', Florida'} title={'Map of ' + city.name}/>
+      <FxMap query={cityMapQuery(city)} title={'Map of ' + city.name}/>
       <FxCallout navigate={navigate} kicker={city.name + ' · ' + svc.nav} h2="Ready for a walkthrough?"
         body={'Tell us about the house and what the ' + (svc.nav || 'system').toLowerCase() + ' should do. We come out, walk it with you, and send a line-item proposal.'}/>
     </div>

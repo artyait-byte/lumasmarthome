@@ -10,7 +10,7 @@ Your fixtures. *Our controls.*
 
 ![Lighting control](https://lumasmarthome.com/assets/photos/lighting-scene.webp?v=21)
 
-**Light is six layers, not one switch.** Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to.
+**Light is six layers, not one switch.** Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to. Installed and programmed by our Lutron-certified team.
 
 ## What the system does for you
 
@@ -80,11 +80,11 @@ Send us the fixture schedule, or just the floor plan. We will come back with a c
 
 ### Lighting across Sarasota & Manatee
 
-[Sarasota](https://lumasmarthome.com/service-areas/sarasota/lighting), [Bradenton](https://lumasmarthome.com/service-areas/bradenton/lighting), [Lakewood Ranch](https://lumasmarthome.com/lighting), [Venice](https://lumasmarthome.com/lighting), [Siesta Key](https://lumasmarthome.com/lighting), [Longboat Key](https://lumasmarthome.com/lighting), [Anna Maria Island](https://lumasmarthome.com/lighting), [Palmetto](https://lumasmarthome.com/lighting). [All service areas →](https://lumasmarthome.com/service-areas)
+[Sarasota](https://lumasmarthome.com/service-areas/sarasota/lighting), [Bradenton](https://lumasmarthome.com/service-areas/bradenton/lighting), [Lakewood Ranch](https://lumasmarthome.com/lighting), [Venice](https://lumasmarthome.com/lighting), [Siesta Key](https://lumasmarthome.com/lighting), [Longboat Key](https://lumasmarthome.com/lighting), [Anna Maria Island](https://lumasmarthome.com/lighting), [Palmetto](https://lumasmarthome.com/lighting), [East of I-75](https://lumasmarthome.com/service-areas/east-of-i-75/lighting), [Lakewood Ranch new homes](https://lumasmarthome.com/lighting), [Venice new homes](https://lumasmarthome.com/lighting), [Nokomis new homes](https://lumasmarthome.com/lighting). [All service areas →](https://lumasmarthome.com/service-areas)
 
 Keep reading
 
-[Lutron lighting control in Sarasota](https://lumasmarthome.com/service-areas/sarasota/lighting)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[Choosing Lutron in Sarasota](https://lumasmarthome.com/journal/lutron-installer-sarasota)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
+[Lutron and Apple Home](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3)[LED cove lighting in a tray ceiling](https://lumasmarthome.com/journal/led-cove-lighting-tray-ceiling)[Permanent vs seasonal lighting](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)[Lutron RadioRA 3 cost](https://lumasmarthome.com/journal/lutron-radiora-3-cost-sarasota)[Lutron lighting control in Sarasota](https://lumasmarthome.com/service-areas/sarasota/lighting)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[Choosing Lutron in Sarasota](https://lumasmarthome.com/journal/lutron-installer-sarasota)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 
