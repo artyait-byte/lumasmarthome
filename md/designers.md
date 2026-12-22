@@ -113,7 +113,7 @@ Lighting control, shading, audio and video, security and networking, under one c
 
 ### Are you licensed and insured? +
 
-LUMA is a Florida licensed low-voltage contractor carrying general liability and workers' comp. A certificate of insurance is available on request.
+Low-voltage work is carried out with our Florida-licensed low-voltage partner. LUMA carries general liability insurance, and a certificate of insurance is available on request.
 
 ### Do you pay referral fees? +
 
