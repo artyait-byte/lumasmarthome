@@ -1,11 +1,11 @@
 /**
- * Every form on the site (contact, camera quote, lighting calculators) goes to the CRM
- * and to Telegram. Netlify calls this by its file name whenever a submission is stored,
+ * Every form on the site (contact, camera quote, lighting calculators) goes to the CRM,
+ * which announces it in Telegram. Netlify calls this by its file name whenever a submission is stored,
  * so the name must stay `submission-created`.
  *
  * Settings on the Netlify site, never in this repo:
  *   CRM_URL, CRM_LEAD_SECRET               -> the CRM and the secret shared with it
- *   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID   -> instant notification
+ *   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID   -> only used when the CRM does not answer
  *
  * Nothing here may throw: the lead is already safe in Netlify Forms.
  */
@@ -49,11 +49,15 @@ export default async (req) => {
   const name = d.name || [d.first_name, d.last_name].filter(Boolean).join(" ");
   const line = (label, v) => (v ? `\n<b>${label}:</b> ${esc(String(v).slice(0, 600))}` : "");
   const text = `<b>New smart home request</b>${line("Form", lead.form)}${line("Name", name)}${line("Phone", d.phone)}${line("Email", d.email)}${line("Address", [d.address, d.city, d.zip].filter(Boolean).join(", "))}${line("Inquiry", d.inquiry)}${line("Systems", lead.systems)}${line("Cameras", d.cameras)}${line("Estimate shown", d.estimate)}${line("Best way to reach", d.preferred_contact)}${line("Message", d.message)}`;
-  const done = await Promise.allSettled([
-    crm(lead).catch(async (e) => { await telegram(`⚠️ This request did NOT reach the CRM (${esc(e.message)}). Add it by hand: ${esc(name)} ${esc(d.phone)}. It is safe in Netlify Forms.`); throw e; }),
-    telegram(text),
-  ]);
-  const report = done.map((r) => (r.status === "fulfilled" ? r.value : `failed: ${r.reason}`)).join(" | ");
+  // The CRM announces the lead in Telegram itself, with buttons. From here only what it could not take.
+  let report;
+  try {
+    report = await crm(lead);
+    if (report === "crm: not configured") report += ` | ${await telegram(text).catch((x) => `telegram: ${x.message}`)}`;
+  } catch (e) {
+    const sent = await telegram(`⚠️ <b>This request did NOT reach the CRM</b> (${esc(e.message)}). Add it by hand, it is safe in Netlify Forms.\n\n${text}`).catch((x) => `telegram: ${x.message}`);
+    report = `crm failed: ${e.message} | ${sent}`;
+  }
   console.log("lead:", report);
   return new Response(report);
 };
