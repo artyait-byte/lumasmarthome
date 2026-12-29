@@ -2740,3 +2740,5 @@ body{background:#fff}
 .ss-film video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--mist)}
 .ss-film p{margin:14px 0}.ss-film .ss-cap{font-size:15px;color:var(--sub)}
 @media (max-width:760px){.ss-film .sx-wrap{grid-template-columns:1fr;gap:20px}}
+.page .fx-lede :is(h2,h3){color:var(--ink)}
+.fx-values .fx-lede :is(h2,h3),.fx-callout .fx-lede :is(h2,h3){color:#fff}
