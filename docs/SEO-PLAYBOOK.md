@@ -218,6 +218,17 @@ Full audit of the 69 sitemap URLs on a local build (production was not reachable
 - **Request indexing after merge:** `/service-areas/sarasota/theaters`, `/service-areas/sarasota/audio`, `/service-areas/sarasota/networking`.
 - **Owner to confirm:** `/budget` says "Sarasota area installations since 2016" and "Whole-home packages from $85k", while the first tier on the same page is $45k to $85k.
 
+### Sample on 2026-12-29 (branch claude/shades-sample): Sarasota shades
+
+New layout for `/service-areas/sarasota/shading`, a trial before the other service pages. Switched on by `"layout": "sun"` in the `CITY_SERVICES` row; component `SunShadesPage` in `js/app.js`, styles `.sx` in `css/spa.css`.
+
+- **No photos on purpose.** The repo has no photo of a real LUMA shade job, only generated ones. When real ones arrive, add them here with the job's city.
+- **Sun drawing and table:** computed for Sarasota from the date, the hour and the side of the house (`sunAt`, `sunReach`). An 8 ft slider, optional 10 ft lanai roof.
+- **Lead magnet:** window photos in, price range out in 1 to 2 business days (owner confirmed 2026-12-29). Netlify form `shade-photo-quote`, up to 4 photos, shrunk in the browser to 1600 px. `submission-created.mjs` puts the photo links into the lead message. The general lead card does not open by itself here.
+- **Email:** every form sets the subject `LUMA lead: <what>, <name>, <city>` (`leadSubject`), so one filter in the hello@lumasmarthome.com mailbox can file website requests. The address is set in Netlify, Forms notifications, not in this repo.
+- **Fabric table:** openness by side checked on 2026-12-29 against search summaries of shade retailers (west 1–3%, south 3–5%) and Lutron (dark cloth for view, very light cloth can glare). No source ranks openness by popularity, so the page does not claim one.
+- **Check on production after merge:** send one test request and see that the photo links open from the CRM card.
+
 ### Month by month (one gate per month; do not move on if the gate fails)
 
 | Month | Site (the Tuesday routine does this) | Owner, off-site | Gate at month end |

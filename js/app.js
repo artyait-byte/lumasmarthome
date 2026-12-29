@@ -28,6 +28,14 @@ function napInfo(){
   const mapsLabel = nap.mapsLabel || 'Find us on Google Maps';
   return Object.assign({}, nap, {telephoneDisplay, email, hours, area, telHref, mailHref, mapsUrl, mapsLabel});
 }
+/* Subject of the email Netlify sends for a form. "LUMA lead" always comes first,
+   so one mail filter can put every website request in one folder. */
+const LEAD_NAMES = {'shade-photo-quote':'window photos', 'camera-quote':'cameras', 'landscape-lighting-quote':'landscape lighting', 'permanent-lighting-quote':'permanent lighting'};
+function leadSubject(data){
+  const who = data.get('name') || [data.get('first_name'), data.get('last_name')].filter(Boolean).join(' ');
+  const what = LEAD_NAMES[data.get('form-name')] || data.get('inquiry') || 'contact form';
+  data.set('subject', ['LUMA lead: ' + what, who, data.get('city')].filter(Boolean).join(', ').replace(/\s+/g, ' ').slice(0, 140));
+}
 function cityPageId(city){ return 'sa-'+city; }
 function cityServicePageId(city, service){ return 'sa-'+city+'-'+service; }
 function hasCityService(city, service){
@@ -2056,6 +2064,7 @@ function QuoteCalculator({cat}){
     data.set('source_page', window.location.pathname);
     setLead('sending');
     try {
+      leadSubject(data);
       const res = await fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString()});
       if (!res.ok) throw new Error('HTTP ' + res.status);
       setLead('sent');
@@ -2586,6 +2595,7 @@ function FxContactForm(){
     data.set('source_page', window.location.pathname);
     setStatus('sending');
     try {
+      leadSubject(data);
       const res = await fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString()});
       if (!res.ok) throw new Error('HTTP ' + res.status);
       setStatus('sent');
@@ -4389,12 +4399,322 @@ function RegionServicePage({cityId, serviceId, city, svc, row, navigate}){
   );
 }
 
+/* ─── SARASOTA SHADES (rows with layout:'sun') ───
+   The page is built around one drawing: a section through a room with an 8 ft
+   slider, and the sun where it really is over Sarasota at the chosen hour.
+   Everything the drawing and the table say comes out of sunAt()/sunReach();
+   nothing is typed in by hand. Styles: .sx in css/spa.css. */
+const SX_LAT = 27.336, SX_LON = -82.531, SX_GLASS = 8, SX_LANAI = 10, SX_CEIL = 9, SX_ROOM = 22;
+const SX_DIRS = ['N','NE','E','SE','S','SW','W','NW'];
+const SX_NAMES = {N:'North',NE:'Northeast',E:'East',SE:'Southeast',S:'South',SW:'Southwest',W:'West',NW:'Northwest'};
+const SX_SEASONS = [
+  {id:'jun', label:'June', day:172, tz:-4},
+  {id:'mar', label:'March', day:79, tz:-4},
+  {id:'dec', label:'December', day:355, tz:-5},
+];
+const sxR1 = (n) => Math.round(n * 10) / 10;
+function sunAt(season, hour){
+  const rad = Math.PI / 180, B = 2 * Math.PI * (season.day - 81) / 364;
+  const eot = 9.87 * Math.sin(2*B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B);
+  const dec = 23.45 * Math.sin(2 * Math.PI * (284 + season.day) / 365) * rad;
+  const solar = hour + (4 * (SX_LON - 15 * season.tz) + eot) / 60;
+  const H = 15 * (solar - 12) * rad, lat = SX_LAT * rad;
+  const alt = Math.asin(Math.sin(lat)*Math.sin(dec) + Math.cos(lat)*Math.cos(dec)*Math.cos(H));
+  const az = Math.atan2(Math.sin(H), Math.cos(H)*Math.sin(lat) - Math.tan(dec)*Math.cos(lat)) + Math.PI;
+  return {alt, az};
+}
+/* How far direct sun gets past the glass, in feet, measured straight in. */
+function sunReach(dir, season, hour, lanai){
+  const {alt, az} = sunAt(season, hour);
+  const face = Math.cos(az - SX_DIRS.indexOf(dir) * Math.PI / 4);
+  if (alt < 0.02) return {up:false, hit:false, reach:0, top:0, slope:0};
+  if (face < 0.05) return {up:true, hit:false, reach:0, top:0, slope:0, alt};
+  const slope = Math.tan(alt) / face;
+  const top = Math.max(0, lanai ? Math.min(SX_GLASS, SX_CEIL - SX_LANAI * slope) : SX_GLASS);
+  return {up:true, hit:top > 0, blocked:lanai && top <= 0, reach:top / slope, top, slope, alt};
+}
+function sxTime(h){
+  const m = Math.round((h % 1) * 60), H = Math.floor(h);
+  return ((H + 11) % 12 + 1) + (m ? ':' + String(m).padStart(2,'0') : '') + (H < 12 ? ' am' : ' pm');
+}
+function sunHours(dir, season){
+  const spans = []; let from = null, last = null;
+  for (let h = 5; h <= 21; h += 0.5) {
+    const s = sunReach(dir, season, h, false);
+    if (s.hit) { if (from === null) from = h; last = h; }
+    else if (from !== null) { spans.push([from, last]); from = null; }
+  }
+  if (from !== null) spans.push([from, last]);
+  return spans.filter(([a,b]) => b > a).map(([a,b]) => sxTime(a) + ' to ' + sxTime(b)).join(', ') || 'None';
+}
+
+function SunSection({dir, season, hour, lanai, shade}){
+  const s = sunReach(dir, season, hour, lanai);
+  const F = 26, X0 = 14 * F, Y0 = 18.6 * F, W = 36 * F, HT = 20.2 * F; // px per foot, glass line, floor line
+  const px = (ft) => sxR1(X0 + ft * F), py = (ft) => sxR1(Y0 - ft * F);
+  const low = s.up ? Math.max(0, 1 - (s.alt || 0) / 0.6) : 0;
+  const sky = !s.up ? '#1C4654' : low > 0.6 ? '#F4CF9B' : low > 0.25 ? '#DCE3CF' : '#BFE0E6';
+  const reach = Math.min(s.reach, SX_ROOM), cut = s.reach > SX_ROOM ? s.top - SX_ROOM * s.slope : 0;
+  const beam = s.hit ? [[0,0],[0,s.top],[reach,cut],[reach,0]].map(([x,y]) => px(x)+','+py(y)).join(' ') : '';
+  const ang = Math.atan(s.slope), sunX = -11.5 * Math.cos(ang), sunY = (s.top || 4) / 2 + 11.5 * Math.sin(ang);
+  const showSun = s.up && s.slope > 0 && sunY < 17.4;
+  // sun rays are parallel: the band outside has the same slope as the beam inside
+  const ray = s.hit ? [[0,0],[0,s.top],[-14,s.top + 14*s.slope],[-14,14*s.slope]].map(([x,y]) => px(x)+','+py(y)).join(' ') : '';
+  return (
+    <svg className="sx-svg" viewBox={`0 0 ${W} ${HT}`} role="img" aria-label={`Section through a room with ${SX_NAMES[dir].toLowerCase()}-facing glass at ${sxTime(hour)} in ${season.label}`}>
+      <defs>
+        <pattern id="sx-weave" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#5E7478"/><rect x="2" y="2" width="1.6" height="1.6" fill="#E8EFEE"/></pattern>
+        <clipPath id="sx-out"><rect x="0" y="0" width={X0} height={HT}/></clipPath>
+      </defs>
+      <rect width={W} height={HT} fill={sky}/>
+      <g clipPath="url(#sx-out)">
+        <rect x="0" y={py(2.6)} width={X0} height={2.6*F} fill={s.up ? '#4C98A3' : '#123945'}/>
+        <path d={`M0 ${py(1.1)}H${X0}V${py(0)}H0Z`} fill={s.up ? '#D9CDA6' : '#33504F'}/>
+        {ray && <polygon points={ray} fill="#FFDF80" opacity="0.6"/>}
+        {showSun && <circle cx={px(sunX)} cy={py(sunY)} r="25" fill="#F5B81C"/>}
+      </g>
+      <rect x="0" y={Y0} width={W} height={HT - Y0} fill="#0B2A33"/>
+      {/* the room */}
+      <rect x={X0} y={py(SX_CEIL)} width={SX_ROOM*F} height={SX_CEIL*F} fill={s.up ? '#F2F5F4' : '#D8CDB4'}/>
+      {beam && shade !== 'blackout' && <polygon points={beam} fill="#F5B81C" opacity={shade === 'screen' ? 0.12 : 0.72}/>}
+      {beam && shade !== 'blackout' && <rect x={px(0)} y={Y0-5} width={sxR1(reach*F)} height="5" fill="#E08A00" opacity={shade === 'screen' ? 0.2 : 1}/>}
+      {/* sofa in section, floor lamp, TV on the back wall */}
+      <g fill="none" stroke="#10262D" strokeWidth="2.5" strokeLinejoin="round">
+        <path d={`M${px(6)} ${py(0.35)}V${py(1.5)}H${px(8.4)}L${px(8.9)} ${py(2.9)}H${px(9.7)}V${py(0.35)}Z`}/>
+        <path d={`M${px(6.2)} ${py(0.35)}V${py(0)}M${px(9.4)} ${py(0.35)}V${py(0)}`}/>
+        <path d={`M${px(11)} ${py(0)}H${px(12)}M${px(11.5)} ${py(0)}V${py(4.6)}M${px(10.9)} ${py(4.6)}H${px(12.1)}L${px(11.8)} ${py(5.6)}H${px(11.2)}Z`}/>
+        <path d={`M${px(21.6)} ${py(3)}V${py(6)}`} strokeWidth="7"/>
+        <path d={`M${px(19.6)} ${py(0)}V${py(1.6)}H${px(22)}`}/>
+      </g>
+      {/* roof, floor, back wall */}
+      <path d={`M${px(lanai ? -SX_LANAI : -1.6)} ${py(SX_CEIL)}H${px(SX_ROOM)}V${py(SX_CEIL+1.1)}H${px(lanai ? -SX_LANAI : -1.6)}Z`} fill="#10262D"/>
+      <rect x={px(SX_ROOM)} y="0" width={HT} height={HT} fill="#0E3A46"/>
+      <path d={`M${px(SX_ROOM)} ${py(SX_CEIL+1.1)}V${Y0}`} stroke="#10262D" strokeWidth="8"/>
+      {lanai && <path d={`M${px(-SX_LANAI+0.2)} ${py(SX_CEIL)}V${py(0)}`} stroke="#10262D" strokeWidth="5"/>}
+      {lanai && <rect x={px(-SX_LANAI)} y={Y0-6} width={SX_LANAI*F} height="6" fill="#10262D"/>}
+      <rect x={X0-3} y={py(SX_CEIL)} width="6" height={(SX_CEIL-SX_GLASS)*F} fill="#10262D"/>
+      <line x1={X0} x2={X0} y1={py(SX_GLASS)} y2={Y0} stroke="#10262D" strokeWidth="2"/>
+      {/* the shade: a roll at the head, and the cloth when it is down */}
+      <circle cx={px(0.55)} cy={py(SX_GLASS+0.35)} r="9" fill="#10262D"/>
+      {shade !== 'up' && <rect x={px(0.28)} y={py(SX_GLASS+0.2)} width="9" height={sxR1((SX_GLASS+0.1)*F)} fill={shade === 'screen' ? 'url(#sx-weave)' : '#10262D'}/>}
+    </svg>
+  );
+}
+
+function SunTool({dir, setDir}){
+  const [seasonId, setSeason] = useState('jun');
+  const [hour, setHour] = useState(18);
+  const [lanai, setLanai] = useState(false);
+  const [shade, setShade] = useState('up');
+  const season = SX_SEASONS.find(x => x.id === seasonId);
+  const s = sunReach(dir, season, hour, lanai);
+  const ft = Math.round(s.reach);
+  let head, note;
+  if (!s.up) { head = 'The sun is down'; note = 'A solar screen does not hide a lit room after dark. For privacy you need a second shade.'; }
+  else if (s.blocked) { head = 'The lanai roof blocks it'; note = 'A 10 ft roof keeps direct sun off the glass at this hour. Move the time later and watch it get underneath.'; }
+  else if (!s.hit) { head = 'No direct sun on this glass'; note = `The sun is on another side of the house at ${sxTime(hour)}.`; }
+  else if (shade === 'blackout') { head = 'Blocked'; note = 'Blackout cloth stops the beam. Light at the edges depends on side channels.'; }
+  else if (shade === 'screen') { head = 'About 3% gets through'; note = 'A 3% screen stops most of the direct sun and still leaves you the view.'; }
+  else { head = ft > SX_ROOM ? `Sun reaches more than ${SX_ROOM} ft into the room` : ft < 1 ? 'Sun reaches less than 1 ft into the room' : `Sun reaches ${ft} ft into the room`; note = ft >= 9 ? 'That is past the sofa. Lower the screen and compare.' : ft >= 5 ? 'It is at the front of the sofa and still moving.' : 'High sun stays near the glass. It heats the floor there more than it bothers your eyes.'; }
+  const pick = (label, value, set, opts) => (
+    <fieldset className="sx-pick"><legend>{label}</legend><div>
+      {opts.map(([v,t]) => <button type="button" key={String(v)} aria-pressed={value === v} onClick={() => set(v)}>{t}</button>)}
+    </div></fieldset>
+  );
+  return (
+    <div className="sx-tool">
+      <div className="sx-draw"><SunSection dir={dir} season={season} hour={hour} lanai={lanai} shade={shade}/></div>
+      <div className="sx-read" aria-live="polite"><p className="sx-read-h">{head}</p><p>{note}</p></div>
+      <div className="sx-controls">
+        <fieldset className="sx-compass"><legend>Glass faces</legend><div>
+          {['NW','N','NE','W','','E','SW','S','SE'].map(d => d
+            ? <button type="button" key={d} aria-pressed={dir === d} aria-label={SX_NAMES[d]} onClick={() => setDir(d)}>{d}</button>
+            : <span key="c" aria-hidden="true"/>)}
+        </div></fieldset>
+        <div className="sx-side">
+          <label className="sx-hour"><span>Time of day <b>{sxTime(hour)}</b></span>
+            <input type="range" min="7" max="20.5" step="0.5" value={hour} aria-valuetext={sxTime(hour)} onChange={e => setHour(+e.target.value)}/></label>
+          {pick('Month', seasonId, setSeason, SX_SEASONS.map(x => [x.id, x.label]))}
+        </div>
+        <div className="sx-side">
+          {pick('Shade', shade, setShade, [['up','Up'],['screen','Solar screen'],['blackout','Blackout']])}
+          {pick('Outside', lanai, setLanai, [[false,'Open'],[true,'10 ft lanai roof']])}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* Phone photos are 3–12 MB; Netlify takes 8 MB per submission. Redraw each one
+   at 1600 px. A file the browser cannot decode goes as it is. */
+const SX_MAX = 4;
+async function sxShrink(file){
+  try {
+    const bmp = await createImageBitmap(file, {imageOrientation:'from-image'});
+    const k = Math.min(1, 1600 / Math.max(bmp.width, bmp.height));
+    const c = document.createElement('canvas');
+    c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+    c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
+    const blob = await new Promise(ok => c.toBlob(ok, 'image/jpeg', 0.8));
+    return blob ? new File([blob], file.name.replace(/\.\w+$/, '') + '.jpg', {type:'image/jpeg'}) : file;
+  } catch(e) { return file; }
+}
+function ShadePhotoForm({dir, setDir, city}){
+  const nap = napInfo();
+  const [photos, setPhotos] = useState([]);
+  const [status, setStatus] = useState('idle');
+  const [warn, setWarn] = useState('');
+  async function add(e){
+    const picked = [...e.target.files]; e.target.value = '';
+    const room = SX_MAX - photos.length;
+    setWarn(picked.length > room ? `We can take ${SX_MAX} photos here. The first ${SX_MAX} are attached.` : '');
+    const next = await Promise.all(picked.slice(0, room).map(async f => { const file = await sxShrink(f); return {file, url:URL.createObjectURL(file), name:f.name}; }));
+    setPhotos(p => [...p, ...next].slice(0, SX_MAX));
+  }
+  const drop = (i) => setPhotos(p => p.filter((x,j) => { if (j === i) URL.revokeObjectURL(x.url); return j !== i; }));
+  async function submit(e){
+    e.preventDefault();
+    if (!photos.length) { setWarn('Add at least one photo of a window.'); return; }
+    if (photos.reduce((n,p) => n + p.file.size, 0) > 7.5e6) { setWarn('These photos are too large to send together. Remove one and try again.'); return; }
+    const data = new FormData(e.currentTarget);
+    photos.forEach((p,i) => data.set('photo' + (i+1), p.file, p.file.name));
+    data.set('source_page', window.location.pathname);
+    setWarn(''); setStatus('sending');
+    try {
+      leadSubject(data);
+      const res = await fetch('/', {method:'POST', body:data});
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      setStatus('sent'); leadSave({sent: Date.now()});
+    } catch(err) { setStatus('error'); }
+  }
+  if (status === 'sent') return (
+    <div className="sx-form sx-done" role="status"><h3>We have your photos.</h3>
+      <p>We will reply with a price range in 1 to 2 business days. If it cannot wait, call <a href={nap.telHref}>{nap.telephoneDisplay}</a>.</p></div>
+  );
+  return (
+    <form className="sx-form" name="shade-photo-quote" method="POST" encType="multipart/form-data" onSubmit={submit}>
+      <input type="hidden" name="form-name" value="shade-photo-quote"/>
+      <p hidden><label>Leave this empty <input name="bot-field" tabIndex={-1} autoComplete="off"/></label></p>
+      <div className="sx-photos">
+        {photos.map((p,i) => <div className="sx-photo" key={p.url}><img src={p.url} alt={'Window photo ' + (i+1)}/><button type="button" onClick={() => drop(i)} aria-label={'Remove photo ' + (i+1)}>×</button></div>)}
+        {photos.length < SX_MAX && <label className="sx-add"><input type="file" accept="image/*" multiple onChange={add}/><b>{photos.length ? 'Add another' : 'Add window photos'}</b><span>{photos.length ? `${SX_MAX - photos.length} more` : `Up to ${SX_MAX}`}</span></label>}
+      </div>
+      {warn && <p className="sx-warn" role="alert">{warn}</p>}
+      <div className="sx-row">
+        <label><span>How many windows</span><select name="windows" defaultValue="1 to 3">{['1 to 3','4 to 8','9 to 15','More than 15'].map(o => <option key={o}>{o}</option>)}</select></label>
+        <label><span>The worst glass faces</span><select name="facing" value={SX_NAMES[dir]} onChange={e => setDir(SX_DIRS.find(d => SX_NAMES[d] === e.target.value))}>{SX_DIRS.map(d => <option key={d}>{SX_NAMES[d]}</option>)}</select></label>
+      </div>
+      <div className="sx-row">
+        <label><span>Name</span><input name="name" required autoComplete="name"/></label>
+        <label><span>Phone</span><input name="phone" type="tel" required autoComplete="tel"/></label>
+      </div>
+      <div className="sx-row">
+        <label><span>Email</span><input name="email" type="email" required autoComplete="email"/></label>
+        <label><span>City</span><input name="city" defaultValue={city} autoComplete="address-level2"/></label>
+      </div>
+      <label><span>Rough sizes or anything else (optional)</span><textarea name="message" rows={2} placeholder="Slider about 12 ft wide, two bedroom windows"/></label>
+      <button type="submit" className="sx-btn" disabled={status === 'sending'}>{status === 'sending' ? 'Sending photos…' : 'Send photos for a price range'}</button>
+      {status === 'error' && <p className="sx-warn" role="alert">The photos did not go through. Try again, or email them to <a href={nap.mailHref}>{nap.email}</a>.</p>}
+    </form>
+  );
+}
+
+const SX_WEAVES = [
+  {o:1,  t:'Strongest glare control. You see shapes outside, not detail. For a TV wall or a desk facing west.'},
+  {o:3,  t:'The middle ground for west and southwest glass. You keep the view and lose most of the glare.'},
+  {o:5,  t:'More view, more light. For south and east glass, or rooms under a deep lanai.'},
+  {o:10, t:'Mostly view. Takes the edge off a bright sky but does little against a low sun.'},
+];
+const SX_HANG = {
+  N:'Often nothing for sun. A light-filtering shade for privacy.',
+  NE:'5% screen, with blackout behind it in a bedroom.',
+  E:'5% screen, with blackout behind it in a bedroom.',
+  SE:'5% screen. 3% if you work facing the glass.',
+  S:'3% to 5% screen. A roof overhang does much of the work in summer, less in winter.',
+  SW:'3% screen. Consider an exterior screen on a lanai.',
+  W:'1% to 3% screen, or an exterior screen on the lanai. The hardest side of the house.',
+  NW:'3% screen. In summer the last sun of the day comes from this side.',
+};
+const SX_FONT = 'https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&display=swap';
+
+function SunShadesPage({city, row, navigate}){
+  const nap = napInfo();
+  const [dir, setDir] = useState('W');
+  useEffect(() => { // the head already has it on a direct visit; add it after in-site navigation
+    if (document.querySelector('link[href*="family=Archivo"]')) return;
+    const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = SX_FONT; document.head.appendChild(l);
+  }, []);
+  return (
+    <div className="page sx">
+      <section className="sx-hero">
+        <div className="sx-wrap">
+          <div className="sx-top">
+            <h1>{row.h1}</h1>
+            <div><p><LinkedText text={row.lede} navigate={navigate}/></p><a className="sx-btn" href="#photo-price">Get a price from photos</a></div>
+          </div>
+          <SunTool dir={dir} setDir={setDir}/>
+        </div>
+      </section>
+      <section className="sx-quote" id="photo-price">
+        <div className="sx-wrap sx-split">
+          <div>
+            <h2>Send photos of your windows, get a price range</h2>
+            <p>Stand back far enough to show the whole window, the wall around it and the ceiling. If you know the width, write it down. A guess is fine.</p>
+            <p>We reply in 1 to 2 business days with the shade type and fabric we would use, how it would be powered, and a price range. It is free, and nobody comes to the house until you ask.</p>
+            <p>The final price comes after we measure.</p>
+            <p className="sx-call">Prefer to talk? <a href={nap.telHref}>{nap.telephoneDisplay}</a></p>
+          </div>
+          <ShadePhotoForm dir={dir} setDir={setDir} city={city.name}/>
+        </div>
+      </section>
+      <section className="sx-sec">
+        <div className="sx-wrap">
+          <h2>When the sun is on your glass in {city.name}</h2>
+          <p className="sx-intro">Clock times for an open window with no roof or trees in front of it. Find the side of the house that bothers you.</p>
+          <table className="sx-table">
+            <thead><tr><th scope="col">Glass faces</th><th scope="col">Late June</th><th scope="col">Late December</th><th scope="col">What usually works</th></tr></thead>
+            <tbody>{SX_DIRS.map(d => (
+              <tr key={d} className={d === dir ? 'on' : undefined}><th scope="row">{SX_NAMES[d]}</th><td data-label="Late June">{sunHours(d, SX_SEASONS[0])}</td><td data-label="Late December">{sunHours(d, SX_SEASONS[2])}</td><td data-label="What usually works">{SX_HANG[d]}</td></tr>
+            ))}</tbody>
+          </table>
+        </div>
+      </section>
+      <section className="sx-sec sx-fabric">
+        <div className="sx-wrap">
+          <h2>How open should the fabric be?</h2>
+          <p className="sx-intro">Solar screen fabric is sold by openness: the share of the cloth that is holes. The four samples below are drawn to that share.</p>
+          <div className="sx-weaves">{SX_WEAVES.map(w => { const a = sxR1(20 * Math.sqrt(w.o / 100)); return (
+            <figure key={w.o}>
+              <svg viewBox="0 0 280 180" aria-hidden="true"><defs><pattern id={'sx-o'+w.o} width="20" height="20" patternUnits="userSpaceOnUse"><path fillRule="evenodd" fill="#34474C" d={`M0 0H20V20H0ZM${sxR1((20-a)/2)} ${sxR1((20-a)/2)}h${a}v${a}h-${a}Z`}/><path d="M0 0H20M0 10H4M16 10H20" stroke="#4A6066" strokeWidth="1"/></pattern></defs>
+                <rect width="280" height="110" fill="#CBE8EE"/><rect y="110" width="280" height="70" fill="#3F96A4"/><circle cx="214" cy="48" r="26" fill="#F5B81C"/><rect width="280" height="180" fill={`url(#sx-o${w.o})`}/></svg>
+              <figcaption><b>{w.o}%</b> {w.t}</figcaption>
+            </figure>); })}</div>
+          <p className="sx-note">Dark cloth gives a clearer view out. Light cloth reflects more heat, but very light cloth can glow in direct sun and cause glare of its own. No solar screen gives privacy at night with the lights on, so bedrooms and street-side rooms need a second shade behind it.</p>
+        </div>
+      </section>
+      <section className="sx-sec">
+        <div className="sx-wrap sx-notes">{(row.sections||[]).map(sec => (
+          <div key={sec.h2}><h2>{sec.h2}</h2><div>{(sec.text||[]).map((p,i) => <p key={i}><LinkedText text={p} navigate={navigate}/></p>)}</div></div>
+        ))}</div>
+      </section>
+      <section className="sx-sec sx-faq">
+        <div className="sx-wrap sx-split">
+          <h2>Questions about motorized shades</h2>
+          <div>{row.faq.map(q => <details key={q.q} className="fx-faq-item"><summary>{q.q}</summary><p><LinkedText text={q.a} navigate={navigate}/></p></details>)}</div>
+        </div>
+      </section>
+      <section className="sx-end"><div className="sx-wrap"><p>Four photos are enough to start.</p><a className="sx-btn" href="#photo-price">Get a price from photos</a><a className="sx-tel" href={nap.telHref}>{nap.telephoneDisplay}</a></div></section>
+    </div>
+  );
+}
+
 function CityServicePage({cityId, serviceId, navigate}){
   const g = geoData();
   const city = (g.cities && g.cities[cityId]) || {};
   const svc = (g.services && g.services[serviceId]) || {};
   const row = (g.cityServices && g.cityServices[cityId+'/'+serviceId]) || null;
   if (!row) return <CityHubPage cityId={cityId} navigate={navigate}/>;
+  if (row.layout === 'sun') return <SunShadesPage city={city} row={row} navigate={navigate}/>;
   if (row.cam) return <CameraSectionPage cityId={cityId} serviceId={serviceId} row={row} navigate={navigate}/>;
   if (city.region && row.zones) return <RegionServicePage cityId={cityId} serviceId={serviceId} city={city} svc={svc} row={row} navigate={navigate}/>;
   const photo = lu(row.photo || svc.og || '/assets/photos/lighting-scene.jpg');
@@ -4735,6 +5055,7 @@ async function postCameraQuote(form, pkg){
   data.set('page', window.location.pathname);
   data.set('package', pkg);
   data.set('offer', '10-labor');
+  leadSubject(data);
   const res = await fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString()});
   if (!res.ok) throw new Error('HTTP ' + res.status);
   leadSave({sent: Date.now()});
@@ -5545,6 +5866,7 @@ function FxLeadCard({page, quiet, raised}){
     data.set('source_page', 'lead card · ' + window.location.pathname);
     setStatus('sending');
     try {
+      leadSubject(data);
       const res = await fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString()});
       if (!res.ok) throw new Error('HTTP ' + res.status);
       setStatus('sent'); leadSave({sent: Date.now()});
@@ -5674,6 +5996,8 @@ function App() {
   }
   const serviceIds = ['lighting','shading','theaters','audio','security','networking','automation'];
   const cam = cameraLeadFor(page);
+  // the photo form is the offer on these pages: launcher only, no pop-up over it
+  const sun = kind === 'city-service' && ((geoData().cityServices || {})[route.city + '/' + route.service] || {}).layout === 'sun';
   return (
     <div>
       <Nav navigate={navigate}/>
@@ -5682,7 +6006,7 @@ function App() {
       {page !== 'home' && <RelatedLinks page={page} navigate={navigate}/>}
       <Footer navigate={navigate}/>
       {cam && <CameraCallBar/>}
-      {cam ? <CameraPopup key={page} lead={cam}/> : <FxLeadCard key={page === 'contact' ? 'c' : 'x'} page={page}/>}
+      {cam ? <CameraPopup key={page} lead={cam}/> : <FxLeadCard key={page === 'contact' ? 'c' : 'x'} page={page} quiet={sun}/>}
     </div>
   );
 }

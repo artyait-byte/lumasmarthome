@@ -45,10 +45,21 @@ export default async (req) => {
   const p = body.payload || body, d = p.data || {};
   if (d["bot-field"]) return new Response("spam ignored");
   const lead = { ...d, id: p.id || "", form: p.form_name || d["form-name"] || "", systems: list(d.systems), page: d.source_page || d.page || "" };
-  for (const k of ["ip", "user_agent", "bot-field", "form-name"]) delete lead[k];
+  for (const k of ["ip", "user_agent", "bot-field", "form-name", "subject"]) delete lead[k];
+  // Uploaded files arrive as {url, filename, …}. Pass plain links, and repeat them
+  // in the message so they are visible even where the CRM has no photo field.
+  const photos = Object.keys(d).filter((k) => /^photo\d+$/.test(k)).map((k) => {
+    const url = typeof d[k] === "string" ? d[k] : d[k]?.url;
+    delete lead[k];
+    return url;
+  }).filter(Boolean);
+  if (photos.length) {
+    lead.photos = photos;
+    lead.message = [d.message, d.windows && `Windows: ${d.windows}, facing ${d.facing || "not given"}`, `Photos:\n${photos.join("\n")}`].filter(Boolean).join("\n");
+  }
   const name = d.name || [d.first_name, d.last_name].filter(Boolean).join(" ");
-  const line = (label, v) => (v ? `\n<b>${label}:</b> ${esc(String(v).slice(0, 600))}` : "");
-  const text = `<b>New smart home request</b>${line("Form", lead.form)}${line("Name", name)}${line("Phone", d.phone)}${line("Email", d.email)}${line("Address", [d.address, d.city, d.zip].filter(Boolean).join(", "))}${line("Inquiry", d.inquiry)}${line("Systems", lead.systems)}${line("Cameras", d.cameras)}${line("Estimate shown", d.estimate)}${line("Best way to reach", d.preferred_contact)}${line("Message", d.message)}`;
+  const line = (label, v) => (v ? `\n<b>${label}:</b> ${esc(String(v).slice(0, 1500))}` : "");
+  const text = `<b>New smart home request</b>${line("Form", lead.form)}${line("Name", name)}${line("Phone", d.phone)}${line("Email", d.email)}${line("Address", [d.address, d.city, d.zip].filter(Boolean).join(", "))}${line("Inquiry", d.inquiry)}${line("Systems", lead.systems)}${line("Cameras", d.cameras)}${line("Estimate shown", d.estimate)}${line("Best way to reach", d.preferred_contact)}${line("Message", lead.message)}`;
   // The CRM announces the lead in Telegram itself, with buttons. From here only what it could not take.
   let report;
   try {
