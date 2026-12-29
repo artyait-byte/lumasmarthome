@@ -28,6 +28,14 @@ function napInfo(){
   const mapsLabel = nap.mapsLabel || 'Find us on Google Maps';
   return Object.assign({}, nap, {telephoneDisplay, email, hours, area, telHref, mailHref, mapsUrl, mapsLabel});
 }
+/* Subject of the email Netlify sends for a form. "LUMA lead" always comes first,
+   so one mail filter can put every website request in one folder. */
+const LEAD_NAMES = {'shade-photo-quote':'window photos', 'camera-quote':'cameras', 'landscape-lighting-quote':'landscape lighting', 'permanent-lighting-quote':'permanent lighting'};
+function leadSubject(data){
+  const who = data.get('name') || [data.get('first_name'), data.get('last_name')].filter(Boolean).join(' ');
+  const what = LEAD_NAMES[data.get('form-name')] || data.get('inquiry') || 'contact form';
+  data.set('subject', ['LUMA lead: ' + what, who, data.get('city')].filter(Boolean).join(', ').replace(/\s+/g, ' ').slice(0, 140));
+}
 function cityPageId(city){ return 'sa-'+city; }
 function cityServicePageId(city, service){ return 'sa-'+city+'-'+service; }
 function hasCityService(city, service){
@@ -2056,6 +2064,7 @@ function QuoteCalculator({cat}){
     data.set('source_page', window.location.pathname);
     setLead('sending');
     try {
+      leadSubject(data);
       const res = await fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString()});
       if (!res.ok) throw new Error('HTTP ' + res.status);
       setLead('sent');
@@ -2586,6 +2595,7 @@ function FxContactForm(){
     data.set('source_page', window.location.pathname);
     setStatus('sending');
     try {
+      leadSubject(data);
       const res = await fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString()});
       if (!res.ok) throw new Error('HTTP ' + res.status);
       setStatus('sent');
@@ -4571,6 +4581,7 @@ function ShadePhotoForm({dir, setDir, city}){
     data.set('source_page', window.location.pathname);
     setWarn(''); setStatus('sending');
     try {
+      leadSubject(data);
       const res = await fetch('/', {method:'POST', body:data});
       if (!res.ok) throw new Error('HTTP ' + res.status);
       setStatus('sent'); leadSave({sent: Date.now()});
@@ -4578,7 +4589,7 @@ function ShadePhotoForm({dir, setDir, city}){
   }
   if (status === 'sent') return (
     <div className="sx-form sx-done" role="status"><h3>We have your photos.</h3>
-      <p>We will reply with a price range within two business days. If it cannot wait, call <a href={nap.telHref}>{nap.telephoneDisplay}</a>.</p></div>
+      <p>We will reply with a price range in 1 to 2 business days. If it cannot wait, call <a href={nap.telHref}>{nap.telephoneDisplay}</a>.</p></div>
   );
   return (
     <form className="sx-form" name="shade-photo-quote" method="POST" encType="multipart/form-data" onSubmit={submit}>
@@ -4610,7 +4621,7 @@ function ShadePhotoForm({dir, setDir, city}){
 
 const SX_WEAVES = [
   {o:1,  t:'Strongest glare control. You see shapes outside, not detail. For a TV wall or a desk facing west.'},
-  {o:3,  t:'The usual choice for west and southwest glass. You keep the view and lose most of the glare.'},
+  {o:3,  t:'The middle ground for west and southwest glass. You keep the view and lose most of the glare.'},
   {o:5,  t:'More view, more light. For south and east glass, or rooms under a deep lanai.'},
   {o:10, t:'Mostly view. Takes the edge off a bright sky but does little against a low sun.'},
 ];
@@ -4619,7 +4630,7 @@ const SX_HANG = {
   NE:'5% screen, with blackout behind it in a bedroom.',
   E:'5% screen, with blackout behind it in a bedroom.',
   SE:'5% screen. 3% if you work facing the glass.',
-  S:'5% screen. A roof overhang does much of the work in summer, less in winter.',
+  S:'3% to 5% screen. A roof overhang does much of the work in summer, less in winter.',
   SW:'3% screen. Consider an exterior screen on a lanai.',
   W:'1% to 3% screen, or an exterior screen on the lanai. The hardest side of the house.',
   NW:'3% screen. In summer the last sun of the day comes from this side.',
@@ -4649,7 +4660,7 @@ function SunShadesPage({city, row, navigate}){
           <div>
             <h2>Send photos of your windows, get a price range</h2>
             <p>Stand back far enough to show the whole window, the wall around it and the ceiling. If you know the width, write it down. A guess is fine.</p>
-            <p>We reply within two business days with the shade type and fabric we would use, how it would be powered, and a price range. It is free, and nobody comes to the house until you ask.</p>
+            <p>We reply in 1 to 2 business days with the shade type and fabric we would use, how it would be powered, and a price range. It is free, and nobody comes to the house until you ask.</p>
             <p>The final price comes after we measure.</p>
             <p className="sx-call">Prefer to talk? <a href={nap.telHref}>{nap.telephoneDisplay}</a></p>
           </div>
@@ -4678,7 +4689,7 @@ function SunShadesPage({city, row, navigate}){
                 <rect width="280" height="110" fill="#CBE8EE"/><rect y="110" width="280" height="70" fill="#3F96A4"/><circle cx="214" cy="48" r="26" fill="#F5B81C"/><rect width="280" height="180" fill={`url(#sx-o${w.o})`}/></svg>
               <figcaption><b>{w.o}%</b> {w.t}</figcaption>
             </figure>); })}</div>
-          <p className="sx-note">Dark cloth gives a clearer view out; light cloth reflects more heat. No solar screen gives privacy at night with the lights on, so bedrooms and street-side rooms need a second shade behind it.</p>
+          <p className="sx-note">Dark cloth gives a clearer view out. Light cloth reflects more heat, but very light cloth can glow in direct sun and cause glare of its own. No solar screen gives privacy at night with the lights on, so bedrooms and street-side rooms need a second shade behind it.</p>
         </div>
       </section>
       <section className="sx-sec">
@@ -5044,6 +5055,7 @@ async function postCameraQuote(form, pkg){
   data.set('page', window.location.pathname);
   data.set('package', pkg);
   data.set('offer', '10-labor');
+  leadSubject(data);
   const res = await fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString()});
   if (!res.ok) throw new Error('HTTP ' + res.status);
   leadSave({sent: Date.now()});
@@ -5854,6 +5866,7 @@ function FxLeadCard({page, quiet, raised}){
     data.set('source_page', 'lead card · ' + window.location.pathname);
     setStatus('sending');
     try {
+      leadSubject(data);
       const res = await fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString()});
       if (!res.ok) throw new Error('HTTP ' + res.status);
       setStatus('sent'); leadSave({sent: Date.now()});

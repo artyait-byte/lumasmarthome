@@ -405,7 +405,7 @@ CITY_SERVICES = [
         "faq": [   {   'q': 'What do motorized shades cost in Sarasota?',
                 'a': 'It depends on the size and number of windows, the fabric, the motor and how each '
                      'shade gets power. Send photos of your windows with the form on this page and we '
-                     'reply with a price range within two business days. The final price comes after we '
+                     'reply with a price range in 1 to 2 business days. The final price comes after we '
                      'measure.'},
             {   'q': 'What is the difference between motorized shades and motorized blinds?',
                 'a': 'Shades are fabric that rolls or folds; blinds have slats that tilt. For Gulf Coast '

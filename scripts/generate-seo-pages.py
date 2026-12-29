@@ -699,6 +699,10 @@ SHADE_PHOTO_FIELDS = ["windows", "facing", "name", "phone", "email", "city", "me
 SUN_PAGES = {f"sa-{r['city']}-{r['service']}" for r in CITY_SERVICES if r.get("layout") == "sun"}
 
 
+# Email subject; leadSubject() in js/app.js fills in the details.
+LEAD_SUBJECT = '<input type="hidden" name="subject" data-remove-prefix value="LUMA lead: website form">'
+
+
 def netlify_form(route: dict) -> str:
     out = ""
     if route["id"] in SUN_PAGES:
@@ -706,25 +710,25 @@ def netlify_form(route: dict) -> str:
         files = "".join(f'<input type="file" name="photo{i}">' for i in range(1, 5))
         out += (
             '<form name="shade-photo-quote" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" hidden>'
-            f'<input name="bot-field">{inputs}{files}</form>\n'
+            f'<input name="bot-field">{LEAD_SUBJECT}{inputs}{files}</form>\n'
         )
     if route["id"] == "contact":
         inputs = "".join(f'<input name="{f}">' for f in CONTACT_FIELDS)
         out += (
             '<form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>'
-            f'<input name="bot-field">{inputs}</form>\n'
+            f'<input name="bot-field">{LEAD_SUBJECT}{inputs}</form>\n'
         )
     if route["id"] in CAMERA_QUOTE_PAGES:
         inputs = "".join(f'<input name="{f}">' for f in CAMERA_QUOTE_FIELDS)
         out += (
             '<form name="camera-quote" data-netlify="true" netlify-honeypot="bot-field" hidden>'
-            f'<input name="bot-field">{inputs}</form>\n'
+            f'<input name="bot-field">{LEAD_SUBJECT}{inputs}</form>\n'
         )
     if route["id"] in QUOTE_FORMS:
         inputs = "".join(f'<input name="{f}">' for f in QUOTE_FIELDS)
         out += (
             f'<form name="{QUOTE_FORMS[route["id"]]}" data-netlify="true" netlify-honeypot="bot-field" hidden>'
-            f'<input name="bot-field">{inputs}</form>\n'
+            f'<input name="bot-field">{LEAD_SUBJECT}{inputs}</form>\n'
         )
     return out
 

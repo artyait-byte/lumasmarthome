@@ -26,7 +26,7 @@ Outside
 
 Stand back far enough to show the whole window, the wall around it and the ceiling. If you know the width, write it down. A guess is fine.
 
-We reply within two business days with the shade type and fabric we would use, how it would be powered, and a price range. It is free, and nobody comes to the house until you ask.
+We reply in 1 to 2 business days with the shade type and fabric we would use, how it would be powered, and a price range. It is free, and nobody comes to the house until you ask.
 
 The final price comes after we measure.
 
@@ -46,7 +46,7 @@ East 7 am to 1:30 pm 7:30 am to 12 pm 5% screen, with blackout behind it in a be
 
 Southeast 7 am to 1:30 pm 7:30 am to 3 pm 5% screen. 3% if you work facing the glass.
 
-South 12 pm to 3 pm 7:30 am to 5:30 pm 5% screen. A roof overhang does much of the work in summer, less in winter.
+South 12 pm to 3 pm 7:30 am to 5:30 pm 3% to 5% screen. A roof overhang does much of the work in summer, less in winter.
 
 Southwest 1:30 pm to 8 pm 10 am to 5:30 pm 3% screen. Consider an exterior screen on a lanai.
 
@@ -60,13 +60,13 @@ Solar screen fabric is sold by openness: the share of the cloth that is holes. T
 
 **1%** Strongest glare control. You see shapes outside, not detail. For a TV wall or a desk facing west.
 
-**3%** The usual choice for west and southwest glass. You keep the view and lose most of the glare.
+**3%** The middle ground for west and southwest glass. You keep the view and lose most of the glare.
 
 **5%** More view, more light. For south and east glass, or rooms under a deep lanai.
 
 **10%** Mostly view. Takes the edge off a bright sky but does little against a low sun.
 
-Dark cloth gives a clearer view out; light cloth reflects more heat. No solar screen gives privacy at night with the lights on, so bedrooms and street-side rooms need a second shade behind it.
+Dark cloth gives a clearer view out. Light cloth reflects more heat, but very light cloth can glow in direct sun and cause glare of its own. No solar screen gives privacy at night with the lights on, so bedrooms and street-side rooms need a second shade behind it.
 
 ## Interior shades, exterior screens and blackout
 
@@ -86,7 +86,7 @@ On Siesta Key, Lido Key, Bird Key and Longboat Key, salt and wind are part of th
 
 ### What do motorized shades cost in Sarasota?
 
-It depends on the size and number of windows, the fabric, the motor and how each shade gets power. Send photos of your windows with the form on this page and we reply with a price range within two business days. The final price comes after we measure.
+It depends on the size and number of windows, the fabric, the motor and how each shade gets power. Send photos of your windows with the form on this page and we reply with a price range in 1 to 2 business days. The final price comes after we measure.
 
 ### What is the difference between motorized shades and motorized blinds?
 

@@ -45,7 +45,7 @@ export default async (req) => {
   const p = body.payload || body, d = p.data || {};
   if (d["bot-field"]) return new Response("spam ignored");
   const lead = { ...d, id: p.id || "", form: p.form_name || d["form-name"] || "", systems: list(d.systems), page: d.source_page || d.page || "" };
-  for (const k of ["ip", "user_agent", "bot-field", "form-name"]) delete lead[k];
+  for (const k of ["ip", "user_agent", "bot-field", "form-name", "subject"]) delete lead[k];
   // Uploaded files arrive as {url, filename, …}. Pass plain links, and repeat them
   // in the message so they are visible even where the CRM has no photo field.
   const photos = Object.keys(d).filter((k) => /^photo\d+$/.test(k)).map((k) => {
