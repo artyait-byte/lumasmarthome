@@ -365,10 +365,11 @@ CITY_SERVICES = [
     {
         "city": "sarasota",
         "service": "shading",
+        "layout": "sun",  # SunShadesPage in js/app.js
         "h1": "Motorized shades in Sarasota",
         "title": "Motorized Shades Sarasota FL | Lutron Sivoia & Somfy | LUMA",
         "description": "Motorized window treatments for Sarasota gulf glare: solar screens, blackout, Lutron Sivoia QS and Somfy, programmed to the hour of the day.",
-        "lede": "Sarasota's problem is not 'windows.' It is west and southwest glass that cooks the living room from 3 p.m. on, plus HOA rules about what the street is allowed to see. Motorized shades are the architectural answer; a stick-on film is not.",
+        "lede": "Low afternoon sun is the hard part of shading a house here. We measure, supply and install motorized roller shades, blackout shades, drapery and lanai screens, on Lutron or Somfy motors. Set your window below and see what it is up against.",
         "paragraphs": [
             "We layer solar screen for daytime view, blackout for sleep, and drapery where the designer wants cloth. Lutron Sivoia when the lighting is already Lutron; Somfy when the openings, pockets, or budget say so. Both get astronomical clocks and keypad scenes so you are not herding remotes at sunset.",
             "Siesta, Lido, and Bird Key add salt and wind. Outdoor-rated motors and fabrics are in the spec, not an afterthought. We measure twice because gulf-front out-of-square openings are the rule.",
@@ -401,7 +402,12 @@ CITY_SERVICES = [
                             'Island homes have their own pages: [motorized shades on Siesta '
                             'Key](sa-siesta-key-shading) and [motorized shades on Longboat '
                             'Key](sa-longboat-key-shading).']}],
-        "faq": [   {   'q': 'What is the difference between motorized shades and motorized blinds?',
+        "faq": [   {   'q': 'What do motorized shades cost in Sarasota?',
+                'a': 'It depends on the size and number of windows, the fabric, the motor and how each '
+                     'shade gets power. Send photos of your windows with the form on this page and we '
+                     'reply with a price range within two business days. The final price comes after we '
+                     'measure.'},
+            {   'q': 'What is the difference between motorized shades and motorized blinds?',
                 'a': 'Shades are fabric that rolls or folds; blinds have slats that tilt. For Gulf Coast '
                      'glare we usually recommend roller shades with a solar-screen fabric, because they '
                      'keep the view and are simpler to motorize and maintain.'},

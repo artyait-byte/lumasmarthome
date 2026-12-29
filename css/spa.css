@@ -1407,15 +1407,15 @@ body{font-size:16px;line-height:1.5}
 .dropdown-wrap{top:95px}
 
 /* over a dark hero: white type, translucent ghost pill */
-#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child) .nav-shell:not(.nav--solid){color:#fff}
-#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child) .nav-shell:not(.nav--solid) .nav-link,
-#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child) .nav-shell:not(.nav--solid) .logo-luma,
-#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child) .nav-shell:not(.nav--solid) .logo-sub{color:#fff}
-#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child) .nav-shell:not(.nav--solid) .nav-pill--ghost{background:rgba(255,255,255,.13);color:#fff}
-#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child) .nav-shell:not(.nav--solid) .nav-burger span{background:#fff}
+#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child, .page > .sx-hero:first-child) .nav-shell:not(.nav--solid){color:#fff}
+#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child, .page > .sx-hero:first-child) .nav-shell:not(.nav--solid) .nav-link,
+#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child, .page > .sx-hero:first-child) .nav-shell:not(.nav--solid) .logo-luma,
+#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child, .page > .sx-hero:first-child) .nav-shell:not(.nav--solid) .logo-sub{color:#fff}
+#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child, .page > .sx-hero:first-child) .nav-shell:not(.nav--solid) .nav-pill--ghost{background:rgba(255,255,255,.13);color:#fff}
+#root > div:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child, .page > .sx-hero:first-child) .nav-shell:not(.nav--solid) .nav-burger span{background:#fff}
 /* no hero under it: the page starts below the bar and the bar is solid */
-#root > div:not(:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child)) .nav-shell{background:var(--cream);box-shadow:0 1px 0 var(--cream2)}
-#root > div:not(:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child)) .page{padding-top:95px}
+#root > div:not(:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child, .page > .sx-hero:first-child)) .nav-shell{background:var(--cream);box-shadow:0 1px 0 var(--cream2)}
+#root > div:not(:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child, .page > .sx-hero:first-child)) .page{padding-top:95px}
 .nav-shell.nav--solid{background:var(--cream);box-shadow:0 1px 0 var(--cream2)}
 /* the heroes already carry a 56px top pad in the reference; make it clear the bar */
 .fx-hero{padding-top:95px}
@@ -1440,7 +1440,7 @@ body{font-size:16px;line-height:1.5}
   .nav-mobile-head{height:72px}
   .fx-hero{padding-top:72px}
   .lit-hero-wrap,.th-hero.page-head{padding-top:72px!important}
-  #root > div:not(:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child)) .page{padding-top:72px}
+  #root > div:not(:has(.page > .fx-hero:first-child, .page > .lit-hero-wrap:first-child, .page > .th-hero.page-head:first-child, .page > .fx-work-hero:first-child, .page > .sx-hero:first-child)) .page{padding-top:72px}
 }
 /* the open panel sits inside the shell; it must not inherit the over-hero white */
 .nav-mobile-panel,.nav-mobile-panel .logo-luma,.nav-mobile-panel .logo-sub,.nav-mobile-panel .nav-mobile-close,.nav-mobile-panel .nav-mobile-row{color:var(--dark)!important}
@@ -2496,3 +2496,121 @@ details.pq-bom li b{color:#fff;font-weight:500;white-space:nowrap}
 @media (max-width:767px){.pk-grid--four{grid-template-columns:1fr}}
 .rs-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:28px}
 .rs-actions .rs-call{margin:0;min-width:240px}
+
+/* ── SARASOTA SHADES (.sx, SunShadesPage in js/app.js) ──
+   Its own look on purpose: one grotesque with a width axis, white paper, gulf
+   water, and yellow kept for the sun and for the one action. */
+.sx{--ink:#10262D;--sub:#475D64;--water:#0E3A46;--sun:#F5B81C;--mist:#E9F0EF;--line:#C6D3D2;background:#fff;color:var(--ink);font-family:'Archivo',Arial,sans-serif;font-size:18px;line-height:1.55}
+.sx-wrap{max-width:1280px;margin:0 auto;padding:0 40px}
+.sx h1,.sx h2,.sx h3{font-family:inherit;font-weight:600;font-stretch:112%;letter-spacing:-.018em;line-height:1.08;text-wrap:balance}
+.sx h1{font-size:clamp(2.3rem,4.6vw,3.9rem)}
+.sx h2{font-size:clamp(1.65rem,2.7vw,2.4rem)}
+.sx p a:not(.sx-btn),.sx .inline-link{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;font-weight:inherit;border:0}
+.sx button:focus-visible,.sx a:focus-visible,.sx summary:focus-visible,.sx input:focus-visible,.sx select:focus-visible,.sx textarea:focus-visible,.sx-add:focus-within{outline:3px solid #2A8FA3;outline-offset:2px}
+.sx-btn{display:inline-block;background:var(--sun);color:var(--ink);font-family:inherit;font-weight:600;font-size:17px;line-height:1.2;padding:15px 22px;border-radius:4px;transition:background .15s}
+.sx-btn:hover{background:#FFCB3D}
+.sx-btn:disabled{opacity:.65;cursor:wait}
+.sx-hero{background:var(--water);color:#fff;padding:112px 0 48px}
+.sx-top{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:end;margin-bottom:32px}
+.sx-top p{color:#D3E2E4;margin-bottom:18px;max-width:54ch}
+.sx-tool{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(290px,1fr);grid-template-areas:"draw read" "draw controls";grid-template-rows:auto 1fr;column-gap:36px}
+.sx-draw{grid-area:draw}
+.sx-svg{display:block;width:100%;height:auto}
+.sx-read{grid-area:read;min-height:142px}
+.sx-read-h{font-size:clamp(1.5rem,2.3vw,2rem);font-weight:600;font-stretch:112%;letter-spacing:-.015em;line-height:1.12;color:var(--sun);margin-bottom:8px}
+.sx-read p:last-child{color:#D3E2E4;font-size:16px;line-height:1.45}
+.sx-controls{grid-area:controls;display:grid;grid-template-columns:auto 1fr;gap:18px 24px;align-content:start}
+.sx-controls .sx-side:last-child{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px 24px}
+.sx-controls fieldset{border:0;min-width:0}
+.sx-controls legend,.sx-hour span{font-size:15px;color:#D3E2E4;margin-bottom:7px;padding:0;display:block}
+.sx-hour b{color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
+.sx-compass>div{display:grid;grid-template-columns:repeat(3,42px);gap:3px}
+.sx-compass span{background:rgba(255,255,255,.16);margin:9px}
+.sx-compass button,.sx-pick button{min-height:42px;font-size:15px;color:#fff;background:rgba(255,255,255,.1);border-radius:3px}
+.sx-compass button:hover,.sx-pick button:hover{background:rgba(255,255,255,.2)}
+.sx-compass button[aria-pressed=true],.sx-pick button[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:600}
+.sx-pick>div{display:flex;flex-wrap:wrap;gap:3px}
+.sx-pick button{padding:0 12px}
+.sx-hour{display:block;margin-bottom:12px}
+.sx-hour input{width:100%;height:28px;accent-color:var(--sun);cursor:pointer}
+.sx-quote{background:var(--mist);padding:80px 0;scroll-margin-top:70px}
+.sx-split{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:start}
+.sx-quote h2{margin-bottom:20px}
+.sx-quote p{margin-bottom:14px;max-width:52ch}
+.sx .sx-call a{font-weight:600}
+.sx-form{background:#fff;padding:28px;border-radius:4px;display:grid;gap:16px}
+.sx-form label>span{display:block;font-size:15px;color:var(--sub);margin-bottom:5px}
+.sx-form input:not([type=file]):not([type=hidden]),.sx-form select,.sx-form textarea{width:100%;font:inherit;font-size:17px;color:var(--ink);background:#fff;border:1px solid #8FA3A6;border-radius:3px;padding:10px 12px;min-height:46px}
+.sx-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sx-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.sx-photo{position:relative;aspect-ratio:1}
+.sx-photo img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+.sx-photo button{position:absolute;top:4px;right:4px;width:32px;height:32px;background:#fff;border-radius:3px;font-size:20px;line-height:1}
+.sx-add{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:112px;padding:8px;background:var(--mist);border:2px dashed #7F9A9E;border-radius:3px;cursor:pointer;line-height:1.25}
+.sx-add:first-child{grid-column:1/-1}
+.sx-add:hover{background:#DCE8E7}
+.sx-add input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.sx-form .sx-add span{margin:4px 0 0}
+.sx .sx-warn{color:#9B2C12;font-size:16px;margin:0}
+.sx-done h3{font-size:1.6rem}
+.sx-sec{padding:88px 0}
+.sx-intro{color:var(--sub);max-width:62ch;margin:14px 0 32px}
+.sx-table{width:100%;border-collapse:collapse;font-size:17px;line-height:1.4}
+.sx-table th,.sx-table td{text-align:left;vertical-align:top;padding:13px 20px 13px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.sx-table thead th{font-weight:400;color:var(--sub);font-size:15px;border-color:var(--ink)}
+.sx-table tbody th{font-weight:600;padding-left:12px;width:15%}
+.sx-table td:nth-child(2),.sx-table td:nth-child(3){width:21%}
+.sx-table tr.on>*{background:#FFF1CC}
+.sx-fabric{background:var(--mist)}
+.sx-weaves{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.sx-weaves svg{display:block;width:100%;height:auto;margin-bottom:12px}
+.sx-weaves figcaption{font-size:16px;line-height:1.45;color:var(--sub)}
+.sx-weaves b{display:block;color:var(--ink);font-size:1.5rem;font-stretch:112%;font-weight:600}
+.sx-note{max-width:70ch;margin-top:32px}
+.sx-notes{display:grid;gap:56px}
+.sx-notes>div{display:grid;grid-template-columns:1fr 1.7fr;gap:56px}
+.sx-notes h2{font-size:clamp(1.35rem,1.9vw,1.7rem)}
+.sx-notes p{max-width:66ch}
+.sx-notes p+p{margin-top:14px}
+.sx-faq{padding-top:0}
+.sx .fx-faq-item{border:0;border-top:1px solid var(--line);padding:0}
+.sx .fx-faq-item:last-child{border-bottom:1px solid var(--line)}
+.sx .fx-faq-item summary{font-family:inherit;font-size:19px;font-weight:600;line-height:1.35;padding:17px 0;color:var(--ink);cursor:pointer}
+.sx .fx-faq-item p{font-size:17px;line-height:1.55;color:var(--sub);padding:0 0 20px;margin:0;max-width:62ch}
+.sx-end{background:var(--sun);padding:36px 0}
+.sx-end .sx-wrap{display:flex;align-items:center;gap:20px 28px;flex-wrap:wrap}
+.sx-end p{font-size:clamp(1.35rem,2vw,1.75rem);font-weight:600;font-stretch:112%;letter-spacing:-.015em;margin-right:auto}
+.sx-end .sx-btn{background:var(--ink);color:#fff}
+.sx-end .sx-btn:hover{background:#1D3D47}
+.sx-tel{font-weight:600}
+#root>div:has(.page.sx) .nav-shell.nav--solid,#root>div:has(.page.sx) .related-links{background:#fff}
+@media (max-width:1080px){
+  .sx-tool{grid-template-columns:1fr;grid-template-areas:"draw" "read" "controls";row-gap:20px}
+  .sx-read{min-height:104px}
+  .sx-split{gap:40px}
+}
+@media (max-width:760px){
+  .sx{font-size:17px}
+  .sx-wrap{padding:0 20px}
+  .sx-hero{padding:96px 0 36px}
+  .sx-top,.sx-split,.sx-notes>div{grid-template-columns:1fr;gap:20px}
+  .sx-top{margin-bottom:24px}
+  .sx-draw{margin:0 -20px}
+  .sx-quote,.sx-sec{padding:56px 0}
+  .sx-faq{padding-top:0}
+  .sx-form{padding:20px 16px}
+  .sx-photos{grid-template-columns:repeat(2,1fr)}
+  .sx-weaves{grid-template-columns:1fr 1fr;gap:24px 14px}
+  .sx-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .sx-table,.sx-table tbody,.sx-table tr,.sx-table th,.sx-table td{display:block;width:auto!important}
+  .sx-table tr{padding:14px 12px;border-bottom:1px solid var(--line)}
+  .sx-table tbody th,.sx-table td{border:0;padding:0}
+  .sx-table tbody th{font-size:19px;margin-bottom:4px}
+  .sx-table td::before{content:attr(data-label) ": ";color:var(--sub)}
+  .sx-table td:last-child{margin-top:4px}
+  .sx-table td:last-child::before{content:none}
+}
+@media (max-width:420px){.sx-row{grid-template-columns:1fr}}
+#root>div:has(.page.sx) .related-links{padding-top:36px}
+#root>div:has(.page.sx) .nav-shell:not(.nav--solid) .nav-pill--solid{background:#fff;color:#10262D}
+#root>div:has(.page.sx) .nav-shell.nav--solid .nav-pill--solid{background:#0E3A46}
