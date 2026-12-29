@@ -21,9 +21,49 @@ The network has to be real. Whole-home audio on a consumer mesh is how you get d
 - One app, keypads optional
 - Wired backbone before wireless fills
 
+## Indoor zones, the lanai and the pool
+
+A zone is any space that can play its own music at its own volume. A typical Sarasota plan starts with the kitchen and great room, the primary suite, the lanai and the pool. In-ceiling speakers cover the rooms where people move around. A pair placed for the seating area works better where people sit and listen.
+
+Outdoors, more speakers at a lower volume beat two loud ones by the sliders. Coverage stays even around the pool, and the neighbors across the canal hear less of your playlist. Under-eave speakers handle the covered lanai, and landscape speakers take the open yard. Outdoor models and hardware are chosen for salt air, sun and storms.
+
+## Sonos, Sonance and what goes in the rack
+
+These names do different jobs. Sonance makes speakers that sit flush in the ceiling or wall and can be painted to match. Sonos is the app and the streaming, and its amplifiers can drive architectural speakers. In many homes the right answer is both: speakers you do not notice, and an app the family already knows.
+
+Amplifiers live in the rack with the network equipment, in conditioned space, not in a cabinet by the TV. Larger homes with many zones, or with video to distribute, may call for a matrix and a control system. We compare the options for your house before you choose. See [home automation in Sarasota](https://lumasmarthome.com/service-areas/sarasota/automation) for the control side.
+
+## Adding audio to a finished house
+
+Wired speakers need cable, and the best time to run it is before drywall. If you are building or remodeling, read [what to pre-wire in a new build](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota) and include the lanai, because conduit is easy to add then and hard to add later.
+
+In a finished home we look at attic access and interior walls first. Ground-floor rooms under a second story are the difficult ones, and wireless speakers are sometimes the sensible choice there. Either way the system depends on [the home network](https://lumasmarthome.com/service-areas/sarasota/networking). [Waterfront Family Home](https://lumasmarthome.com/work/waterfront-family-home) shows Sonos in-ceiling audio and a UniFi network working together.
+
 [Audio & video overview →](https://lumasmarthome.com/audio) · [Everything in Sarasota →](https://lumasmarthome.com/service-areas/sarasota)
 
 ![Whole-home audio](https://lumasmarthome.com/assets/photos/hero-audio-hifi.webp?v=21)
+
+## Audio & video in Sarasota: common questions
+
+### Can I use Sonos with in-ceiling speakers?
+
+Yes. A Sonos amplifier in the rack drives passive in-ceiling or outdoor speakers, and each zone appears in the Sonos app next to any Sonos speakers you already own.
+
+### How many audio zones does a house need?
+
+Count the places where you want different music or a different volume, not the number of rooms. Kitchen and great room, primary suite, lanai and pool are a common start. Wiring for more zones than you need on day one keeps the option open.
+
+### Do outdoor speakers survive on the Gulf Coast?
+
+Speakers built for outdoor use do, if they are placed and mounted with salt, sun and storms in mind. Indoor speakers under a lanai roof do not last, because humidity reaches them too.
+
+### Can whole-home audio be installed without opening walls?
+
+Sometimes. With attic access above the room, cable can usually be run with little or no patching. Where there is no route, we use wireless speakers and tell you what you give up.
+
+### Will the TV sound play through the same speakers?
+
+It can. We plan for it early, because TV sound has to stay in sync with the picture and that affects which amplifier and connection the room gets.
 
 Sarasota · Audio & video
 

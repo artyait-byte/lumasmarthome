@@ -1,5 +1,5 @@
 ---
-title: "Color-Changing Roofline | Permanent Lighting Case Study | LUMA"
+title: "Color-Changing Roofline | Lighting Case Study | LUMA"
 description: "Permanent colour-changing lights under the eaves of a two-story home: Wi-Fi control from a phone, schedules, and a red-and-green December preset. With video."
 url: https://lumasmarthome.com/work/color-changing-roofline
 ---

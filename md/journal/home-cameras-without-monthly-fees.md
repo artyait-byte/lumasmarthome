@@ -4,6 +4,22 @@ description: "Why LUMA specs UniFi Protect instead of doorbell brands that charg
 url: https://lumasmarthome.com/journal/home-cameras-without-monthly-fees
 ---
 
+[← All notes](https://lumasmarthome.com/journal)
+
+Security September 24, 2026
+
+# Cameras you own, footage you keep
+
+Seasonal Gulf Coast homes should not pay a subscription all summer to watch an empty lot.
+
+![Cameras you own, footage you keep](https://lumasmarthome.com/assets/photos/hero-security-v2.webp?v=21)
+
+The default 'home camera' pitch is a cute doorbell, a cloud, and a price that returns every month. For a Siesta lock-and-leave or a Longboat seasonal house, that is rent on an empty driveway. We spec UniFi Protect: PoE cameras, a recorder in a closet you own, remote view when you want it.
+
+## Placement is the product
+
+Sunset glare on Bird Key and foliage on a Manatee lot will beat a camera that was drawn in plan view. We walk the property. We will also tell you where a camera is wasted because the HOA or the neighbor angle makes it pointless.
+
 ## More from the journal
 
 [![Smart home for snowbirds in Florida: running a seasonal house from up north](https://lumasmarthome.com/assets/photos/live/a-away.webp?v=21)](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)

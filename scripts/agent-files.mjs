@@ -7,10 +7,14 @@
       carries "Accept: text/markdown"; the MCP endpoint reads it too.
    2. llms.txt — site summary + every page with its description.
    3. agent-pages.json — path, title, description, kind for the MCP list tool.
+   4. sitemap.xml <lastmod> — the day the page's own text last changed, kept in
+      scripts/lastmod.json (path → hash + date). Commit that file after a build:
+      if it is stale, every Netlify build stamps the changed pages with its date.
    Any failure exits non-zero: Netlify keeps the previous deploy. */
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import vm from 'node:vm';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -62,15 +66,23 @@ function toMarkdown(html) {
   return s;
 }
 
+// What counts as a change: title, description and the page's own copy. Not the
+// link lists under it, which move whenever another page is added, and not ?v=.
+const contentHash = ({ title, description, body }) => createHash('sha256').update(
+  [title, description, body.split(/\n## More from the journal|\nKeep reading\n/)[0].replace(/\?v=\w+/g, '')].join('\n'),
+).digest('hex').slice(0, 12);
+
 rmSync(join(ROOT, 'md'), { recursive: true, force: true });
 const pages = [];
 for (const p of paths) {
   const file = fileFor(p);
   if (!existsSync(file)) throw new Error(`sitemap path ${p} has no file ${file}`);
   const html = readFileSync(file, 'utf8');
-  const start = html.indexOf('<section', html.indexOf('<div id="root">'));
+  // From the page wrapper, not the first <section>: a journal post is an
+  // <article> that comes before any section.
+  const start = html.search(/<div class="page[ "]/);
   const end = html.indexOf('<footer', start);
-  if (start < 0 || end < 0) throw new Error(`${p}: no <section>…<footer> in the prerendered page`);
+  if (start < 0 || end < 0) throw new Error(`${p}: no <div class="page">…<footer> in the prerendered page`);
   const r = byPath[p] || {};
   const title = r.title || ent((html.match(/<title>([^<]*)<\/title>/) || [])[1] || p);
   const description = r.description || ent((html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '');
@@ -78,9 +90,23 @@ for (const p of paths) {
   const md = `---\ntitle: ${JSON.stringify(title)}\ndescription: ${JSON.stringify(description)}\nurl: ${SITE}${p}\n---\n\n${body}\n\n---\n\n${NAP.name} · ${NAP.locality}, ${NAP.region} · ${NAP.telephoneDisplay} · ${NAP.email} · ${NAP.hours}\n`;
   mkdirSync(dirname(mdFor(p)), { recursive: true });
   writeFileSync(mdFor(p), md);
-  pages.push({ path: p, url: SITE + p, title, description, kind: r.kind || 'page', words: body.split(/\s+/).length });
+  pages.push({ path: p, url: SITE + p, title, description, kind: r.kind || 'page', words: body.split(/\s+/).length, body });
 }
-writeFileSync(join(ROOT, 'agent-pages.json'), JSON.stringify(pages, null, 1));
+writeFileSync(join(ROOT, 'agent-pages.json'), JSON.stringify(pages.map(({ body, ...x }) => x), null, 1));
+
+// ----- sitemap lastmod --------------------------------------------------------
+const LM = join(ROOT, 'scripts/lastmod.json');
+const seen = existsSync(LM) ? JSON.parse(readFileSync(LM, 'utf8')) : {};
+const today = new Date().toISOString().slice(0, 10);
+const lastmod = {};
+for (const x of pages) {
+  const hash = contentHash(x);
+  lastmod[x.path] = seen[x.path]?.hash === hash ? seen[x.path] : { hash, date: today };
+}
+writeFileSync(LM, JSON.stringify(lastmod, null, 1) + '\n');
+writeFileSync(join(ROOT, 'sitemap.xml'), readFileSync(join(ROOT, 'sitemap.xml'), 'utf8')
+  .replace(/<loc>([^<]+)<\/loc>(\s*)<lastmod>[^<]*<\/lastmod>/g, (_, u, ws) =>
+    `<loc>${u}</loc>${ws}<lastmod>${lastmod[u.replace(SITE, '') || '/'].date}</lastmod>`));
 
 // ----- llms.txt -------------------------------------------------------------
 const GROUPS = [

@@ -206,6 +206,18 @@ Camera section v2: the seven camera pages rebuilt on the structure of the refere
 - **Camera pop-up** on every camera page (replaces the lead card there): 25 s / 55% scroll / exit intent, 7-day quiet after close, never after a send or while the inline form is used, never before the first scroll on phones. Offer "10% off installation labor" only in the pop-up and the mid-page band. Every `camera-quote` submission carries `offer=10-labor`; the pop-up sends `package=popup`.
 - **Request indexing after merge:** `/security`, then `/` (new link), `/service-areas/sarasota/security`.
 
+### Done on 2026-12-29 (branch claude/seo-audit)
+
+Full audit of the 69 sitemap URLs on a local build (production was not reachable from that session).
+
+- **Journal posts were missing from the AI copies.** `md/journal/*.md` (served for `Accept: text/markdown` and by `/mcp`) held only the "More from the journal" cards: the export started at the first `<section>`, and a post is an `<article>` before it. All 13 posts now carry their full text.
+- **Sitemap `lastmod` was the build date on every URL.** It is now the day the page's own copy last changed, kept in `scripts/lastmod.json` (first dates taken from git history). Run `npm run build` and commit that file with every content change.
+- **Sarasota theaters, audio, networking** (month 1 item): three sections and five FAQ each, FAQPage schema. Theaters H1 is now "Home theater installation in Sarasota".
+- Links from these pages to the Waterfront, Modern Residence, Urban Home and Spacious Modern cases. `/work/color-changing-roofline` title and `/work/urban-home` description brought into the length limits.
+- `js/seo-data.js` is written without indentation: 375 KB to 308 KB (about 2 KB less after gzip).
+- **Request indexing after merge:** `/service-areas/sarasota/theaters`, `/service-areas/sarasota/audio`, `/service-areas/sarasota/networking`.
+- **Owner to confirm:** `/budget` says "Sarasota area installations since 2016" and "Whole-home packages from $85k", while the first tier on the same page is $45k to $85k.
+
 ### Month by month (one gate per month; do not move on if the gate fails)
 
 | Month | Site (the Tuesday routine does this) | Owner, off-site | Gate at month end |

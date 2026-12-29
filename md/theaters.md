@@ -72,7 +72,7 @@ Tell us about the room: square footage, ceiling height, how you will use it. We 
 
 Keep reading
 
-[Home theater design in Sarasota](https://lumasmarthome.com/service-areas/sarasota/theaters)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[Home theater in Sarasota](https://lumasmarthome.com/journal/home-theater-sarasota)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
+[Home theater installation in Sarasota](https://lumasmarthome.com/service-areas/sarasota/theaters)[Sarasota smart home](https://lumasmarthome.com/service-areas/sarasota)[Home theater in Sarasota](https://lumasmarthome.com/journal/home-theater-sarasota)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

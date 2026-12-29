@@ -418,7 +418,7 @@ CITY_SERVICES = [
     {
         "city": "sarasota",
         "service": "theaters",
-        "h1": "Home theater design in Sarasota",
+        "h1": "Home theater installation in Sarasota",
         "title": "Home Theater Installation Sarasota FL | LUMA Smart Home",
         "description": "Dedicated cinema rooms and media suites in Sarasota — acoustics, sightlines, calibration, and seating. Designed from the walls out, not a TV on a console.",
         "lede": "A Sarasota 'theater' is often a bonus room with a projector someone bought online. We will tell you if that room can become a cinema, or if you are better with a serious media wall and proper acoustics — before you buy a screen that does not fit the throw.",
@@ -431,6 +431,36 @@ CITY_SERVICES = [
             "Acoustic design for Florida CBS and tile",
             "Lighting and shades tied to Play / Pause / Credits",
             "Measured calibration, files you keep",
+        ],
+        "sections": [
+            {
+                "h2": "Dedicated cinema, living-room theater or media room",
+                "text": [
+                    "A dedicated cinema is a room with one job: walls you can treat, a door that closes, seating on a riser and no window to fight. In Sarasota it is often a bonus room over the garage or an interior room with no gulf glass. A living-room theater keeps the great room as it is and hides the screen, the surrounds and the blackout shades until you press Movie. A media room sits between the two: a large display, proper speakers and enough soft surface that dialogue stays clear.",
+                    "The room decides which one you should build. We look at its dimensions, the ceiling height, where the doors and sliders are and what is on the other side of each wall, then tell you which version will hold up. The longer comparison is in [a home theater that survives Florida construction](journal-theater-sarasota).",
+                ],
+            },
+            {
+                "h2": "How a home theater installation runs",
+                "text": [
+                    "Seating comes first, because screen size follows the distance from the main seat, and speaker positions follow the screen. Next come the wire runs, the projector or display location, and ventilation for the equipment. In a remodel or a new build that work happens before drywall. In a finished house we look for a route through the attic, a closet or an interior wall before we suggest opening anything.",
+                    "Acoustic panels, speakers, screen and seating go in after paint. Then we measure the finished room, set levels, timing and equalization, and calibrate the picture for the light the room really has. You keep the calibration files.",
+                ],
+            },
+            {
+                "h2": "Lights, shades and sound on one button",
+                "text": [
+                    "A theater with five remotes does not get used. Movie lowers the shades, takes the lights down and starts the right source. Pause brings up enough light to find the kitchen. The scenes run on the same [Lutron lighting](sa-sarasota-lighting) and [motorized shades](sa-sarasota-shading) as the rest of the house, so there is nothing extra to learn.",
+                    "For finished rooms, see [Urban Home](case-urban), built around Bowers & Wilkins and a 7.1.2 Dolby Atmos layout, and [Modern Residence](case-modern), with an entertainment room and four more AV zones.",
+                ],
+            },
+        ],
+        "faq": [
+            {"q": "Can a bonus room over the garage become a home theater?", "a": "Often, yes. We check the ceiling height, the slope of the roof line, the door and how sound reaches the bedrooms next to it. If the room cannot hold a proper screen and seating distance, we will say so and suggest a media room instead."},
+            {"q": "Is a projector or a large TV better for a Sarasota living room?", "a": "In a bright room with sliders, a large TV usually looks better during the day. A projector needs the light under control, so it suits a dedicated room or a living room with blackout shades. We decide after seeing the room at the hour you will use it."},
+            {"q": "Do I need Dolby Atmos?", "a": "Not always. Atmos adds speakers overhead, and it works best when the ceiling height and seating leave room for them. In a small or low room, a well-placed and calibrated surround system can be the better use of the budget."},
+            {"q": "What does a home theater cost in Sarasota?", "a": "It depends on the room, the screen, the seating and how much acoustic treatment the space needs. The [budget calculator](budget-calculator) gives a range for the whole house, and after a walkthrough you get a line-item proposal."},
+            {"q": "Can you improve a theater someone else installed?", "a": "Yes. We start by measuring the room as it is. Speaker positions, bass and calibration are often worth fixing before any equipment is replaced."},
         ],
     },
     {
@@ -450,6 +480,36 @@ CITY_SERVICES = [
             "One app, keypads optional",
             "Wired backbone before wireless fills",
         ],
+        "sections": [
+            {
+                "h2": "Indoor zones, the lanai and the pool",
+                "text": [
+                    "A zone is any space that can play its own music at its own volume. A typical Sarasota plan starts with the kitchen and great room, the primary suite, the lanai and the pool. In-ceiling speakers cover the rooms where people move around. A pair placed for the seating area works better where people sit and listen.",
+                    "Outdoors, more speakers at a lower volume beat two loud ones by the sliders. Coverage stays even around the pool, and the neighbors across the canal hear less of your playlist. Under-eave speakers handle the covered lanai, and landscape speakers take the open yard. Outdoor models and hardware are chosen for salt air, sun and storms.",
+                ],
+            },
+            {
+                "h2": "Sonos, Sonance and what goes in the rack",
+                "text": [
+                    "These names do different jobs. Sonance makes speakers that sit flush in the ceiling or wall and can be painted to match. Sonos is the app and the streaming, and its amplifiers can drive architectural speakers. In many homes the right answer is both: speakers you do not notice, and an app the family already knows.",
+                    "Amplifiers live in the rack with the network equipment, in conditioned space, not in a cabinet by the TV. Larger homes with many zones, or with video to distribute, may call for a matrix and a control system. We compare the options for your house before you choose. See [home automation in Sarasota](sa-sarasota-automation) for the control side.",
+                ],
+            },
+            {
+                "h2": "Adding audio to a finished house",
+                "text": [
+                    "Wired speakers need cable, and the best time to run it is before drywall. If you are building or remodeling, read [what to pre-wire in a new build](journal-prewire-lwr) and include the lanai, because conduit is easy to add then and hard to add later.",
+                    "In a finished home we look at attic access and interior walls first. Ground-floor rooms under a second story are the difficult ones, and wireless speakers are sometimes the sensible choice there. Either way the system depends on [the home network](sa-sarasota-networking). [Waterfront Family Home](case-waterfront) shows Sonos in-ceiling audio and a UniFi network working together.",
+                ],
+            },
+        ],
+        "faq": [
+            {"q": "Can I use Sonos with in-ceiling speakers?", "a": "Yes. A Sonos amplifier in the rack drives passive in-ceiling or outdoor speakers, and each zone appears in the Sonos app next to any Sonos speakers you already own."},
+            {"q": "How many audio zones does a house need?", "a": "Count the places where you want different music or a different volume, not the number of rooms. Kitchen and great room, primary suite, lanai and pool are a common start. Wiring for more zones than you need on day one keeps the option open."},
+            {"q": "Do outdoor speakers survive on the Gulf Coast?", "a": "Speakers built for outdoor use do, if they are placed and mounted with salt, sun and storms in mind. Indoor speakers under a lanai roof do not last, because humidity reaches them too."},
+            {"q": "Can whole-home audio be installed without opening walls?", "a": "Sometimes. With attic access above the room, cable can usually be run with little or no patching. Where there is no route, we use wireless speakers and tell you what you give up."},
+            {"q": "Will the TV sound play through the same speakers?", "a": "It can. We plan for it early, because TV sound has to stay in sync with the picture and that affects which amplifier and connection the room gets."},
+        ],
     },
     CAMERA_ROWS["sarasota/security"],
     {
@@ -468,6 +528,36 @@ CITY_SERVICES = [
             "Cat6A during remodel or new construction",
             "Segmented cameras and guests",
             "Documented rack, not a nest of adapters",
+        ],
+        "sections": [
+            {
+                "h2": "Why Wi-Fi fails in Sarasota houses",
+                "text": [
+                    "Many Sarasota homes have concrete block exterior walls, and block absorbs Wi-Fi far more than wood framing and drywall. The faster bands suffer most. Coated impact glass and large mirrors get in the way too. That is why the signal looks fine next to the router and disappears on the lanai.",
+                    "A second mesh unit does not always help. If it sits where the signal is already weak, it repeats a weak signal. Access points wired back to the switch avoid the problem, because each one has a full-speed connection of its own.",
+                ],
+            },
+            {
+                "h2": "What a UniFi home network includes",
+                "text": [
+                    "The gateway, a PoE switch and the patch panel go in a rack in conditioned space. Access points go on ceilings where the coverage plan puts them, including the lanai if you work or stream out there. TVs, desks and streaming boxes get a cable wherever one can reach, which leaves the wireless for phones and tablets.",
+                    "Cameras, guests and smart devices sit on separate networks, so a cheap plug cannot reach your laptop. A UPS carries the rack through short outages, and a cellular backup can keep alerts and remote access working when the main line drops. That matters if the house is empty in [hurricane season](journal-hurricane-smart-home).",
+                ],
+            },
+            {
+                "h2": "New construction, remodels and finished homes",
+                "text": [
+                    "Before drywall, we run Cat6A to access points, TVs, desks, cameras and shade locations, and label every cable at both ends. The full list is in [the pre-wire guide for new builds](journal-prewire-lwr).",
+                    "In a finished house we survey first, then use the attic, closets and interior walls to reach the places that matter most. A few well-placed wired access points often fix a house that several mesh units could not. [Spacious Modern](case-spacious) and [Waterfront Family Home](case-waterfront) both run on UniFi networks we installed.",
+                ],
+            },
+        ],
+        "faq": [
+            {"q": "How many Wi-Fi access points does my house need?", "a": "It depends on the walls more than the square footage. A block house with a detached garage or a deep lanai needs more than an open wood-framed one of the same size. We plan the positions from your floor plan and check coverage after installation."},
+            {"q": "Is UniFi better than a mesh kit?", "a": "For a small apartment, a mesh kit can be enough. In a larger or block-built house with cameras, audio and many devices, UniFi has two advantages: the access points are wired, and the whole network is managed in one place."},
+            {"q": "Can I keep my current internet provider?", "a": "Yes. The network works with the service you already have. The provider's modem or fiber box usually stays, and the UniFi gateway takes over routing and Wi-Fi behind it."},
+            {"q": "Is there a monthly fee for UniFi?", "a": "No subscription is needed to run the network or manage it from the app. You pay your internet provider as before. A cellular backup line, if you add one, has its own data plan."},
+            {"q": "Can you fix the network without replacing everything?", "a": "Often. We check the cabling and equipment you have first. Good cable is worth keeping, and sometimes the main problem is where the router sits."},
         ],
     },
     {
