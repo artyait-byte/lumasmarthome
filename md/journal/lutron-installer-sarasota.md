@@ -4,6 +4,35 @@ description: "When RadioRA 3 is enough, when Sarasota homes need HomeWorks or Ke
 url: https://lumasmarthome.com/journal/lutron-installer-sarasota
 ---
 
+[← All notes](https://lumasmarthome.com/journal)
+
+Lighting September 3, 2026
+
+# Choosing Lutron in a Sarasota house
+
+Most finished Sarasota houses need an overlay, not a processor palace. Here is how we decide.
+
+![Choosing Lutron in a Sarasota house](https://lumasmarthome.com/assets/photos/lighting-lutron-hero.webp?v=21)
+
+Lutron is the lighting spine we trust on the Gulf Coast: keypads that still make sense if the phone is dead, dimming that does not buzz, and a dealer network that will still exist when the consumer hub of the year does not. The useful question is not whether to use Lutron but which Lutron, and that depends on the house you already have.
+
+## RadioRA 3 for the house that already exists
+
+If the electrical is closed and you are tired of a wall of dimmers, RadioRA 3 is usually the honest job. We replace the controls, add occupancy where hallways deserve it, and put the lanai on the same scene as the kitchen. You get phone control without fishing a HomeWorks processor into a closet that cannot cool it.
+
+## HomeWorks and Ketra when the architecture is doing the work
+
+Deep remodels, new construction, and rooms where color temperature is part of the design — Ketra, or a HomeWorks enclosure with a real load schedule. That is a different drawing set, coordinated with the lighting designer and the electrician before drywall. We will not upsell it onto a 2,400 sq ft condo because the pitch sounds premium.
+
+## What should be on the paper
+
+- Every keypad, load, and processor — priced
+- Which elevations get warm-dim or Ketra, and why
+- How landscape and path lighting join interior scenes
+- Who programs Good morning / Away / Evening, and how you change it later
+
+Installed and programmed by our Lutron-certified team. LUMA is a Lutron Preferred Pro. We spec the system and stay after the install. More on [lighting control in Sarasota](https://lumasmarthome.com/service-areas/sarasota/lighting), or [start a project](https://lumasmarthome.com/contact).
+
 ## More from the journal
 
 [![Smart home for snowbirds in Florida: running a seasonal house from up north](https://lumasmarthome.com/assets/photos/live/a-away.webp?v=21)](https://lumasmarthome.com/journal/smart-home-snowbirds-florida)

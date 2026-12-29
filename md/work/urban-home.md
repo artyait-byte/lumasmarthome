@@ -1,6 +1,6 @@
 ---
 title: "Urban Home | Bowers & Wilkins Case Study | LUMA"
-description: "An urban residence built around Bowers & Wilkins, a 7.1.2 Atmos array, landscape audio, and a UniFi network."
+description: "An urban residence built around Bowers & Wilkins, a 7.1.2 Dolby Atmos array, landscape audio, and a UniFi network."
 url: https://lumasmarthome.com/work/urban-home
 ---
 
