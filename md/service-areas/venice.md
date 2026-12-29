@@ -46,7 +46,7 @@ Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 ## What we install in Venice
 
-[Smart lighting control](https://lumasmarthome.com/lighting), [Motorized window treatments](https://lumasmarthome.com/shading), [Home theater design](https://lumasmarthome.com/theaters), [Whole-home audio](https://lumasmarthome.com/audio), [Security & cameras](https://lumasmarthome.com/security), [Wi-Fi & structured cabling](https://lumasmarthome.com/networking), [Business security cameras](https://lumasmarthome.com/security), [Home automation](https://lumasmarthome.com/automation).
+[Smart lighting control](https://lumasmarthome.com/lighting), [Motorized window treatments](https://lumasmarthome.com/service-areas/venice/shading), [Home theater design](https://lumasmarthome.com/theaters), [Whole-home audio](https://lumasmarthome.com/audio), [Security & cameras](https://lumasmarthome.com/security), [Wi-Fi & structured cabling](https://lumasmarthome.com/networking), [Business security cameras](https://lumasmarthome.com/security), [Home automation](https://lumasmarthome.com/automation).
 
 ## Areas we serve
 
@@ -60,7 +60,7 @@ Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 
-[Permanent vs seasonal lighting](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)[New homes in Venice](https://lumasmarthome.com/service-areas/new-homes-venice)[New homes in Nokomis](https://lumasmarthome.com/service-areas/new-homes-nokomis)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Start a project](https://lumasmarthome.com/contact)
+[Permanent vs seasonal lighting](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)[Motorized shades in Venice and Nokomis Beach](https://lumasmarthome.com/service-areas/venice/shading)[New homes in Venice](https://lumasmarthome.com/service-areas/new-homes-venice)[New homes in Nokomis](https://lumasmarthome.com/service-areas/new-homes-nokomis)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

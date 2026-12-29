@@ -28,6 +28,14 @@ Reply time
 
 A price range in 1 to 2 business days from photos or a plan
 
+## One press, every shade
+
+The same room through one day. Shades come down on the bright side, lift for sunset, and close for the night. Lights follow on the same keypad.
+
+Illustration of the system, not a finished project.
+
+Get a price range
+
 ## See how far the sun reaches into your room
 
 Pick the side your glass faces and the hour. The drawing uses the real position of the sun over Sarasota.

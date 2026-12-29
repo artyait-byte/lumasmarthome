@@ -46,7 +46,7 @@ Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 ## What we install in Lakewood Ranch
 
-[Smart lighting control](https://lumasmarthome.com/lighting), [Motorized window treatments](https://lumasmarthome.com/shading), [Home theater design](https://lumasmarthome.com/theaters), [Whole-home audio](https://lumasmarthome.com/audio), [Security & cameras](https://lumasmarthome.com/security), [Wi-Fi & structured cabling](https://lumasmarthome.com/networking), [Business security cameras](https://lumasmarthome.com/security), [Home automation](https://lumasmarthome.com/automation).
+[Smart lighting control](https://lumasmarthome.com/lighting), [Motorized window treatments](https://lumasmarthome.com/service-areas/lakewood-ranch/shading), [Home theater design](https://lumasmarthome.com/theaters), [Whole-home audio](https://lumasmarthome.com/audio), [Security & cameras](https://lumasmarthome.com/security), [Wi-Fi & structured cabling](https://lumasmarthome.com/networking), [Business security cameras](https://lumasmarthome.com/security), [Home automation](https://lumasmarthome.com/automation).
 
 ## Areas we serve
 
@@ -60,7 +60,7 @@ Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 
-[Smart home pre-wire for a new build](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)[Permanent vs seasonal lighting](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)[New homes in Lakewood Ranch](https://lumasmarthome.com/service-areas/new-homes-lakewood-ranch)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
+[Smart home pre-wire for a new build](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)[Permanent vs seasonal lighting](https://lumasmarthome.com/journal/permanent-outdoor-lighting-cost-sarasota)[Motorized shades in Lakewood Ranch](https://lumasmarthome.com/service-areas/lakewood-ranch/shading)[New homes in Lakewood Ranch](https://lumasmarthome.com/service-areas/new-homes-lakewood-ranch)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

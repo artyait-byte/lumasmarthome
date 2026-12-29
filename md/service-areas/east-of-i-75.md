@@ -234,7 +234,7 @@ The same way of working whether it is one tray ceiling or the whole floor.
 
 Hawkstone (M/I Homes, off State Road 72) · Skye Ranch: Cassia, Esplanade and The Towns · Grand Park · Windward and SkySail on the Fruitville Road corridor.
 
-[Smart lighting control](https://lumasmarthome.com/service-areas/east-of-i-75/lighting) · [Motorized window treatments](https://lumasmarthome.com/shading) · [Home theater design](https://lumasmarthome.com/theaters) · [Whole-home audio](https://lumasmarthome.com/audio) · [Security & cameras](https://lumasmarthome.com/security) · [Wi-Fi & structured cabling](https://lumasmarthome.com/networking) · [Business security cameras](https://lumasmarthome.com/security) · [Home automation](https://lumasmarthome.com/automation)
+[Smart lighting control](https://lumasmarthome.com/service-areas/east-of-i-75/lighting) · [Motorized window treatments](https://lumasmarthome.com/service-areas/east-of-i-75/shading) · [Home theater design](https://lumasmarthome.com/theaters) · [Whole-home audio](https://lumasmarthome.com/audio) · [Security & cameras](https://lumasmarthome.com/security) · [Wi-Fi & structured cabling](https://lumasmarthome.com/networking) · [Business security cameras](https://lumasmarthome.com/security) · [Home automation](https://lumasmarthome.com/automation)
 
 ## Frequently asked questions
 
@@ -280,7 +280,7 @@ Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 
-[LED cove and tray-ceiling lighting](https://lumasmarthome.com/service-areas/east-of-i-75/lighting)[LED cove lighting in a tray ceiling](https://lumasmarthome.com/journal/led-cove-lighting-tray-ceiling)[Smart home pre-wire for a new build](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)[Permanent outdoor lighting](https://lumasmarthome.com/permanent-lighting)[Case: colour-changing roofline](https://lumasmarthome.com/work/color-changing-roofline)[Start a project](https://lumasmarthome.com/contact)
+[Motorized shades for new homes east of I-75](https://lumasmarthome.com/service-areas/east-of-i-75/shading)[LED cove and tray-ceiling lighting](https://lumasmarthome.com/service-areas/east-of-i-75/lighting)[LED cove lighting in a tray ceiling](https://lumasmarthome.com/journal/led-cove-lighting-tray-ceiling)[Smart home pre-wire for a new build](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)[Permanent outdoor lighting](https://lumasmarthome.com/permanent-lighting)[Case: colour-changing roofline](https://lumasmarthome.com/work/color-changing-roofline)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

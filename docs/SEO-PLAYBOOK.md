@@ -85,6 +85,11 @@ Written 2026-10-15 from the Search Console export of 2026-10-13 (last 3 months) 
 | motorized shades sarasota · electric blinds sarasota · exterior shades sarasota | `/service-areas/sarasota/shading` |
 | motorized shades longboat key (exterior, blackout, window treatments) | `/service-areas/longboat-key/shading` |
 | motorized shades siesta key (blinds, roller, roman, screens) | `/service-areas/siesta-key/shading` |
+| motorized shades venice fl · nokomis beach · casey key · wellen park | `/service-areas/venice/shading` |
+| motorized shades anna maria island · holmes beach · bradenton beach | `/service-areas/anna-maria-island/shading` |
+| motorized shades lakewood ranch | `/service-areas/lakewood-ranch/shading` |
+| motorized shades new homes (Hawkstone, Skye Ranch, Grand Park, Windward, SkySail) | `/service-areas/east-of-i-75/shading` |
+| motorized shades bradenton · palmetto | `/service-areas/bradenton/shading` |
 | security camera installation sarasota · house security cameras sarasota fl | `/service-areas/sarasota/security` |
 | security cameras & video surveillance sarasota & manatee (regional hub, homes + businesses, whole UniFi Protect system) | `/security` (links down to the two detail pages; never targets "security camera installation sarasota fl") |
 | home automation sarasota fl | `/service-areas/sarasota/automation` |

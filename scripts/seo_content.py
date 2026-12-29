@@ -713,6 +713,169 @@ CITY_SERVICES = [
             {"q": "Do you install exterior lanai screens on Siesta Key?", "a": "Yes, with outdoor-rated motors and hardware, and with association approval when the building requires it."},
         ],
     },
+    {
+        "city": "venice",
+        "service": "shading",
+        "h1": "Motorized shades in Venice and Nokomis Beach",
+        "title": "Motorized Shades Venice & Nokomis Beach FL | LUMA",
+        "description": "Motorized roller shades, blackout and lanai screens in Venice, Nokomis Beach, Casey Key and Wellen Park. Lutron and Somfy, priced from photos.",
+        "photo": "/assets/photos/scenes/scene-evening.jpg",
+        "photo_alt": "Great room at dusk with the shades up and a lit pool behind the glass",
+        "lede": "Older cottages on Venice Island, Gulf-side houses at Nokomis Beach and Casey Key, new builds in Wellen Park: the sun is the same, the windows are not. We choose the motor and the mount for the house you have.",
+        "paragraphs": [
+            "In a finished house the usual answer is a roller shade with a battery or low-voltage motor. It mounts inside the window frame or on the wall above it, so the plaster stays closed. Solar-screen fabric goes in the living rooms and blackout in the bedrooms.",
+            "In a new house in Wellen Park or along Laurel Road we would rather be there before drywall. Then the shade can sit in a ceiling pocket with a cable to the motor, and nobody changes batteries later.",
+        ],
+        "bullets": [
+            "Solar screens for west and southwest glass",
+            "Blackout for bedrooms",
+            "Exterior screens for the lanai",
+            "A schedule for months when the house is empty",
+        ],
+        "sections": [
+            {"h2": "Nokomis Beach and Casey Key", "text": [
+                "On the Gulf side, salt air decides the hardware. Exterior screens get outdoor-rated motors and brackets, and they roll up before a storm. Indoors, a screen fabric takes the glare off the water and keeps the view.",
+            ]},
+            {"h2": "New homes in Wellen Park and on Laurel Road", "text": [
+                "Send us the floor plan before the walls close and we mark the pockets and cable runs on it. See [new homes in Venice and Wellen Park](sa-new-homes-venice) and [new homes in Nokomis](sa-new-homes-nokomis).",
+            ]},
+        ],
+        "faq": [
+            {"q": "Do you install motorized shades in Nokomis and on Casey Key?", "a": "Yes. Nokomis, Nokomis Beach, Casey Key, Venice Island, South Venice and Wellen Park are all in our service area."},
+            {"q": "Can you add motorized shades to an older Venice house without opening walls?", "a": "Usually yes. Battery motors need no wiring, and the shade mounts in the window frame or on the wall above it."},
+            {"q": "We go north for the summer. What should the shades do?", "a": "Close on the sunny sides on a schedule, so floors and furniture are covered. You can check and move them from your phone."},
+        ],
+    },
+    {
+        "city": "anna-maria-island",
+        "service": "shading",
+        "h1": "Motorized shades on Anna Maria Island",
+        "title": "Motorized Shades Anna Maria Island FL | LUMA",
+        "description": "Motorized shades and lanai screens for homes and rentals in Anna Maria, Holmes Beach and Bradenton Beach. Outdoor-rated hardware, simple keypads.",
+        "photo": "/assets/photos/shade-fascia.jpg",
+        "photo_alt": "Close-up of a roller shade with a slim white fascia, water and a palm below it",
+        "lede": "Many houses in Anna Maria, Holmes Beach and Bradenton Beach are second homes or rentals. The shades have to cut the Gulf glare, survive the salt, and make sense to a guest who arrived an hour ago.",
+        "paragraphs": [
+            "Inside, solar-screen roller shades keep the water in view and take the heat off the room. Bedrooms get blackout, which guests notice on the first morning. On the lanai, exterior screens come down against low sun and insects.",
+            "Raised island houses often have tall glass and high windows nobody can reach. Those are the first ones to motorize.",
+        ],
+        "bullets": [
+            "One labelled keypad per room, no loose remotes",
+            "Blackout in every bedroom",
+            "Outdoor-rated motors on exterior screens",
+            "Shades that close themselves between stays",
+        ],
+        "sections": [
+            {"h2": "Shades for a rental", "text": [
+                "No cords to break and no remotes to lose. Shades follow a daily schedule, a keypad covers the rest, and you can check them from home. The same Away setting can run [the lights and cameras](sa-anna-maria-island).",
+            ]},
+            {"h2": "Salt, wind and approvals", "text": [
+                "Exterior screens get outdoor-rated motors and brackets and are rolled up before a storm. In a condo we bring fabric samples and product sheets to the association before anything is ordered.",
+            ]},
+        ],
+        "faq": [
+            {"q": "Are motorized shades practical for an Anna Maria Island rental?", "a": "Yes. Guests use one keypad, there are no cords or loose remotes, and the shades can close on a schedule between stays."},
+            {"q": "Which cities on the island do you serve?", "a": "All three: Anna Maria, Holmes Beach and Bradenton Beach, and Cortez on the mainland side."},
+            {"q": "Can you reach high windows in a raised house?", "a": "Yes. High windows are where a motor helps most. Send a photo that shows the whole wall and we will tell you how we would mount it."},
+        ],
+    },
+    {
+        "city": "lakewood-ranch",
+        "service": "shading",
+        "h1": "Motorized shades in Lakewood Ranch",
+        "title": "Motorized Shades Lakewood Ranch FL | LUMA",
+        "description": "Motorized shades for Lakewood Ranch homes: Waterside, Star Farms, Azario, Lake Club. Wired before drywall or battery after closing. Lutron and Somfy.",
+        "photo": "/assets/photos/scenes/scene-day.jpg",
+        "photo_alt": "Great room with solar shades lowered halfway over wide sliders to a pool",
+        "lede": "Big sliders to the pool, two-story great rooms, bare windows on closing day. In Lakewood Ranch the main question is when to call: before drywall, or after you get the keys. Both work, and they cost different amounts of effort.",
+        "paragraphs": [
+            "Before drywall we mark a pocket over each opening and run a cable to it. The shade disappears into the ceiling and never needs a battery. After closing we use battery or low-voltage motors with a slim fascia, and the walls stay closed.",
+            "Start with the glass that hurts. For most owners that is the west side of the great room and the primary bedroom. Other rooms can be added later on the same system.",
+        ],
+        "bullets": [
+            "Pockets and cable marked on your floor plan",
+            "Wide shades for pool sliders",
+            "Tall windows in two-story rooms",
+            "Shades and lights on the same Lutron keypad",
+        ],
+        "sections": [
+            {"h2": "Villages we work in", "text": [
+                "Waterside, Star Farms, Esplanade at Azario, Palm Grove, Monterey, the Lake Club and Country Club, and the older villages near Main Street. For lighting, Wi-Fi and cameras in the same houses, see [new homes in Lakewood Ranch](sa-new-homes-lakewood-ranch).",
+            ]},
+            {"h2": "Before drywall", "text": [
+                "Ask your builder whether an outside low-voltage contractor is allowed before closing, and get the answer in writing. If it is yes, send us the plan early. If it is no, ask the builder for a cable at the top of each opening. More in [what to wire before drywall](journal-prewire-lwr).",
+            ]},
+        ],
+        "faq": [
+            {"q": "When should we order shades for a new Lakewood Ranch home?", "a": "Call before drywall if the builder allows it, so pockets and cable go in. We measure for the shades themselves once the windows are finished."},
+            {"q": "We already closed. Is it too late?", "a": "No. Battery and low-voltage motors fit finished houses, and the walls stay closed."},
+            {"q": "Does the HOA need to approve shades?", "a": "Interior shades are usually up to you, though some communities have rules about the color seen from the street. Exterior screens normally need approval, and we prepare the product sheets for it."},
+        ],
+    },
+    {
+        "city": "east-of-i-75",
+        "service": "shading",
+        "h1": "Motorized shades for new homes east of I-75",
+        "title": "Motorized Shades for New Homes East of I-75 | LUMA",
+        "description": "Motorized shades for new homes in Hawkstone, Skye Ranch, Grand Park, Windward and SkySail. Cable before drywall or battery motors after closing.",
+        "photo": "/assets/photos/shade-open.jpg",
+        "photo_alt": "Bedroom with sheer drapery across a wide window onto a garden",
+        "lede": "New communities have young trees and open lots, so nothing outside shades the glass yet. In Hawkstone, Skye Ranch, Grand Park, Windward and SkySail, shades are often the first thing a house needs after closing.",
+        "paragraphs": [
+            "If the walls are still open, we mark the pockets and the cable on your plan. If you have moved in, battery motors go up without touching the drywall.",
+            "You do not have to do the whole house. Three to five windows on the hot side is a normal first step, and the rest can join later.",
+        ],
+        "bullets": [
+            "A plan for the whole house, installed in stages",
+            "Blackout for bedrooms facing sunrise",
+            "Solar screens for lanai sliders",
+            "Works with Lutron lighting and Apple Home",
+        ],
+        "sections": [
+            {"h2": "One visit, one plan", "text": [
+                "Shades, [cove and kitchen lighting](sa-east-of-i-75-lighting) and Wi-Fi share the same walls and closets. We plan them together, so the electrician and the low-voltage crew each come once.",
+            ]},
+            {"h2": "What to send us", "text": [
+                "A floor plan and the direction the back of the house faces are enough for a first price range. If you have moved in, photos of the windows are better.",
+            ]},
+        ],
+        "faq_h2": "Shades east of I-75: common questions",
+        "faq": [
+            {"q": "Which communities east of I-75 do you work in?", "a": "Hawkstone, Skye Ranch, Grand Park, Windward, SkySail and other new communities across Sarasota and Manatee Counties."},
+            {"q": "Can we start with a few windows?", "a": "Yes. Most people start with the great room or the primary bedroom. We leave room in the system for the rest."},
+            {"q": "Wired or battery motors?", "a": "Wired if the walls are open, because there is nothing to recharge. Battery if the house is finished, because nothing has to be opened."},
+        ],
+    },
+    {
+        "city": "bradenton",
+        "service": "shading",
+        "h1": "Motorized shades in Bradenton and Palmetto",
+        "title": "Motorized Shades Bradenton & Palmetto FL | LUMA",
+        "description": "Motorized roller shades, blackout and lanai screens in Bradenton, Palmetto and along the Manatee River. Lutron and Somfy, price range from photos.",
+        "photo": "/assets/photos/reel-bedroom.jpg",
+        "photo_alt": "Bedroom at night with a blackout shade fully closed and two reading lights on",
+        "lede": "River-front glass, older block houses and new subdivisions north of the river each need a different shade. Send four photos and we will tell you which one fits yours and what it would cost.",
+        "paragraphs": [
+            "On the river, the job is glare off the water: a solar screen that keeps the view. In older block houses window openings are often shallow, so we check the depth first and mount on the wall when the frame is too tight.",
+            "Bedrooms get blackout with side channels. Lanais get exterior screens with outdoor-rated motors.",
+        ],
+        "bullets": [
+            "Solar screens for river and bay views",
+            "Wall mounts for shallow window openings",
+            "Blackout with side channels",
+            "Exterior screens for the lanai",
+        ],
+        "sections": [
+            {"h2": "Where we work north of Sarasota", "text": [
+                "Bradenton, Palmetto, Snead Island, Terra Ceia and Ellenton. For the beach side, see [motorized shades on Anna Maria Island](sa-anna-maria-island-shading). For new villages, see [motorized shades in Lakewood Ranch](sa-lakewood-ranch-shading).",
+            ]},
+        ],
+        "faq": [
+            {"q": "Do you install motorized shades in Palmetto?", "a": "Yes. Palmetto, Snead Island, Terra Ceia and Ellenton are in our service area, along with all of Bradenton."},
+            {"q": "Will a motorized shade fit a shallow window?", "a": "Often yes. If the frame is too shallow, the shade mounts on the wall above it behind a slim fascia. Measure the depth of the opening and add it to your photos."},
+            {"q": "How do I get a price?", "a": "Send up to four window photos in the form on this page. We reply in 1 to 2 business days with a shade type and a price range."},
+        ],
+    },
     CAMERA_ROWS["sarasota/business-security"],
     CAMERA_ROWS["bradenton/business-security"],
     CAMERA_ROWS["sarasota/retail-security-cameras"],
@@ -2014,7 +2177,8 @@ def related_map() -> dict:
     )
     rel["journal-lutron-sarasota"] = _rel("sa-sarasota-lighting", "lighting", "sa-sarasota", "contact")
     rel["journal-shades-gulf"] = _rel(
-        "sa-sarasota-shading", "sa-siesta-key-shading", "sa-longboat-key-shading", "shading", "contact"
+        "sa-sarasota-shading", "sa-siesta-key-shading", "sa-longboat-key-shading", "sa-venice-shading",
+        "sa-anna-maria-island-shading", "sa-lakewood-ranch-shading", "sa-east-of-i-75-shading", "sa-bradenton-shading", "shading", "contact"
     )
     rel["journal-theater-sarasota"] = _rel("sa-sarasota-theaters", "theaters", "work", "contact")
     rel["journal-not-luma-com"] = _rel(

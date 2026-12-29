@@ -64,7 +64,7 @@ New build, remodel, or a system you inherited and never liked. Send the plans or
 
 Keep reading
 
-[Motorized shades in Sarasota](https://lumasmarthome.com/service-areas/sarasota/shading)[Motorized shades on Siesta Key](https://lumasmarthome.com/service-areas/siesta-key/shading)[Motorized shades on Longboat Key](https://lumasmarthome.com/service-areas/longboat-key/shading)[Shading](https://lumasmarthome.com/shading)[Start a project](https://lumasmarthome.com/contact)
+[Motorized shades in Sarasota](https://lumasmarthome.com/service-areas/sarasota/shading)[Motorized shades on Siesta Key](https://lumasmarthome.com/service-areas/siesta-key/shading)[Motorized shades on Longboat Key](https://lumasmarthome.com/service-areas/longboat-key/shading)[Motorized shades in Venice and Nokomis Beach](https://lumasmarthome.com/service-areas/venice/shading)[Motorized shades on Anna Maria Island](https://lumasmarthome.com/service-areas/anna-maria-island/shading)[Motorized shades in Lakewood Ranch](https://lumasmarthome.com/service-areas/lakewood-ranch/shading)[Motorized shades for new homes east of I-75](https://lumasmarthome.com/service-areas/east-of-i-75/shading)[Motorized shades in Bradenton and Palmetto](https://lumasmarthome.com/service-areas/bradenton/shading)[Shading](https://lumasmarthome.com/shading)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

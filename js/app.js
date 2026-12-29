@@ -1076,12 +1076,6 @@ function ShadingPage({navigate}) {
       secondaryLabel:'See finished houses', secondaryAction:()=>navigate('work')}}
     intro={{lead:'The sun moves; the shades already know.',
       body:'Lutron Sivoia QS and Somfy drives, quiet enough for a bedroom, on a schedule built around the actual sun on your actual glass. West-facing solar shades drop before the afternoon heat, every shade lifts ten minutes before sunset so the view comes back, and blackout closes when the house goes to bed.'}}
-    panels={{h2:'Three layers, <em>one pocket</em>',
-      items:[
-        {photo: PHOTOS.shadeFascia, title:'Solar shades', body:'Openness-weave fabric that tames glare and heat on the water side while keeping the view. The everyday layer on every gulf-facing pane.'},
-        {photo: PHOTOS.moment1,     title:'Drapery', body:'Motorized tracks for the linen and sheers your designer chose, so the room still reads as a room and not as hardware.'},
-        {photo: lu('/assets/photos/reel-bedroom.jpg'), title:'Blackout', body:'Side-channel blackout in bedrooms and the theater, quiet drives, and a keypad by the bed that closes the house for the night.'},
-      ]}}
     ctaTitle='Ready to take the glare <em>out of the day?</em>'
     ctaBody='Tell us which windows fight you and when. We will come back with a shade plan, fabric, drive and pockets, and an honest range before anything is ordered.'
   />;
@@ -1549,6 +1543,7 @@ function ServicePageShell({hero, valueProp, why, projects, credentials, ctaCopy,
     <div className="page">
       <LxHero navigate={navigate} here h1={stripEm(hero.kw || hero.h1)} line={hero.kw ? stripEm(hero.h1) : null} lede={introLead} image={hero.image} alt={hero.eyebrow}/>
       <LxFacts service={service} navigate={navigate}/>
+      {service === 'shading' && <LxShadeFilm/>}
       {service === 'shading' && <LxSun/>}
       {service === 'theaters' && <LxScreen/>}
       {!quote && <LxStart service={service}/>}
@@ -1574,12 +1569,7 @@ function ServicePageShell({hero, valueProp, why, projects, credentials, ctaCopy,
         </section>
       )}
 
-      {service === 'shading' && <LxShadeSystem/>}
-      {service === 'shading' && (
-        <section className="sx sx-sec ss-film"><div className="sx-wrap">
-          <LazyVideo poster={lu('/assets/video/shades-day-poster.jpg')} base="/assets/video/shades-day" label="One room through a day: the shades lower for the afternoon, lift for sunset and close at night"/>
-          <div><h2>One press, every shade</h2><p>The same room through one day. Shades come down on the bright side, lift for sunset, and close for the night. Lights follow on the same keypad.</p><p className="ss-cap">Illustration of the system, not a finished project.</p><a className="sx-btn" href="#start">Get a price range</a></div>
-        </div></section>)}
+      {service === 'shading' && <LxShadePhotos/>}
 
       {scenes && <FxScenes heading={scenes.h2} lede={scenes.lead} band={false}/>}
 
@@ -4493,85 +4483,48 @@ function LxSun(){
   );
 }
 
-/* The shade system, drawn: a section through the pocket and the window from
-   inside, both driven by the same four moments. Fractions are how far each
-   fabric is down (0 up, 1 down). */
-const SS_MOMENTS = [
-  {t:'7:10 am',  n:'East glass opens', solar:0, black:0, drape:0, sky:['#F6D9B0','#CBE8EE'], sun:[150,300],
-    d:'Morning-facing shades rise. West glass stays covered to hold the cool until the sun comes around.'},
-  {t:'2:30 pm',  n:'Solar shade down', solar:.8, black:0, drape:0, sky:['#A9DCE8','#DDF1F4'], sun:[400,120],
-    d:'Screen fabric drops on the west side. Glare and heat go down, and you still see the water through it.'},
-  {t:'7:40 pm',  n:'Everything up', solar:0, black:0, drape:0, sky:['#E9875A','#F8CE86'], sun:[320,316],
-    d:'Ten minutes before sunset every shade lifts, so the room gets the best light of the day.'},
-  {t:'10:45 pm', n:'Blackout and drapery', solar:0, black:1, drape:1, sky:['#0B1F33','#17364A'], sun:null,
-    d:'Blackout closes in the bedrooms and drapery across the living areas. One press by the bed does it.'},
-];
-const SS_PARTS = [
-  ['Pocket', 'A recess in the ceiling that hides both rolls. We draw it before drywall, so nothing hangs below the ceiling line.'],
-  ['Two rolls, two fabrics', 'Solar screen nearest the glass for the day. Blackout behind it for sleep and privacy.'],
-  ['Quiet motor', 'Lutron Sivoia QS or Somfy, inside the tube. It stops all shades on one line.'],
-  ['Drapery track', 'Motorized track for the linen or sheers your designer picks.'],
-  ['Power', 'Low-voltage cable from a panel in new construction. Battery drives where walls are already closed.'],
-  ['Control', 'A keypad on the wall, your phone, or the sun schedule. All three move the same shades.'],
-];
-function LxShadeSystem(){
-  const [k, setK] = useState(1);
-  const m = SS_MOMENTS[k], night = !m.sun;
-  const T = {fill:'#fff', fontSize:19, fontWeight:500}, move = {transition:'transform .9s ease'};
-  const drop = (f) => ({...move, transform:`scaleY(${Math.max(f, .02)})`, transformBox:'fill-box', transformOrigin:'50% 0'});
-  const side = (f, right) => ({...move, transform:`scaleX(${f ? 1 : .22})`, transformBox:'fill-box', transformOrigin:right ? '100% 0' : '0 0'});
+/* The clip has native controls and its sources in the HTML, so it can be
+   started by hand where autoplay is off (iPhone low power mode, data saver). */
+function LxShadeFilm(){
+  const ref = useRef(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !('IntersectionObserver' in window)) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let started = false;
+    const io = new IntersectionObserver(es => {
+      const seen = es.some(x => x.isIntersecting);
+      if (seen && !started) { started = true; el.muted = true; const p = el.play(); if (p && p.catch) p.catch(() => {}); }
+      else if (!seen && !el.paused) { el.pause(); started = false; }
+    }, {threshold:.35});
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
   return (
-    <section className="sx sx-hero lx-tool ss"><div className="sx-wrap">
-      <div className="sx-top"><h2>The shade system, from pocket to keypad</h2><p>Pick a time of day. The left drawing cuts through the ceiling and shows the parts. The right one is what you see from the sofa.</p></div>
-      <div className="ss-times" role="group" aria-label="Time of day">{SS_MOMENTS.map((x,i) => <button key={x.t} type="button" aria-pressed={i === k} onClick={() => setK(i)}><b>{x.t}</b><span>{x.n}</span></button>)}</div>
-      <div className="ss-views">
-        <svg viewBox="0 0 480 500" role="img" aria-label="Section through the ceiling pocket: two shade rolls, motor, drapery track and glass">
-          <rect width="96" height="500" fill={m.sky[0]} style={{transition:'fill .9s'}}/>
-          <path d="M96 60H480V92H374V146H352V92H336V146H112V60Z" fill="#5E8791"/>
-          <path d="M112 60V146M336 92V146" stroke="#CFE0E3" strokeWidth="3"/>
-          <rect x="96" y="146" width="9" height="304" fill="#CBE8EE" fillOpacity=".75"/>
-          <rect x="0" y="450" width="480" height="50" fill="#5E8791"/>
-          <rect x="141" y="108" width="6" height="330" fill="#9DB9B8" style={drop(m.solar)}/>
-          <rect x="221" y="108" width="7" height="330" fill="#F1F5F4" style={drop(m.black)}/>
-          <circle cx="164" cy="108" r="23" fill="#9DB9B8"/><circle cx="164" cy="108" r="11" fill="#F5B81C"/>
-          <circle cx="248" cy="108" r="26" fill="#F1F5F4"/><circle cx="248" cy="108" r="11" fill="#F5B81C"/>
-          <rect x="353" y="136" width="20" height="8" fill="#F5B81C"/>
-          <path d="M356 146q7 38 0 76t0 76 0 76 0 72M364 146q7 38 0 76t0 76 0 76 0 72M372 146q7 38 0 76t0 76 0 76 0 72" fill="none" stroke="#D9C7A6" strokeWidth="3" opacity={m.drape ? 1 : .35} style={{transition:'opacity .9s'}}/>
-          <path d="M248 108H310V24H450" fill="none" stroke="#F5B81C" strokeWidth="2.5"/>
-          <g {...T}><text x="112" y="44">Pocket</text><text x="384" y="52" fontSize="17" fill="#F5B81C">Power</text>
-            <text x="156" y="210">Solar</text><text x="238" y="262">Blackout</text><text x="386" y="200">Drapery</text>
-            <text x="156" y="380" fill="#A9C3C8" fontSize="17">Inside</text><text x="12" y="438" fill={night ? '#fff' : '#10262D'} fontSize="17">Outside</text></g>
-        </svg>
-        <svg viewBox="0 0 720 500" role="img" aria-label={`Window from inside at ${m.t}: ${m.n}`}>
-          <defs>
-            <linearGradient id="ss-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={m.sky[0]} style={{transition:'stop-color .9s'}}/><stop offset="1" stopColor={m.sky[1]} style={{transition:'stop-color .9s'}}/></linearGradient>
-            <pattern id="ss-mesh" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5M0 0V5" stroke="#26474F" strokeWidth="2.6"/></pattern>
-            <clipPath id="ss-win"><rect x="60" y="70" width="520" height="380"/></clipPath>
-          </defs>
-          <rect width="720" height="500" fill={night ? '#1B4753' : '#DCE7E6'} style={{transition:'fill .9s'}}/>
-          <rect width="720" height="46" fill={night ? '#24535F' : '#F4F8F7'} style={{transition:'fill .9s'}}/>
-          <rect x="60" y="42" width="520" height="8" fill="#10262D"/>
-          <g clipPath="url(#ss-win)">
-            <rect x="60" y="50" width="520" height="280" fill="url(#ss-sky)"/>
-            {m.sun && <circle cx={m.sun[0]} cy={m.sun[1]} r="30" fill="#F5B81C"/>}
-            {night && <circle cx="440" cy="130" r="20" fill="#E9F0EF"/>}
-            <rect x="60" y="320" width="520" height="70" fill={night ? '#0E3140' : '#3F96A4'}/>
-            <path d="M60 390H580V450H60Z" fill={night ? '#26474F' : '#D9C7A6'}/>
-            <path d="M150 392q10-90 0-150M150 242q-50-24-74 10M150 242q-30-50-70-42M150 242q14-50 58-48M150 242q50-20 70 18" fill="none" stroke={night ? '#0A2027' : '#2F6B4F'} strokeWidth="9" strokeLinecap="round"/>
-          </g>
-          <path d="M60 50H580V450H60ZM233 50V450M407 50V450" fill="none" stroke="#10262D" strokeWidth="7"/>
-          <rect x="60" y="50" width="520" height="392" fill="url(#ss-mesh)" fillOpacity=".62" style={drop(m.solar)}/>
-          <rect x="60" y="50" width="520" height="392" fill="#C9D6D5" style={drop(m.black)}/>
-          <rect x="40" y="50" width="280" height="414" fill="#D9C7A6" style={side(m.drape)}/>
-          <rect x="320" y="50" width="280" height="414" fill="#CDB990" style={side(m.drape, true)}/>
-          <rect y="464" width="720" height="36" fill={night ? '#5B4A36' : '#B99B72'}/>
-          <rect x="634" y="210" width="44" height="74" rx="4" fill="#10262D"/>
-          {[0,1,2,3].map(i => <rect key={i} x="641" y={218+i*16} width="30" height="11" rx="2" fill={i === k ? '#F5B81C' : '#47646C'}/>)}
-          <text x="656" y="312" textAnchor="middle" fontSize="18" fontWeight="500" fill={night ? '#fff' : '#10262D'}>Keypad</text>
-        </svg>
-      </div>
-      <p className="ss-now" aria-live="polite"><b>{m.t}. {m.n}.</b> {m.d}</p>
-      <dl className="ss-parts">{SS_PARTS.map(([a,b]) => <div key={a}><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
+    <section className="sx sx-sec ss-film"><div className="sx-wrap">
+      <video ref={ref} controls muted loop playsInline preload="metadata" poster={lu('/assets/video/shades-day-poster.jpg')} aria-label="One room through a day: the shades lower for the afternoon, lift for sunset and close at night">
+        <source src="/assets/video/shades-day.mp4" type="video/mp4"/>
+        <source src="/assets/video/shades-day.webm" type="video/webm"/>
+      </video>
+      <div><h2>One press, every shade</h2><p>The same room through one day. Shades come down on the bright side, lift for sunset, and close for the night. Lights follow on the same keypad.</p><p className="ss-cap">Illustration of the system, not a finished project.</p><a className="sx-btn" href="#start">Get a price range</a></div>
+    </div></section>
+  );
+}
+
+const SHADE_PHOTOS = [
+  ['hero-shading', 'Solar shades', 'Screen fabric on the water side. It takes out the glare and heat, and you still see the bay through it.', 'White living room with solar shades partly lowered over a view of palms and turquoise water'],
+  ['shade-fascia', 'A clean edge', 'The motor sits inside the tube, behind a slim fascia or in a ceiling pocket. In new construction we draw the pocket before drywall.', 'Close-up of a roller shade with a slim white fascia, water and a palm below it'],
+  ['shade-open', 'Drapery', 'Motorized track for the linen or sheers your designer picked. It opens on the same button as the shades.', 'Bedroom with sheer drapery across a wide window onto a garden'],
+  ['reel-bedroom', 'Blackout', 'Side channels close the gap at the edges. One press by the bed and the room is dark.', 'Bedroom at night with a blackout shade fully closed and two reading lights on'],
+];
+function LxShadePhotos(){
+  return (
+    <section className="sx sx-sec ss-photos"><div className="sx-wrap">
+      <h2>Three layers, one system</h2>
+      <div className="ss-grid">{SHADE_PHOTOS.map(([f,t,d,alt]) => (
+        <figure key={f}><img src={lu('/assets/photos/' + f + '.jpg')} alt={alt} loading="lazy" decoding="async"/><figcaption><h3>{t}</h3><p>{d}</p></figcaption></figure>
+      ))}</div>
+      <p className="ss-cap">Photos illustrate the products, they are not LUMA projects.</p>
     </div></section>
   );
 }
@@ -4980,6 +4933,7 @@ function CityServicePage({cityId, serviceId, navigate}){
     <div className="page">
       <FxInnerHero navigate={navigate} here lede={row.lede} h1={row.h1} image={row.hero ? lu(row.hero) : (city.hero ? lu(city.hero) : cityPlacePhoto(cityId, city))} alt={row.hero_alt || city.hero_alt || city.name}/>
       <LxFacts service={serviceId} navigate={navigate} area={city.region ? city.name + ', Sarasota and Manatee Counties' : city.name + ' and the rest of ' + city.county}/>
+      {serviceId === 'shading' && <LxShadeFilm/>}
       {serviceId === 'shading' && <LxSun/>}
       {serviceId === 'theaters' && <LxScreen/>}
       <LxStart service={serviceId} city={city.region ? '' : city.name}/>

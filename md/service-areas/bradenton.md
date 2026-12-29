@@ -46,7 +46,7 @@ Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 ## What we install in Bradenton
 
-[Smart lighting control](https://lumasmarthome.com/service-areas/bradenton/lighting), [Motorized window treatments](https://lumasmarthome.com/shading), [Home theater design](https://lumasmarthome.com/theaters), [Whole-home audio](https://lumasmarthome.com/audio), [Security & cameras](https://lumasmarthome.com/service-areas/bradenton/security), [Wi-Fi & structured cabling](https://lumasmarthome.com/networking), [Business security cameras](https://lumasmarthome.com/service-areas/bradenton/business-security), [Home automation](https://lumasmarthome.com/automation).
+[Smart lighting control](https://lumasmarthome.com/service-areas/bradenton/lighting), [Motorized window treatments](https://lumasmarthome.com/service-areas/bradenton/shading), [Home theater design](https://lumasmarthome.com/theaters), [Whole-home audio](https://lumasmarthome.com/audio), [Security & cameras](https://lumasmarthome.com/service-areas/bradenton/security), [Wi-Fi & structured cabling](https://lumasmarthome.com/networking), [Business security cameras](https://lumasmarthome.com/service-areas/bradenton/business-security), [Home automation](https://lumasmarthome.com/automation).
 
 ## Areas we serve
 
@@ -60,7 +60,7 @@ Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 
-[Lighting control in Bradenton](https://lumasmarthome.com/service-areas/bradenton/lighting)[Home cameras in Bradenton](https://lumasmarthome.com/service-areas/bradenton/security)[Commercial Security Camera Systems in Bradenton, FL](https://lumasmarthome.com/service-areas/bradenton/business-security)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
+[Lighting control in Bradenton](https://lumasmarthome.com/service-areas/bradenton/lighting)[Home cameras in Bradenton](https://lumasmarthome.com/service-areas/bradenton/security)[Motorized shades in Bradenton and Palmetto](https://lumasmarthome.com/service-areas/bradenton/shading)[Commercial Security Camera Systems in Bradenton, FL](https://lumasmarthome.com/service-areas/bradenton/business-security)[Lighting](https://lumasmarthome.com/lighting)[All service areas](https://lumasmarthome.com/service-areas)[Journal](https://lumasmarthome.com/journal)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

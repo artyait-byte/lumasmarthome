@@ -8,7 +8,7 @@
   "date": "2026-12-29"
  },
  "/shading": {
-  "hash": "a15ee51a28b3",
+  "hash": "e332b3d4b0f3",
   "date": "2026-12-29"
  },
  "/theaters": {
@@ -100,15 +100,15 @@
   "date": "2026-12-29"
  },
  "/service-areas/bradenton": {
-  "hash": "bcf3a9db4667",
+  "hash": "696288691171",
   "date": "2026-12-29"
  },
  "/service-areas/lakewood-ranch": {
-  "hash": "494b9273cf9d",
+  "hash": "37bd943271f9",
   "date": "2026-12-29"
  },
  "/service-areas/venice": {
-  "hash": "ee236287ef4d",
+  "hash": "ba8dc078b9b0",
   "date": "2026-12-29"
  },
  "/service-areas/siesta-key": {
@@ -120,7 +120,7 @@
   "date": "2026-12-29"
  },
  "/service-areas/anna-maria-island": {
-  "hash": "d8466091077e",
+  "hash": "98c7a6cb151a",
   "date": "2026-12-29"
  },
  "/service-areas/palmetto": {
@@ -128,7 +128,7 @@
   "date": "2026-12-29"
  },
  "/service-areas/east-of-i-75": {
-  "hash": "006419a9017d",
+  "hash": "97edebed1b96",
   "date": "2026-12-29"
  },
  "/service-areas/new-homes-lakewood-ranch": {
@@ -180,11 +180,31 @@
   "date": "2026-12-29"
  },
  "/service-areas/longboat-key/shading": {
-  "hash": "7086b5b492c2",
+  "hash": "1e781a1d43a3",
   "date": "2026-12-29"
  },
  "/service-areas/siesta-key/shading": {
-  "hash": "e2a80b5f251c",
+  "hash": "1ba5946b58b0",
+  "date": "2026-12-29"
+ },
+ "/service-areas/venice/shading": {
+  "hash": "3bccf79478c1",
+  "date": "2026-12-29"
+ },
+ "/service-areas/anna-maria-island/shading": {
+  "hash": "54c1134bb005",
+  "date": "2026-12-29"
+ },
+ "/service-areas/lakewood-ranch/shading": {
+  "hash": "67ecd0060a9e",
+  "date": "2026-12-29"
+ },
+ "/service-areas/east-of-i-75/shading": {
+  "hash": "47e32053e1f0",
+  "date": "2026-12-29"
+ },
+ "/service-areas/bradenton/shading": {
+  "hash": "76e61537e3f6",
   "date": "2026-12-29"
  },
  "/service-areas/sarasota/business-security": {

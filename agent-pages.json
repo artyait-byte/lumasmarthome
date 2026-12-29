@@ -21,7 +21,7 @@
   "title": "Motorized Window Shades | Somfy & Lutron Sivoia | LUMA",
   "description": "Motorized shades and drapery for Gulf Coast sun: solar screens, blackout, and Lutron Sivoia QS / Somfy, programmed to the hour of the day.",
   "kind": "service",
-  "words": 782
+  "words": 701
  },
  {
   "path": "/theaters",
@@ -205,7 +205,7 @@
   "title": "Smart Home Installation Bradenton FL | LUMA Smart Home",
   "description": "Lighting, motorized shades, UniFi cameras, and whole-home audio for Bradenton, Palmetto, and Anna Maria. LUMA Smart Home serves Manatee County from Sarasota.",
   "kind": "city",
-  "words": 390
+  "words": 395
  },
  {
   "path": "/service-areas/lakewood-ranch",
@@ -213,7 +213,7 @@
   "title": "Lakewood Ranch Smart Home Installer | LUMA Smart Home",
   "description": "LUMA specs lighting control, structured cabling, and motorized shades for Lakewood Ranch new construction and remodels — Manatee and Sarasota sides.",
   "kind": "city",
-  "words": 385
+  "words": 389
  },
  {
   "path": "/service-areas/venice",
@@ -221,7 +221,7 @@
   "title": "Venice FL Smart Home Installer | LUMA Smart Home",
   "description": "Lutron lighting, motorized shades, and UniFi networking for Venice, Casey Key, and south Sarasota County homes. Designed for gulf sun and older electrical.",
   "kind": "city",
-  "words": 360
+  "words": 366
  },
  {
   "path": "/service-areas/siesta-key",
@@ -245,7 +245,7 @@
   "title": "Anna Maria Island Smart Home Installer | LUMA Smart Home",
   "description": "Lighting control, motorized shades, cameras and Wi-Fi for Anna Maria, Holmes Beach and Bradenton Beach homes, built for salt air and owners away.",
   "kind": "city",
-  "words": 360
+  "words": 365
  },
  {
   "path": "/service-areas/palmetto",
@@ -261,7 +261,7 @@
   "title": "New Home Smart Lighting East of I-75, Sarasota | LUMA",
   "description": "Lighting and smart home for new homes east of I-75: Hawkstone, Skye Ranch, Grand Park, Windward and SkySail. Tray-ceiling coves, roofline, Lutron.",
   "kind": "city",
-  "words": 1629
+  "words": 1636
  },
  {
   "path": "/service-areas/new-homes-lakewood-ranch",
@@ -365,7 +365,7 @@
   "title": "Motorized Shades Longboat Key FL | Lanai Screens | LUMA",
   "description": "Motorized interior shades, blackout and exterior lanai screens for Longboat Key homes and condos. Salt-rated motors, Lutron Sivoia and Somfy, HOA-ready.",
   "kind": "city-service",
-  "words": 651
+  "words": 695
  },
  {
   "path": "/service-areas/siesta-key/shading",
@@ -373,7 +373,47 @@
   "title": "Motorized Shades Siesta Key FL | Blinds & Screens | LUMA",
   "description": "Motorized shades, blinds and exterior lanai screens for Siesta Key homes, condos and rentals. Lutron Sivoia and Somfy with salt-rated hardware.",
   "kind": "city-service",
-  "words": 587
+  "words": 631
+ },
+ {
+  "path": "/service-areas/venice/shading",
+  "url": "https://lumasmarthome.com/service-areas/venice/shading",
+  "title": "Motorized Shades Venice & Nokomis Beach FL | LUMA",
+  "description": "Motorized roller shades, blackout and lanai screens in Venice, Nokomis Beach, Casey Key and Wellen Park. Lutron and Somfy, priced from photos.",
+  "kind": "city-service",
+  "words": 652
+ },
+ {
+  "path": "/service-areas/anna-maria-island/shading",
+  "url": "https://lumasmarthome.com/service-areas/anna-maria-island/shading",
+  "title": "Motorized Shades Anna Maria Island FL | LUMA",
+  "description": "Motorized shades and lanai screens for homes and rentals in Anna Maria, Holmes Beach and Bradenton Beach. Outdoor-rated hardware, simple keypads.",
+  "kind": "city-service",
+  "words": 618
+ },
+ {
+  "path": "/service-areas/lakewood-ranch/shading",
+  "url": "https://lumasmarthome.com/service-areas/lakewood-ranch/shading",
+  "title": "Motorized Shades Lakewood Ranch FL | LUMA",
+  "description": "Motorized shades for Lakewood Ranch homes: Waterside, Star Farms, Azario, Lake Club. Wired before drywall or battery after closing. Lutron and Somfy.",
+  "kind": "city-service",
+  "words": 656
+ },
+ {
+  "path": "/service-areas/east-of-i-75/shading",
+  "url": "https://lumasmarthome.com/service-areas/east-of-i-75/shading",
+  "title": "Motorized Shades for New Homes East of I-75 | LUMA",
+  "description": "Motorized shades for new homes in Hawkstone, Skye Ranch, Grand Park, Windward and SkySail. Cable before drywall or battery motors after closing.",
+  "kind": "city-service",
+  "words": 605
+ },
+ {
+  "path": "/service-areas/bradenton/shading",
+  "url": "https://lumasmarthome.com/service-areas/bradenton/shading",
+  "title": "Motorized Shades Bradenton & Palmetto FL | LUMA",
+  "description": "Motorized roller shades, blackout and lanai screens in Bradenton, Palmetto and along the Manatee River. Lutron and Somfy, price range from photos.",
+  "kind": "city-service",
+  "words": 566
  },
  {
   "path": "/service-areas/sarasota/business-security",
@@ -461,7 +501,7 @@
   "title": "Motorized shades for Gulf Coast sun | LUMA Journal",
   "description": "Why Sarasota and Manatee west glass needs layered motorized shades — solar screen, blackout, Sivoia or Somfy — not one fabric and a remote in a drawer.",
   "kind": "article",
-  "words": 418
+  "words": 445
  },
  {
   "path": "/journal/home-theater-sarasota",

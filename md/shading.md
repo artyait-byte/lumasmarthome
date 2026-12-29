@@ -30,6 +30,14 @@ Reply time
 
 A price range in 1 to 2 business days from photos or a plan
 
+## One press, every shade
+
+The same room through one day. Shades come down on the bright side, lift for sunset, and close for the night. Lights follow on the same keypad.
+
+Illustration of the system, not a finished project.
+
+Get a price range
+
 ## See how far the sun reaches into your room
 
 Pick the side your glass faces and the hour. The drawing uses the real position of the sun over Sarasota.
@@ -58,63 +66,33 @@ Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 Lutron Sivoia QS and Somfy drives, quiet enough for a bedroom, on a schedule built around the actual sun on your actual glass. West-facing solar shades drop before the afternoon heat, every shade lifts ten minutes before sunset so the view comes back, and blackout closes when the house goes to bed.
 
-## The shade system, from pocket to keypad
+## Three layers, one system
 
-Pick a time of day. The left drawing cuts through the ceiling and shows the parts. The right one is what you see from the sofa.
-
-**2:30 pm. Solar shade down.** Screen fabric drops on the west side. Glare and heat go down, and you still see the water through it.
-
-Pocket
-
-A recess in the ceiling that hides both rolls. We draw it before drywall, so nothing hangs below the ceiling line.
-
-Two rolls, two fabrics
-
-Solar screen nearest the glass for the day. Blackout behind it for sleep and privacy.
-
-Quiet motor
-
-Lutron Sivoia QS or Somfy, inside the tube. It stops all shades on one line.
-
-Drapery track
-
-Motorized track for the linen or sheers your designer picks.
-
-Power
-
-Low-voltage cable from a panel in new construction. Battery drives where walls are already closed.
-
-Control
-
-A keypad on the wall, your phone, or the sun schedule. All three move the same shades.
-
-## One press, every shade
-
-The same room through one day. Shades come down on the bright side, lift for sunset, and close for the night. Lights follow on the same keypad.
-
-Illustration of the system, not a finished project.
-
-Get a price range
-
-## Three layers, one pocket
-
-![Solar shades](https://lumasmarthome.com/assets/photos/shade-fascia.webp?v=21)
+![White living room with solar shades partly lowered over a view of palms and turquoise water](https://lumasmarthome.com/assets/photos/hero-shading.webp?v=21)
 
 ### Solar shades
 
-Openness-weave fabric that tames glare and heat on the water side while keeping the view. The everyday layer on every gulf-facing pane.
+Screen fabric on the water side. It takes out the glare and heat, and you still see the bay through it.
 
-![Drapery](https://lumasmarthome.com/assets/photos/shade-open.webp?v=21)
+![Close-up of a roller shade with a slim white fascia, water and a palm below it](https://lumasmarthome.com/assets/photos/shade-fascia.webp?v=21)
+
+### A clean edge
+
+The motor sits inside the tube, behind a slim fascia or in a ceiling pocket. In new construction we draw the pocket before drywall.
+
+![Bedroom with sheer drapery across a wide window onto a garden](https://lumasmarthome.com/assets/photos/shade-open.webp?v=21)
 
 ### Drapery
 
-Motorized tracks for the linen and sheers your designer chose, so the room still reads as a room and not as hardware.
+Motorized track for the linen or sheers your designer picked. It opens on the same button as the shades.
 
-![Blackout](https://lumasmarthome.com/assets/photos/reel-bedroom.webp?v=21)
+![Bedroom at night with a blackout shade fully closed and two reading lights on](https://lumasmarthome.com/assets/photos/reel-bedroom.webp?v=21)
 
 ### Blackout
 
-Side-channel blackout in bedrooms and the theater, quiet drives, and a keypad by the bed that closes the house for the night.
+Side channels close the gap at the edges. One press by the bed and the room is dark.
+
+Photos illustrate the products, they are not LUMA projects.
 
 ## Common questions
 
@@ -146,7 +124,7 @@ Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ### Shading across Sarasota & Manatee
 
-[Sarasota](https://lumasmarthome.com/service-areas/sarasota/shading), [Bradenton](https://lumasmarthome.com/shading), [Lakewood Ranch](https://lumasmarthome.com/shading), [Venice](https://lumasmarthome.com/shading), [Siesta Key](https://lumasmarthome.com/service-areas/siesta-key/shading), [Longboat Key](https://lumasmarthome.com/service-areas/longboat-key/shading), [Anna Maria Island](https://lumasmarthome.com/shading), [Palmetto](https://lumasmarthome.com/shading), [East of I-75](https://lumasmarthome.com/shading), [Lakewood Ranch new homes](https://lumasmarthome.com/shading), [Venice new homes](https://lumasmarthome.com/shading), [Nokomis new homes](https://lumasmarthome.com/shading). [All service areas →](https://lumasmarthome.com/service-areas)
+[Sarasota](https://lumasmarthome.com/service-areas/sarasota/shading), [Bradenton](https://lumasmarthome.com/service-areas/bradenton/shading), [Lakewood Ranch](https://lumasmarthome.com/service-areas/lakewood-ranch/shading), [Venice](https://lumasmarthome.com/service-areas/venice/shading), [Siesta Key](https://lumasmarthome.com/service-areas/siesta-key/shading), [Longboat Key](https://lumasmarthome.com/service-areas/longboat-key/shading), [Anna Maria Island](https://lumasmarthome.com/service-areas/anna-maria-island/shading), [Palmetto](https://lumasmarthome.com/shading), [East of I-75](https://lumasmarthome.com/service-areas/east-of-i-75/shading), [Lakewood Ranch new homes](https://lumasmarthome.com/shading), [Venice new homes](https://lumasmarthome.com/shading), [Nokomis new homes](https://lumasmarthome.com/shading). [All service areas →](https://lumasmarthome.com/service-areas)
 
 Keep reading
 
