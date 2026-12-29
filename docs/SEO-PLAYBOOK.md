@@ -259,7 +259,7 @@ Long-tail and island phrases (Longboat Key and Siesta Key shades, cameras in Sar
 ### Open questions for the owner
 
 1. ~~Office / light commercial camera jobs?~~ Yes (owner, 2026-10-15): `/service-areas/sarasota/business-security` added.
-2. Google Business Profile (checked 2026-10-15 in artyait@gmail.com): 3 profiles, 0 verified — Luma Smart Home (shows old address 4656 Ashton Rd as a storefront) and two duplicate Luma Christmas Lighting profiles. No rejection email in that inbox. Owner fixes within a week.
+2. Google Business Profile. **Owner, 2026-12-29: the Luma Christmas Lighting profile is live and has reviews. Do not edit, merge, close or report it.** Work only on the LUMA Smart Home profile: verify it, then build it up. It showed 4656 Ashton Rd on 2026-10-15; the owner now says 4658, house number still to be confirmed. Keep the two businesses apart: own name, phone, website and category.
 3. Yelp shows (941) 217-1616 and different hours; the site shows (941) 431-4640, Mon–Sat 9–6. Which is right?
 
 ## Article queue (the routine takes the top unpublished item)
