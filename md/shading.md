@@ -4,37 +4,97 @@ description: "Motorized shades and drapery for Gulf Coast sun: solar screens, bl
 url: https://lumasmarthome.com/shading
 ---
 
-# Motorized Shades & Blinds · Sarasota & Manatee
+# Motorized Shades & Blinds in Sarasota & Manatee
 
-Three layers *of shade.*
+Three layers of shade.
+
+The sun moves; the shades already know.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Motorized shades](https://lumasmarthome.com/assets/photos/hero-shading.webp?v=21)
 
-**The sun moves; the shades already know.** Lutron Sivoia QS and Somfy drives, quiet enough for a bedroom, on a schedule built around the actual sun on your actual glass. West-facing solar shades drop before the afternoon heat, every shade lifts ten minutes before sunset so the view comes back, and blackout closes when the house goes to bed.
+Typical price
 
-## Four moments your shades already know
+$900 to $1,900 per motorized shade. [Budget calculator](https://lumasmarthome.com/budget)
 
-Scenes built around the sun, not around a timer.
+Where
 
-![Cutaway of a living room and bedroom: east windows with shades raised, west glass with solar shades lowered, the lanai door open, blackout and drapery closed in the bedroom](https://lumasmarthome.com/assets/photos/live/shading-base.webp?v=21)
+Sarasota and Manatee Counties
 
-Scenarios
+We install
 
-- 1 **07:10 · Open east**
+Lutron and Somfy drives
 
-Morning-facing shades rise. West stays closed to hold the cool until the sun swings around.
+Reply time
 
-- 2 **14:30 · Shield west**
+A price range in 1 to 2 business days from photos or a plan
 
-Solar shades drop on west-facing glass. AC load drops with them, and the finishes stay out of the UV.
+## See how far the sun reaches into your room
 
-- 3 **19:40 · Open all**
+Pick the side your glass faces and the hour. The drawing uses the real position of the sun over Sarasota.
 
-Ten minutes before sunset every shade lifts. The view comes back to the room for the best light of the day.
+Sun reaches 14 ft into the room
 
-- 4 **22:45 · Close privacy**
+That is past the sofa. Lower the screen and compare.
 
-Blackout in the bedrooms, drapery across the living areas. Night mode, one press on the keypad by the bed.
+Glass faces
+
+Time of day **6 pm** Month
+
+Shade
+
+Outside
+
+## Send photos of your windows, get a price range
+
+Stand back far enough to show the whole window, the wall around it and the ceiling. If you know the width, write it down.
+
+We reply with the shade type and fabric we would use, how it would be powered, and a price range. The final price comes after we measure.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
+
+Lutron Sivoia QS and Somfy drives, quiet enough for a bedroom, on a schedule built around the actual sun on your actual glass. West-facing solar shades drop before the afternoon heat, every shade lifts ten minutes before sunset so the view comes back, and blackout closes when the house goes to bed.
+
+## The shade system, from pocket to keypad
+
+Pick a time of day. The left drawing cuts through the ceiling and shows the parts. The right one is what you see from the sofa.
+
+**2:30 pm. Solar shade down.** Screen fabric drops on the west side. Glare and heat go down, and you still see the water through it.
+
+Pocket
+
+A recess in the ceiling that hides both rolls. We draw it before drywall, so nothing hangs below the ceiling line.
+
+Two rolls, two fabrics
+
+Solar screen nearest the glass for the day. Blackout behind it for sleep and privacy.
+
+Quiet motor
+
+Lutron Sivoia QS or Somfy, inside the tube. It stops all shades on one line.
+
+Drapery track
+
+Motorized track for the linen or sheers your designer picks.
+
+Power
+
+Low-voltage cable from a panel in new construction. Battery drives where walls are already closed.
+
+Control
+
+A keypad on the wall, your phone, or the sun schedule. All three move the same shades.
+
+## One press, every shade
+
+The same room through one day. Shades come down on the bright side, lift for sunset, and close for the night. Lights follow on the same keypad.
+
+Illustration of the system, not a finished project.
+
+Get a price range
 
 ## Three layers, one pocket
 
@@ -56,11 +116,33 @@ Motorized tracks for the linen and sheers your designer chose, so the room still
 
 Side-channel blackout in bedrooms and the theater, quiet drives, and a keypad by the bed that closes the house for the night.
 
+## Common questions
+
+### How much do motorized shades cost?
+
+We budget $900 to $1,900 per shade. Width, fabric, the drive and how it gets power move the number. Send photos for a range on your own windows.
+
+### Do they need wiring?
+
+Not always. In a finished house battery shades avoid opening walls. In new construction we wire each pocket, so there is nothing to recharge.
+
+### Which shade stops west sun?
+
+A low-openness solar screen, 1% to 3%, or an exterior screen on the lanai. The drawing above shows how far the sun reaches at each hour.
+
+### Can shades run on their own?
+
+Yes. They follow the sun on a schedule, and a keypad or your phone overrides it.
+
+### Do you serve Bradenton and Lakewood Ranch?
+
+Yes. We work across Sarasota and Manatee Counties, including the islands.
+
 ## Ready to take the glare out of the day?
 
 Tell us which windows fight you and when. We will come back with a shade plan, fabric, drive and pockets, and an honest range before anything is ordered.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ### Shading across Sarasota & Manatee
 

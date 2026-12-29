@@ -53,13 +53,14 @@ export default async (req) => {
     delete lead[k];
     return url;
   }).filter(Boolean);
+  if (d.scope) lead.message = [d.message, `Scope: ${d.scope}`].filter(Boolean).join("\n");
   if (photos.length) {
     lead.photos = photos;
-    lead.message = [d.message, d.windows && `Windows: ${d.windows}, facing ${d.facing || "not given"}`, `Photos:\n${photos.join("\n")}`].filter(Boolean).join("\n");
+    lead.message = [lead.message, d.windows && `Windows: ${d.windows}, facing ${d.facing || "not given"}`, `Photos:\n${photos.join("\n")}`].filter(Boolean).join("\n");
   }
   const name = d.name || [d.first_name, d.last_name].filter(Boolean).join(" ");
   const line = (label, v) => (v ? `\n<b>${label}:</b> ${esc(String(v).slice(0, 1500))}` : "");
-  const text = `<b>New smart home request</b>${line("Form", lead.form)}${line("Name", name)}${line("Phone", d.phone)}${line("Email", d.email)}${line("Address", [d.address, d.city, d.zip].filter(Boolean).join(", "))}${line("Inquiry", d.inquiry)}${line("Systems", lead.systems)}${line("Cameras", d.cameras)}${line("Estimate shown", d.estimate)}${line("Best way to reach", d.preferred_contact)}${line("Message", lead.message)}`;
+  const text = `<b>New smart home request</b>${line("Form", lead.form)}${line("Name", name)}${line("Phone", d.phone)}${line("Email", d.email)}${line("Address", [d.address, d.city, d.zip].filter(Boolean).join(", "))}${line("Service", d.service)}${line("Inquiry", d.inquiry)}${line("Systems", lead.systems)}${line("Cameras", d.cameras)}${line("Estimate shown", d.estimate)}${line("Best way to reach", d.preferred_contact)}${line("Message", lead.message)}`;
   // The CRM announces the lead in Telegram itself, with buttons. From here only what it could not take.
   let report;
   try {

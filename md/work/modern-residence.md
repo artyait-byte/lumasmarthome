@@ -6,6 +6,10 @@ url: https://lumasmarthome.com/work/modern-residence
 
 # Modern Residence
 
+Five AV zones · Denon · Martin Logan · Sonos Arc
+
+[Start a project](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+
 ![Modern Residence](https://lumasmarthome.com/assets/photos/proj-mr-exterior.webp?v=21)
 
 [← All work](https://lumasmarthome.com/work)

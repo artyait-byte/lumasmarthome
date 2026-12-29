@@ -4,13 +4,39 @@ description: "Lutron RadioRA 3 and lighting scenes for Bradenton and Manatee Cou
 url: https://lumasmarthome.com/service-areas/bradenton/lighting
 ---
 
-Bradenton · Lighting
-
 # Lighting control in Bradenton
+
+Bradenton lighting jobs are often 'the switches never made sense after the remodel.' We overlay RadioRA 3, name the keypads in your words, and put the lanai on the same scene as the kitchen. Installed and programmed by our Lutron-certified team.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Bradenton](https://lumasmarthome.com/assets/photos/places/bradenton.webp?v=21)
 
-**Bradenton lighting jobs are often 'the switches never made sense after the remodel.' We overlay RadioRA 3, name the keypads in your words, and put the lanai on the same scene as the kitchen. Installed and programmed by our Lutron-certified team.**
+Typical price
+
+$1,400 to $3,200 for a few rooms. $12,000 to $38,000 for a whole house with landscape. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Bradenton and the rest of Manatee County
+
+We install
+
+Lutron RadioRA 3, HomeWorks and Ketra
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## Send your plan or photos, get a lighting price range
+
+A floor plan, a fixture schedule, or photos of the rooms and the switches you have now. Any one of them is enough to start.
+
+We reply with the system we would use, which circuits it controls, and a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 River and bay lots pick up glare later than Siesta, but the lanai is still the living room. Path lights, under-eave, and interior loads belong on one keypad, not three apps. Existing Manatee electrical is usually a RadioRA 3 job; new Lakewood Ranch construction can go further if we catch the drawings.
 
@@ -25,13 +51,11 @@ Same Sarasota studio, same line-item proposal. Manatee is not a 'service trip ex
 
 ![Smart lighting control](https://lumasmarthome.com/assets/photos/lighting-scene.webp?v=21)
 
-Bradenton · Lighting
-
 ## Ready for a walkthrough?
 
 Tell us about the house and what the lighting should do. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

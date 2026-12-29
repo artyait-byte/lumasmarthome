@@ -4,13 +4,29 @@ description: "LED cove lighting for tray ceilings, kitchens and stairs in new ho
 url: https://lumasmarthome.com/service-areas/east-of-i-75/lighting
 ---
 
-East of I-75 · Lighting
-
 # LED cove and tray-ceiling lighting for new homes east of I-75
+
+The tray ceiling is already there. The builder just did not light it. A warm, dimmable LED line hidden in the tray, under the kitchen cabinets and along the stairs is the change that makes a new house feel finished at night.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Visualization: LED above and under the kitchen cabinets, toe-kick glow and a tray-ceiling cove in a new Florida home](https://lumasmarthome.com/assets/photos/new-homes/kitchen-3layer.webp?v=21)
 
-**The tray ceiling is already there. The builder just did not light it. A warm, dimmable LED line hidden in the tray, under the kitchen cabinets and along the stairs is the change that makes a new house feel finished at night.**
+Typical price
+
+from $3,499 [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+East of I-75, Sarasota and Manatee Counties
+
+We install
+
+Lutron RadioRA 3, HomeWorks and Ketra
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
 
 We design and install it as a system rather than tape from a box: 24-volt LED strip in aluminum channels, drivers placed where they can be reached and stay cool, and dimming on Lutron, so the coves, the cans and the pendants share one keypad and one scene. You choose the colour of the white, usually 2700K to 3000K in bedrooms and living areas.
 
@@ -51,6 +67,16 @@ One tray ceiling or the whole floor, the work is the same.
 - Dimming set up with you in the room
 - Apple Home with Lutron Caseta
 
+## Send your plan or photos, get a lighting price range
+
+A floor plan, a fixture schedule, or photos of the rooms and the switches you have now. Any one of them is enough to start.
+
+We reply with the system we would use, which circuits it controls, and a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
+
 ## Frequently asked questions
 
 ### Can you add cove lighting to a finished tray ceiling? +
@@ -77,13 +103,11 @@ Yes. Stair and step lights depend on how the stairs are built, so a licensed ele
 
 No. We work across Sarasota and Manatee Counties. This page is about the new communities east of I-75 because that is where tray ceilings without lighting are most common.
 
-East of I-75 · Lighting
-
 ## Ready for a walkthrough?
 
 Tell us which zone to start with. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

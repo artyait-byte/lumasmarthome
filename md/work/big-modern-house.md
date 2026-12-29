@@ -4,9 +4,13 @@ description: "16 audio zones, 6 video zones, a Dolby Atmos theater, and 80+ spea
 url: https://lumasmarthome.com/work/big-modern-house
 ---
 
+# Big Modern House
+
 Texas
 
-# Big Modern House
+URC · 16 audio / 6 video zones · 7.2.4 Atmos theater · perimeter cameras
+
+[Start a project](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 ![Big Modern House](https://lumasmarthome.com/assets/photos/proj-bm-exterior.webp?v=21)
 

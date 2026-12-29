@@ -4,19 +4,45 @@ description: "Lighting control, motorized shades, cameras and Wi-Fi for Anna Mar
 url: https://lumasmarthome.com/service-areas/anna-maria-island
 ---
 
-Manatee County
-
 # Smart home systems on Anna Maria Island
+
+Anna Maria Island is three small cities on one barrier island: Anna Maria, Holmes Beach and Bradenton Beach. A lot of the houses are second homes or rentals, which changes what a system has to do. It has to be run and checked from somewhere else.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Anna Maria Island](https://lumasmarthome.com/assets/photos/places/anna-maria-island.webp?v=21)
 
-**Anna Maria Island is three small cities on one barrier island: Anna Maria, Holmes Beach and Bradenton Beach. A lot of the houses are second homes or rentals, which changes what a system has to do. It has to be run and checked from somewhere else.**
+Typical price
+
+Lighting from $1,400, shades from $900 each, four cameras from $2,500 installed. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Anna Maria Island and the rest of Manatee County
+
+We install
+
+Lutron, Sonos, Ubiquiti UniFi
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
 
 That usually means a network that can be diagnosed remotely, cameras that record on the property rather than to a subscription, and lighting and shade schedules that keep an empty house looking lived in. On the gulf side, shades that cut the afternoon glare without taking the water away are normally the first conversation.
 
 Many newer island houses are raised above the flood line, which puts the equipment closet and the cable runs in unusual places. We plan those on the drawings, before the walls close.
 
 ![A typical Anna Maria Island house](https://lumasmarthome.com/assets/photos/homes/anna-maria-island.webp?v=21)
+
+## Send photos or a plan, get a price range
+
+Photos of the rooms, a floor plan, or a few words about what is not working.
+
+We reply with what we would do first and a price range. Nobody comes to the house until you ask.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 ## What we install in Anna Maria Island
 
@@ -26,13 +52,11 @@ Many newer island houses are raised above the flood line, which puts the equipme
 
 Anna Maria, Holmes Beach, Bradenton Beach, Cortez, and the rest of Manatee County.
 
-Serving Anna Maria Island
-
 ## Ready for a walkthrough?
 
 Tell us about the house in Anna Maria Island. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

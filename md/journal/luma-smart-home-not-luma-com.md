@@ -65,7 +65,7 @@ Outdoor lighting December 16, 2026
 
 ## Tell us what the house should do
 
-New build, rebuild, or a system you inherited and have never liked. Send the plans or just describe the rooms, and we will come back with a scope and an honest range.
+New build, remodel, or a system you inherited and never liked. Send the plans or describe the rooms, and we come back with a scope and a price range.
 
 [Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 

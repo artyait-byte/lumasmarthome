@@ -4,11 +4,27 @@ description: "Lighting, Lutron and smart home for new homes in Venice: Wellen Pa
 url: https://lumasmarthome.com/service-areas/new-homes-venice
 ---
 
-Sarasota County
-
 # Smart home and lighting for new homes in Venice and Wellen Park
 
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
+
 ![Visualization: a new one-story coastal home in Wellen Park at dusk with roofline and path lighting](https://lumasmarthome.com/assets/photos/new-homes/hero-venice.webp?v=21)
+
+Typical price
+
+Lighting from $1,400, shades from $900 each, four cameras from $2,500 installed. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Venice new homes, Sarasota and Manatee Counties
+
+We install
+
+Lutron, Sonos, Ubiquiti UniFi
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
 
 ## Who this is for
 
@@ -238,13 +254,21 @@ The work is the same; the review by the community board is the main step. Many o
 
 Usually yes. We prepare the submission for the architectural review with product sheets, marked-up photos and our certificate of insurance, and install after approval.
 
-New homes in Venice
+## Send photos or a plan, get a price range
+
+Photos of the rooms, a floor plan, or a few words about what is not working.
+
+We reply with what we would do first and a price range. Nobody comes to the house until you ask.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 ## Ready for a walkthrough?
 
 Tell us about the house and what you want it to do. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

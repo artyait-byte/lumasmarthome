@@ -4,9 +4,11 @@ description: "Ongoing stewardship for the systems we installed — remote diagno
 url: https://lumasmarthome.com/support
 ---
 
-Customer support
-
 # Keep the house effortless, long after install.
+
+Service and care plans for smart homes in Sarasota and Manatee Counties, from $75 a month.
+
+[Request service](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 ![A LUMA technician walking a homeowner through the control app](https://lumasmarthome.com/assets/video/luma-care-poster.webp?v=21)
 
@@ -91,8 +93,6 @@ For estates and homes where downtime is not an option
 [Start Open Gulf →](https://lumasmarthome.com/contact)
 
 Membership covers planning, remote labor, and coordination. Hardware, truck rolls, and parts are invoiced separately at the discounted rates above. LUMA Smart Home is a DBA of Tegra-Media LLC, Sarasota. Low-voltage work is carried out with our Florida-licensed low-voltage partner.
-
-LUMA Care
 
 ## Need help today?
 

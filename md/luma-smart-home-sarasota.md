@@ -4,13 +4,11 @@ description: "LUMA Smart Home is a Sarasota, FL integrator for lighting, shades,
 url: https://lumasmarthome.com/luma-smart-home-sarasota
 ---
 
-Entity · Sarasota, Florida
-
 # LUMA Smart Home — the Sarasota studio.
 
 Residential technology. Not the events app, not the video model, not the camera SKU that shares a word.
 
-[Start a project →](https://lumasmarthome.com/contact)[Read the explainer](https://lumasmarthome.com/journal/luma-smart-home-not-luma-com)
+[Start a project](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 ![Sarasota marina](https://lumasmarthome.com/assets/photos/sarasota-marina.webp?v=21)
 

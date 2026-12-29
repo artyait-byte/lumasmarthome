@@ -4,13 +4,49 @@ description: "Dedicated cinema rooms and media suites in Sarasota — acoustics,
 url: https://lumasmarthome.com/service-areas/sarasota/theaters
 ---
 
-Sarasota · Home theaters
-
 # Home theater installation in Sarasota
+
+A Sarasota 'theater' is often a bonus room with a projector someone bought online. We will tell you if that room can become a cinema, or if you are better with a serious media wall and proper acoustics — before you buy a screen that does not fit the throw.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Sarasota](https://lumasmarthome.com/assets/photos/places/sarasota.webp?v=21)
 
-**A Sarasota 'theater' is often a bonus room with a projector someone bought online. We will tell you if that room can become a cinema, or if you are better with a serious media wall and proper acoustics — before you buy a screen that does not fit the throw.**
+Typical price
+
+$11,000 to $26,000 for 4 to 6 seats. $27,000 to $56,000 for 6 to 8 seats. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Sarasota and the rest of Sarasota County
+
+We install
+
+Sony and JVC projection, Dolby Atmos sound
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## What size screen fits your room?
+
+Measure from the screen wall to your eyes in the main seat. The size follows from the distance.
+
+At 12 ft, a 105-inch screen
+
+The picture is about 94 inches wide and 53 inches tall, and fills 36 degrees of your view.
+
+Seat to screen: **12 ft** What you watch most
+
+## Send your room, get a theater price range
+
+A photo from the back of the room, a sketch with the width, length and ceiling height, or the floor plan.
+
+We reply with the screen size, the speaker layout and the seating that fit, plus a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 CBS construction, tile, and gulf-facing glass fight two-channel and surround equally. We treat the room: absorption, bass management, and lighting scenes that actually go to black. Calibration is a measured pass, not a demo disc on install day.
 
@@ -65,13 +101,11 @@ It depends on the room, the screen, the seating and how much acoustic treatment 
 
 Yes. We start by measuring the room as it is. Speaker positions, bass and calibration are often worth fixing before any equipment is replaced.
 
-Sarasota · Home theaters
-
 ## Ready for a walkthrough?
 
 Tell us about the house and what the home theaters should do. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

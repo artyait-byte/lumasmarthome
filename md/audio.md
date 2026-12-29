@@ -4,13 +4,43 @@ description: "Invisible in-ceiling, in-wall, and outdoor audio tuned to each roo
 url: https://lumasmarthome.com/audio
 ---
 
-# Whole-Home Audio & Video · Sarasota & Manatee
+# Whole-Home Audio & Video in Sarasota & Manatee
 
-Sound that *fills the room,* not the architecture.
+Sound that fills the room, not the architecture.
+
+Whole-home audio that disappears into the architecture — invisible in-ceiling, in-wall, and outdoor speakers tuned to each room's geometry, with one app and one source list across every zone.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Audio & video](https://lumasmarthome.com/assets/photos/hero-audio-hifi.webp?v=21)
 
-**Whole-home audio that disappears into the architecture — invisible in-ceiling, in-wall, and outdoor speakers tuned to each room's geometry, with one app and one source list across every zone.** Three layers per home — the speakers in the architecture, the matrix that routes them, and the control surface that makes it all feel like one room.
+Typical price
+
+$3,500 to $9,500 for 1 to 3 rooms. $9,500 to $26,000 for 4 to 7 rooms. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Sarasota and Manatee Counties
+
+We install
+
+Sonos, Sonance, KEF and Bowers & Wilkins
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## Send your plan, get an audio price range
+
+A floor plan with the rooms marked, or photos of the ceilings where speakers would go.
+
+We reply with a speaker plan, the number of zones and a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
+
+Three layers per home — the speakers in the architecture, the matrix that routes them, and the control surface that makes it all feel like one room.
 
 ## Audio you can't see, control you don't think about.
 
@@ -40,11 +70,29 @@ Every zone measured with Room EQ Wizard. Bass response, decay, and time alignmen
 
 [![Urban Home](https://lumasmarthome.com/assets/photos/cases/urban-home/web-hero.webp?v=21) Urban Home Bowers & Wilkins · 7.1.2 Dolby Atmos · UniFi network](https://lumasmarthome.com/work/urban-home)[![Spacious Modern](https://lumasmarthome.com/assets/photos/cases/spacious-modern/web-hero.webp?v=21) Texas Spacious Modern Sonos whole-home audio · UniFi network · Sonance in-ceiling](https://lumasmarthome.com/work/spacious-modern)[![Big Modern House](https://lumasmarthome.com/assets/photos/proj-bm-exterior.webp?v=21) Texas Big Modern House URC · 16 audio / 6 video zones · 7.2.4 Atmos theater · perimeter cameras](https://lumasmarthome.com/work/big-modern-house)
 
+## Common questions
+
+### How much does whole-home audio cost?
+
+Our budget calculator uses $3,500 to $9,500 for 1 to 3 rooms, $9,500 to $26,000 for 4 to 7 rooms, and $21,000 to $58,000 for 8 to 14 rooms.
+
+### Can you hide the speakers?
+
+Yes. They sit flush in the ceiling and are painted to match, or go behind the finish where the room allows it.
+
+### Do outdoor speakers survive here?
+
+We use speakers rated for outdoor use and place them away from direct spray. Salt air is still hard on equipment, so we plan for service access.
+
+### Can we keep our Sonos?
+
+Usually. Sonos can feed in-ceiling and outdoor speakers through its amplifier, and it stays in the app you know.
+
 ## Start an audio conversation.
 
 Tell us about the home and the rooms that matter most. We'll send a zone plan within 48 hours.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ### Audio & video across Sarasota & Manatee
 

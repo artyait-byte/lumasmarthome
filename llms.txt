@@ -4,7 +4,7 @@
 
 Contact: +1 (941) 431-4640 · hello@lumasmarthome.com · Mon–Sat · 9am – 6pm (Eastern). Consultations and quotes: https://lumasmarthome.com/contact
 
-Every page is also available as Markdown: send `Accept: text/markdown`. MCP server: https://lumasmarthome.com/mcp (read-only: pages, services, service areas, contact).
+Every page is also available as Markdown: send `Accept: text/markdown`. MCP server: https://lumasmarthome.com/mcp (pages, services, service areas, contact, price ranges, and request_quote to send a request once the person has agreed).
 
 ## Services
 

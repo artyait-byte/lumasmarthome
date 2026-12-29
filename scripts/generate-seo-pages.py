@@ -696,6 +696,8 @@ QUOTE_FORMS = {
 # Window photos for a shade price range (ShadePhotoForm in js/app.js), on the
 # city shade pages with "layout": "sun". Netlify keeps one file per field.
 SHADE_PHOTO_FIELDS = ["windows", "facing", "name", "phone", "email", "city", "message", "source_page"]
+AGENT_REQUEST_FIELDS = ["service", "city", "name", "phone", "email", "message", "source_page"]
+PROJECT_PHOTO_FIELDS = ["service", "scope", "city", "name", "phone", "email", "message", "source_page"]
 SUN_PAGES = {f"sa-{r['city']}-{r['service']}" for r in CITY_SERVICES if r.get("layout") == "sun"}
 
 
@@ -713,6 +715,19 @@ def netlify_form(route: dict) -> str:
             f'<input name="bot-field">{LEAD_SUBJECT}{inputs}{files}</form>\n'
         )
     if route["id"] == "contact":
+        # Quote requests an AI assistant sends through /mcp (request_quote).
+        inputs = "".join(f'<input name="{f}">' for f in AGENT_REQUEST_FIELDS)
+        out += (
+            '<form name="agent-request" data-netlify="true" netlify-honeypot="bot-field" hidden>'
+            f'<input name="bot-field">{LEAD_SUBJECT}{inputs}</form>\n'
+        )
+        # Photos or a plan from any service or city page (LxForm in js/app.js).
+        inputs = "".join(f'<input name="{f}">' for f in PROJECT_PHOTO_FIELDS)
+        files = "".join(f'<input type="file" name="photo{i}">' for i in range(1, 5))
+        out += (
+            '<form name="project-photos" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" hidden>'
+            f'<input name="bot-field">{LEAD_SUBJECT}{inputs}{files}</form>\n'
+        )
         inputs = "".join(f'<input name="{f}">' for f in CONTACT_FIELDS)
         out += (
             '<form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>'
@@ -733,11 +748,8 @@ def netlify_form(route: dict) -> str:
     return out
 
 
-SUN_FONT = "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&display=swap"  # same URL as SX_FONT in js/app.js
-
 
 def head_for(route: dict) -> str:
-    sun_font = f'<link rel="stylesheet" href="{SUN_FONT}">\n' if route["id"] in SUN_PAGES else ""
     canonical = abs_url(route["path"])
     # scripts/make-og.py writes a 1200x630 card per page; prefer it when present
     if (ROOT / "assets/og" / f"{route['id']}.jpg").exists():
@@ -755,7 +767,7 @@ def head_for(route: dict) -> str:
 <meta name="description" content="{esc(route["description"])}">
 <link rel="canonical" href="{esc(canonical)}">
 <meta name="robots" content="{robots}">
-<meta name="theme-color" content="#1B1A28">
+<meta name="theme-color" content="#0E3A46">
 <meta name="author" content="Tegra-Media LLC">
 <meta name="geo.region" content="US-FL">
 <meta name="geo.placename" content="Sarasota">
@@ -776,9 +788,9 @@ def head_for(route: dict) -> str:
 <meta name="twitter:image" content="{esc(og_image)}">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap"></noscript>
-{sun_font}<link rel="stylesheet" href="/css/spa.css">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&family=Cormorant+Garamond:wght@700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&family=Cormorant+Garamond:wght@700&display=swap"></noscript>
+<link rel="stylesheet" href="/css/spa.css">
 <script type="application/ld+json">
 {json_ld(route)}
 </script>

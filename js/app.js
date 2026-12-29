@@ -30,10 +30,10 @@ function napInfo(){
 }
 /* Subject of the email Netlify sends for a form. "LUMA lead" always comes first,
    so one mail filter can put every website request in one folder. */
-const LEAD_NAMES = {'shade-photo-quote':'window photos', 'camera-quote':'cameras', 'landscape-lighting-quote':'landscape lighting', 'permanent-lighting-quote':'permanent lighting'};
+const LEAD_NAMES = {'shade-photo-quote':'window photos', 'camera-quote':'cameras', 'project-photos':'price range request', 'landscape-lighting-quote':'landscape lighting', 'permanent-lighting-quote':'permanent lighting'};
 function leadSubject(data){
   const who = data.get('name') || [data.get('first_name'), data.get('last_name')].filter(Boolean).join(' ');
-  const what = LEAD_NAMES[data.get('form-name')] || data.get('inquiry') || 'contact form';
+  const what = (data.get('service') && data.get('service') !== 'general' && data.get('service').replace(/-/g, ' ')) || LEAD_NAMES[data.get('form-name')] || data.get('inquiry') || 'contact form';
   data.set('subject', ['LUMA lead: ' + what, who, data.get('city')].filter(Boolean).join(', ').replace(/\s+/g, ' ').slice(0, 140));
 }
 function cityPageId(city){ return 'sa-'+city; }
@@ -297,10 +297,10 @@ const serviceIcons = {
   audio:    <g fill="none" stroke="white" strokeWidth="1.4" strokeLinecap="round"><path d="M9 11.5h3l3.5-4.5v16.5L12 19H9V11.5z"/><path d="M18 11a5 5 0 010 8"/><path d="M20 8.5a8.5 8.5 0 010 13"/></g>,
   networking:<g fill="none" stroke="white" strokeWidth="1.4" strokeLinecap="round"><path d="M5.5 11A12.8 12.8 0 0124.5 11" strokeOpacity=".4"/><path d="M8 14a10 10 0 0114 0" strokeOpacity=".65"/><path d="M10.5 17a6.5 6.5 0 019 0" strokeOpacity=".88"/><circle cx="15" cy="21" r="1.8" fill="white" stroke="none"/></g>,
   permanent:<g fill="none" stroke="white" strokeWidth="1.4" strokeLinecap="round"><path d="M4 10h22"/><circle cx="8" cy="14" r="1.6" fill="white" stroke="none"/><circle cx="15" cy="14" r="1.6" fill="white" stroke="none"/><circle cx="22" cy="14" r="1.6" fill="white" stroke="none"/><path d="M8 17v4M15 17v6M22 17v4" strokeOpacity=".6"/></g>,
-  automation:<g fill="none" stroke="white" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"><polyline points="5,15 15,6 25,15"/><path d="M8.5 14.5v8.5h5.5v-5h2v5h5.5v-8.5"/><circle cx="22" cy="9" r="3" fill="rgba(197,114,56,.9)" stroke="white" strokeWidth="1.1"/><line x1="22" y1="7.4" x2="22" y2="10.6" strokeWidth=".9"/><line x1="20.4" y1="9" x2="23.6" y2="9" strokeWidth=".9"/></g>,
+  automation:<g fill="none" stroke="white" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"><polyline points="5,15 15,6 25,15"/><path d="M8.5 14.5v8.5h5.5v-5h2v5h5.5v-8.5"/><circle cx="22" cy="9" r="3" fill="rgba(15,96,115,.9)" stroke="white" strokeWidth="1.1"/><line x1="22" y1="7.4" x2="22" y2="10.6" strokeWidth=".9"/><line x1="20.4" y1="9" x2="23.6" y2="9" strokeWidth=".9"/></g>,
 };
 
-function HexIcon({type='lighting', size=30, color='#C57238'}) {
+function HexIcon({type='lighting', size=30, color='#0F6073'}) {
   return (
     <svg width={size} height={size} viewBox="0 0 30 30">
       <polygon points="15,0 27.99,7.5 27.99,22.5 15,30 2.01,22.5 2.01,7.5" fill={color}/>
@@ -341,7 +341,7 @@ function MegaDropdown({active, hoverId, setHoverId, navigate}) {
             <NavLink key={s.id} page={s.page} navigate={navigate}
               className={`dd-item${hoverId===s.id?' active':''}`}
               onMouseEnter={()=>setHoverId(s.id)}>
-              <HexIcon type={s.id} size={30} color={hoverId===s.id?'#B5622A':'#C57238'}/>
+              <HexIcon type={s.id} size={30} color={hoverId===s.id?'#0B4858':'#0F6073'}/>
               <div className="dd-text"><strong className="dd-name">{s.name}</strong><p>{s.sub}</p></div>
             </NavLink>
           ))}
@@ -351,7 +351,7 @@ function MegaDropdown({active, hoverId, setHoverId, navigate}) {
             <NavLink key={s.id} page={s.page} navigate={navigate}
               className={`dd-item${hoverId===s.id?' active':''}`}
               onMouseEnter={()=>setHoverId(s.id)}>
-              <HexIcon type={s.id} size={30} color={hoverId===s.id?'#B5622A':'#C57238'}/>
+              <HexIcon type={s.id} size={30} color={hoverId===s.id?'#0B4858':'#0F6073'}/>
               <div className="dd-text"><strong className="dd-name">{s.name}</strong><p>{s.sub}</p></div>
             </NavLink>
           ))}
@@ -617,29 +617,18 @@ function LazyVideo({poster, base, label}) {
 }
 
 /* ── 1. HERO — the headline and nothing else ──────────────────────────── */
-function FxHero() {
-  return (
-    <section className="fx-hero" aria-label="LUMA Smart Home">
-      {/* the still sits under the clip, so the hero is a photograph whenever the
-          video is not playing: reduced-motion, blocked autoplay, slow network */}
-      <div className="fx-hero-still" style={{backgroundImage:`url('${lu('/assets/video/hero-sarasota-poster.jpg')}')`}} aria-hidden="true"/>
-      <video className="fx-hero-media" autoPlay muted loop playsInline preload="metadata"
-             poster={lu('/assets/video/hero-sarasota-poster.jpg')} aria-hidden="true">
+function FxHero({navigate}) {
+  return <LxHero navigate={navigate} here h1="Smart Home Installation in Sarasota" line="A house that answers to the light."
+    lede="Lutron lighting, motorized shades, cameras, audio, theaters and Wi-Fi, planned as one drawing set for homes in Sarasota and Manatee Counties."
+    image={lu('/assets/video/hero-sarasota-poster.jpg')} alt="Sarasota bayfront at dusk"
+    media={
+      <video className="fx-hero-media" autoPlay muted loop playsInline preload="metadata" aria-hidden="true">
         {/* phones get a 854px encode (~0.45 MB) instead of the 1600px one (~2 MB) */}
         <source src="/assets/video/hero-sarasota-mobile.webm" type="video/webm" media="(max-width: 767px)"/>
         <source src="/assets/video/hero-sarasota-mobile.mp4" type="video/mp4" media="(max-width: 767px)"/>
         <source src="/assets/video/hero-sarasota.webm" type="video/webm"/>
         <source src="/assets/video/hero-sarasota.mp4" type="video/mp4"/>
-      </video>
-      <div className="fx-hero-scrim" aria-hidden="true"/>
-      <div className="fx-field">
-        <div className="fx-hero-stage">
-          <h1 className="fx-d1">Smart Home Installation <em>in Sarasota.</em></h1>
-          <p className="fx-hero-sub">A house that answers to the light.</p>
-        </div>
-      </div>
-    </section>
-  );
+      </video>}/>;
 }
 
 /* ── 2. INTRO ─────────────────────────────────────────────────────────── */
@@ -826,7 +815,7 @@ function FxDisciplines({navigate}) {
     <section className="fx-band--plain fx-py-md">
       <div className="fx-wide">
         <div className="fx-heads" style={{maxWidth:768, marginBottom:48}}>
-          <p className="fx-lede"><strong style={{color:'var(--dark)'}}>Seven disciplines, one drawing set.</strong><br/>
+          <p className="fx-lede"><strong style={{color:'var(--dark)'}}>Eight systems, one drawing set.</strong><br/>
           Every layer of the house is designed together, so a keypad in the hall knows about the shades, the lights and the music behind it.</p>
         </div>
         <div className="fx-panels" ref={track}>
@@ -948,7 +937,7 @@ function FxRegion({navigate}) {
           </div>
           <div className="fx-values-copy">
             <div>
-              <h2 className="fx-d3">One studio, <em>five counties</em></h2>
+              <h2 className="fx-d3">One studio, two counties</h2>
               <div className="fx-lede">
                 <p>We cover {nap.area} out of Sarasota. Same crew, same drawing set and same aftercare whether the house is on Siesta Key or forty minutes inland.</p>
               </div>
@@ -1051,64 +1040,42 @@ function FxJournal({navigate}) {
 }
 
 /* ── 8. CTA ───────────────────────────────────────────────────────────── */
-function FxCta({navigate, title, body, label, onNavigate}) {
-  return (
-    <section className="fx-cta">
-      <div className="fx-cta-inner">
-        <h2 className="fx-d3" dangerouslySetInnerHTML={{__html: title || 'Tell us what the house should do'}}/>
-        <div className="fx-lede">
-          <p>{body || "New build, rebuild, or a system you inherited and have never liked. Send the plans or just describe the rooms, and we will come back with a scope and an honest range."}</p>
-        </div>
-        <FxActions navigate={navigate} onNavigate={onNavigate} label={label || 'Book a consultation'}/>
-      </div>
-    </section>
-  );
+function FxCta({navigate, title, body, label, onNavigate, here}) {
+  return <LxEnd navigate={navigate} title={title} here={here} onNavigate={onNavigate} label={label}
+    body={body || 'New build, remodel, or a system you inherited and never liked. Send the plans or describe the rooms, and we come back with a scope and a price range.'}/>;
 }
 
 function HomePage({navigate}) {
   return (
     <div className="page">
-      <FxHero/>
+      <FxHero navigate={navigate}/>
+      <LxFacts service="general" navigate={navigate}/>
+      <FxDisciplines navigate={navigate}/>
+      <FxScenes/>
+      <LxStart service="general"/>
+      <FxWork navigate={navigate}/>
       <FxIntro navigate={navigate}/>
       <FxSolutions navigate={navigate}/>
-      <FxScenes/>
       <FxSupport navigate={navigate}/>
-
-      <FxDisciplines navigate={navigate}/>
-
-      <FxWork navigate={navigate}/>
       {FX_QUOTES.length > 0 && <FxQuotes/>}
       <FxRegion navigate={navigate}/>
       <FxBrands/>
+      <LxFaq items={LX.general.faq} h2="Smart home questions, answered" navigate={navigate}/>
       <FxJournal navigate={navigate}/>
-      <FxCta navigate={navigate}/>
+      <FxCta navigate={navigate} here/>
     </div>
   );
 }
 
 /* ─── SHADING PAGE ─── */
 function ShadingPage({navigate}) {
-  const I = (d) => <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={d}/></svg>;
-  return <ServicePageShell navigate={navigate}
-    hero={{eyebrow:'Motorized shades', h1:'Three layers <em>of shade.</em>', kw:'Motorized Shades & Blinds · Sarasota & Manatee',
+  return <ServicePageShell service="shading" navigate={navigate}
+    hero={{eyebrow:'Motorized shades', h1:'Three layers <em>of shade.</em>', kw:'Motorized Shades & Blinds in Sarasota & Manatee',
       lead:'A Gulf Coast home needs solar shades for heat and glare, blackout for sleep and privacy, and drapery for the room. We design all three as one system, on the drawings, before the pockets are framed.',
       image: PHOTOS.heroShading, primaryLabel:'Plan my shading →', primaryAction:()=>navigate('contact'),
       secondaryLabel:'See finished houses', secondaryAction:()=>navigate('work')}}
     intro={{lead:'The sun moves; the shades already know.',
       body:'Lutron Sivoia QS and Somfy drives, quiet enough for a bedroom, on a schedule built around the actual sun on your actual glass. West-facing solar shades drop before the afternoon heat, every shade lifts ten minutes before sunset so the view comes back, and blackout closes when the house goes to bed.'}}
-    values={{h2:'Four moments <em>your shades already know</em>',
-      lead:'Scenes built around the sun, not around a timer.',
-      diagram:{image:lu('/assets/photos/layers-shading.jpg'), alt:'Cutaway of a living room and bedroom: east windows with shades raised, west glass with solar shades lowered, the lanai door open, blackout and drapery closed in the bedroom', pins:[[50,30],[17.8,33],[36.7,55],[75.6,33]], base:'base',
-        states:{base:lu('/assets/photos/live/shading-base.jpg'), morning:lu('/assets/photos/live/shade-morning.jpg'), afternoon:lu('/assets/photos/live/shade-afternoon.jpg'), sunset:lu('/assets/photos/live/shade-sunset.jpg'), night:lu('/assets/photos/live/shade-night.jpg'),
-          movie:lu('/assets/photos/live/sc-s-movie.jpg'), away:lu('/assets/photos/live/sc-s-away.jpg'), wake:lu('/assets/photos/live/sc-s-wake.jpg'), storm:lu('/assets/photos/live/sc-s-storm.jpg')},
-        modesTitle:'Scenarios',
-        modes:[{key:'wake',label:'Sunrise wake-up'},{key:'movie',label:'Afternoon movie'},{key:'away',label:'Away'},{key:'storm',label:'Storm'}]},
-      items:[
-        {icon:I('M12 3v2M5.6 5.6l1.4 1.4M3 12h2M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z'), title:'07:10 · Open east', show:'morning', desc:'Morning-facing shades rise. West stays closed to hold the cool until the sun swings around.'},
-        {icon:I('M12 3v18M3 12h18M12 8l4 4-4 4-4-4z'), title:'14:30 · Shield west', show:'afternoon', desc:'Solar shades drop on west-facing glass. AC load drops with them, and the finishes stay out of the UV.'},
-        {icon:I('M3 17h18M6 17V9l6-5 6 5v8'), title:'19:40 · Open all', show:'sunset', desc:'Ten minutes before sunset every shade lifts. The view comes back to the room for the best light of the day.'},
-        {icon:I('M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'), title:'22:45 · Close privacy', show:'night', desc:'Blackout in the bedrooms, drapery across the living areas. Night mode, one press on the keypad by the bed.'},
-      ]}}
     panels={{h2:'Three layers, <em>one pocket</em>',
       items:[
         {photo: PHOTOS.shadeFascia, title:'Solar shades', body:'Openness-weave fabric that tames glare and heat on the water side while keeping the view. The everyday layer on every gulf-facing pane.'},
@@ -1188,10 +1155,10 @@ function LightingMosaic() {
         .svc-mosaic-head{text-align:center;max-width:680px;margin:0 auto 44px}
         .svc-mosaic-head .sec-label{margin-bottom:12px}
         .svc-mosaic-head h2{font-family:var(--serif);font-size:clamp(2rem,3.4vw,3rem);line-height:1.1;font-weight:600;text-wrap:pretty}
-        .svc-mosaic-head h2 em{color:var(--accent);font-style:italic}
+        .svc-mosaic-head h2 em{color:var(--accent)}
         .svc-mosaic-head .lead{margin-top:14px;color:var(--mid);line-height:1.7;font-size:15px}
         .svc-mosaic-grid{display:grid;gap:.5rem;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:repeat(2,320px);grid-template-areas:"a b c" "a d e" "f f e"}
-        .svc-tile{position:relative;overflow:hidden;border-radius:14px;margin:0;background:#1B1A28;isolation:isolate}
+        .svc-tile{position:relative;overflow:hidden;border-radius:14px;margin:0;background:#10262D;isolation:isolate}
         .svc-tile[data-area="a"]{grid-area:a}
         .svc-tile[data-area="b"]{grid-area:b}
         .svc-tile[data-area="c"]{grid-area:c}
@@ -1209,7 +1176,7 @@ function LightingMosaic() {
         .svc-tile h4::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 320ms ease}
         .svc-tile:hover h4::after{transform:scaleX(1)}
         .svc-tile p{font-family:var(--sans);font-size:.85rem;color:rgba(255,255,255,.7);margin:6px 0 0;line-height:1.45}
-        .svc-mosaic-foot{text-align:center;margin-top:36px;color:var(--mid);font-size:.9rem;font-style:italic}
+        .svc-mosaic-foot{text-align:center;margin-top:36px;color:var(--mid);font-size:.9rem}
         @media (max-width:1099px){
           .svc-mosaic-inner{padding:0 40px}
           .svc-mosaic-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;grid-template-areas:"a a" "b c" "d e" "f f"}
@@ -1250,8 +1217,8 @@ function LightingMosaic() {
 /* ─── LIGHTING PAGE ─── */
 function LightingPage({navigate}) {
   const I = (d) => <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={d}/></svg>;
-  return <ServicePageShell navigate={navigate}
-    hero={{eyebrow:'Lighting control', h1:'Your fixtures. <em>Our controls.</em>', kw:'Lutron Lighting Control · Sarasota & Manatee',
+  return <ServicePageShell service="lighting" navigate={navigate}
+    hero={{eyebrow:'Lighting control', h1:'Your fixtures. <em>Our controls.</em>', kw:'Lutron Lighting Control in Sarasota & Manatee',
       lead:'Lighting is the most personal layer of a home. LUMA coordinates your fixture specification with a control design that makes every room feel exactly as intended, at 8am and at 8pm.',
       image: PHOTOS.lightingKetra, primaryLabel:'Start your lighting project →', primaryAction:()=>navigate('contact'),
       secondaryLabel:'For designers & builders', secondaryAction:()=>navigate('designers')}}
@@ -1351,7 +1318,7 @@ function DesignersPage({navigate}) {
   const trade = () => { CONTACT_PRESET = 'Designer or builder'; };
   return (
     <div className="page">
-      <FxInnerHero kicker="Designers & builders" h1="Your vision. Our wiring." image={PHOTOS.heroDesigners} alt="Architectural lighting in a finished Gulf Coast living room"/>
+      <FxInnerHero navigate={navigate} h1="Smart Home Partner for Designers & Builders" line="Your vision. Our wiring." label="Start a trade inquiry" image={PHOTOS.heroDesigners} alt="Architectural lighting in a finished Gulf Coast living room"/>
 
       <section className="fx-band--plain fx-py-lg">
         <div className="fx-wide">
@@ -1455,8 +1422,8 @@ const TH_CREDS = [
 
 function TheatersPage({navigate}) {
   const I = (d) => <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={d}/></svg>;
-  return <ServicePageShell navigate={navigate}
-    hero={{eyebrow:'Home theaters', h1:'Designed for <em>sound,</em> not retrofitted.', kw:'Home Theater Installation · Sarasota & Manatee',
+  return <ServicePageShell service="theaters" navigate={navigate}
+    hero={{eyebrow:'Home theaters', h1:'Designed for <em>sound,</em> not retrofitted.', kw:'Home Theater Installation in Sarasota & Manatee',
       lead:'The difference between a TV in a media room and a true home theater is acoustic intent: walls, seating, screen and speakers designed together, then calibrated in the room they live in.',
       image: PHOTOS.theater, primaryLabel:'Plan my theater →', primaryAction:()=>navigate('contact'),
       secondaryLabel:'See recent rooms', secondaryAction:()=>navigate('work')}}
@@ -1532,8 +1499,8 @@ const AU_WHY = [
 
 function AutomationPage({navigate}) {
   const I = (d) => <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={d}/></svg>;
-  return <ServicePageShell navigate={navigate}
-    hero={{eyebrow:'Home automation', h1:'One press, <em>the right state.</em>', kw:'Home Automation Systems · Sarasota & Manatee',
+  return <ServicePageShell service="automation" navigate={navigate}
+    hero={{eyebrow:'Home automation', h1:'One press, <em>the right state.</em>', kw:'Home Automation Systems in Sarasota & Manatee',
       lead:'Automation is the quiet layer that lets lighting, shades, climate, audio and security move together. Four states the house already knows; you can override any of them, but most days you will not need to.',
       image: PHOTOS.automationHero, primaryLabel:'Plan my system →', primaryAction:()=>navigate('contact')}}
     intro={{lead:'We build on open, professional platforms.',
@@ -1557,7 +1524,7 @@ function AutomationPage({navigate}) {
   />;
 }
 /* ─── SHARED VALUE-PROP / WHY / WORK BLOCKS ─── */
-function ServicePageShell({hero, valueProp, why, projects, credentials, ctaCopy, formName, installGrid, navigate, intro, values, panels, pair, faq, ctaTitle, ctaBody, scenes, cases, diagram, aside, packages, quote, reel}) {
+function ServicePageShell({hero, valueProp, why, projects, credentials, ctaCopy, formName, installGrid, navigate, intro, values, panels, pair, faq, ctaTitle, ctaBody, scenes, cases, diagram, aside, packages, quote, reel, service}) {
   /* The reference's inner page, section for section: a short hero, one
      centred paragraph with a bold lead, a "what it does for you" grid (copy
      in five columns, four icon items in seven), a row of photo cards, and
@@ -1580,34 +1547,13 @@ function ServicePageShell({hero, valueProp, why, projects, credentials, ctaCopy,
   const pin = <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>;
   return (
     <div className="page">
-      {/* 1. hero — the site's inner hero, kicker + headline + lead */}
-      <section style={{display:'grid',gridTemplateColumns:'1fr 1fr',minHeight:'min(88vh,780px)',background:'var(--dark)',overflow:'hidden'}} className="lit-hero-wrap">
-        <div style={{display:'flex',flexDirection:'column',justifyContent:'center',padding:'88px 64px 88px 80px',background:'var(--dark)',color:'#FCFAF6'}} className="lit-hero-text">
-          {/* the reference's inner hero carries the kicker and the headline, nothing
-              else; the lead opens the intro paragraph and the buttons live in the
-              header and the closing CTA. With hero.kw the kicker is the H1 (the
-              search phrase) and the slogan keeps the headline's size as a <p>. */}
-          {hero.kw ? <>
-            <h1 className="fx-hero-kw">{hero.kw}</h1>
-            <p className="fx-hero-slogan" dangerouslySetInnerHTML={{__html: hero.h1.replace(/<em>/g,'<em style="color:#F4C9A8;font-style:italic">')}}/>
-          </> : <>
-            <div style={{fontSize:12,letterSpacing:'.16em',textTransform:'uppercase',color:'var(--accent)',fontWeight:600,marginBottom:22}}>{hero.eyebrow}</div>
-            <h1 style={{fontFamily:'var(--serif)',color:'#FCFAF6',margin:0}} dangerouslySetInnerHTML={{__html: hero.h1.replace(/<em>/g,'<em style="color:#F4C9A8;font-style:italic">')}}/>
-          </>}
-        </div>
-        <div style={{position:'relative',overflow:'hidden',minHeight:480}}>
-          <img loading="eager" fetchpriority="high" decoding="async" src={hero.image} alt={hero.eyebrow} style={{width:'100%',height:'100%',objectFit:'cover',objectPosition:'center center',display:'block'}}/>
-        </div>
-      </section>
+      <LxHero navigate={navigate} here h1={stripEm(hero.kw || hero.h1)} line={hero.kw ? stripEm(hero.h1) : null} lede={introLead} image={hero.image} alt={hero.eyebrow}/>
+      <LxFacts service={service} navigate={navigate}/>
+      {service === 'shading' && <LxSun/>}
+      {service === 'theaters' && <LxScreen/>}
+      {!quote && <LxStart service={service}/>}
 
-      {/* 2. intro — one centred paragraph, bold lead */}
-      <section className="fx-band--plain fx-py-md">
-        <div className="fx-field">
-          <div className="fx-intro-prose">
-            <p><strong>{introLead}</strong> {introBody}</p>
-          </div>
-        </div>
-      </section>
+      {introBody && <section className="fx-band--plain fx-py-md"><div className="fx-field"><div className="fx-intro-prose"><p>{introBody}</p></div></div></section>}
 
       {/* 2b. instant quote — pages that price themselves, straight under the intro */}
       {quote}
@@ -1627,6 +1573,13 @@ function ServicePageShell({hero, valueProp, why, projects, credentials, ctaCopy,
           </div>
         </section>
       )}
+
+      {service === 'shading' && <LxShadeSystem/>}
+      {service === 'shading' && (
+        <section className="sx sx-sec ss-film"><div className="sx-wrap">
+          <LazyVideo poster={lu('/assets/video/shades-day-poster.jpg')} base="/assets/video/shades-day" label="One room through a day: the shades lower for the afternoon, lift for sunset and close at night"/>
+          <div><h2>One press, every shade</h2><p>The same room through one day. Shades come down on the bright side, lift for sunset, and close for the night. Lights follow on the same keypad.</p><p className="ss-cap">Illustration of the system, not a finished project.</p><a className="sx-btn" href="#start">Get a price range</a></div>
+        </div></section>)}
 
       {scenes && <FxScenes heading={scenes.h2} lede={scenes.lead} band={false}/>}
 
@@ -1745,28 +1698,14 @@ function ServicePageShell({hero, valueProp, why, projects, credentials, ctaCopy,
         </section>
       )}
 
-      {/* 5. FAQ — the reference's accordion, only where a page has questions */}
-      {faq && (
-        <section className="fx-band fx-py-lg">
-          <div className="fx-field">
-            <div className="fx-heads" style={{marginBottom:32}}><h2 className="fx-d3">Questions we get asked</h2></div>
-            <div className="fx-faq">
-              {faq.map((q,i) => (
-                <details key={i} className="fx-faq-item" open={i===0}>
-                  <summary>{q.q}<i aria-hidden="true">+</i></summary>
-                  <p>{q.a}</p>
-                </details>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
+      {quote && <LxStart service={service}/>}
+      <LxFaq items={faq || lxOf(service).faq} navigate={navigate}/>
 
       {/* 6. CTA — the wave field, form-free */}
       <FxCta navigate={navigate}
         title={ctaTitle || (ctaCopy && ctaCopy.h2)}
         body={ctaBody || (ctaCopy && ctaCopy.lead)}
-        label="Book a consultation"/>
+        here/>
     </div>
   );
 }
@@ -1887,12 +1826,12 @@ function FxDiagram({vals}){
 
 /* ─── AUDIO PAGE ─── */
 function AudioPage({navigate}) {
-  return <ServicePageShell
+  return <ServicePageShell service="audio"
     navigate={navigate}
     formName="audio-inquiry"
     hero={{
       eyebrow:'Audio & video',
-      h1:'Sound that <em>fills the room,</em> not the architecture.', kw:'Whole-Home Audio & Video · Sarasota & Manatee',
+      h1:'Sound that <em>fills the room,</em> not the architecture.', kw:'Whole-Home Audio & Video in Sarasota & Manatee',
       lead:'Whole-home audio that disappears into the architecture — invisible in-ceiling, in-wall, and outdoor speakers tuned to each room\'s geometry, with one app and one source list across every zone.',
       image: PHOTOS.audioHero,
       primaryLabel:'Hear a finished system →', primaryAction:()=>navigate('work'),
@@ -2353,7 +2292,7 @@ const PERMANENT_CAT = (() => {
 
 /* ─── LANDSCAPE LIGHTING PAGE ─── */
 function LandscapeLightingPage({navigate}) {
-  return <ServicePageShell
+  return <ServicePageShell service="landscape-lighting"
     navigate={navigate}
     hero={{
       eyebrow:'Landscape lighting',
@@ -2379,11 +2318,11 @@ function LandscapeLightingPage({navigate}) {
 /* ─── PERMANENT LIGHTING PAGE ─── */
 function PermanentLightingPage({navigate}) {
   const I = (d) => <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={d}/></svg>;
-  return <ServicePageShell
+  return <ServicePageShell service="permanent-lighting"
     navigate={navigate}
     hero={{
       eyebrow:'Permanent outdoor lighting',
-      h1:'The roofline, <em>drawn in light.</em>', kw:'Permanent Outdoor Lighting · Sarasota & Manatee',
+      h1:'The roofline, <em>drawn in light.</em>', kw:'Permanent Outdoor Lighting in Sarasota & Manatee',
       lead:'A slim channel under the overhangs, colour-matched to the fascia and invisible by day. At night it traces the architecture in warm white, and the same line does security, game day and the holidays from a preset.',
       image: PHOTOS.permWarm,
       primaryLabel:'See a lit house →', primaryAction:()=>navigate('work'),
@@ -2473,7 +2412,7 @@ function PermanentLightingPage({navigate}) {
 
 /* ─── NETWORKING PAGE ─── */
 function NetworkingPage({navigate}) {
-  return <ServicePageShell
+  return <ServicePageShell service="networking"
     navigate={navigate}
     formName="networking-inquiry"
     installGrid={{
@@ -2489,7 +2428,7 @@ function NetworkingPage({navigate}) {
     }}
     hero={{
       eyebrow:'Networking',
-      h1:'A network <em>your home is built on,</em> not bolted to.', kw:'Home Wi-Fi & Network Cabling · Sarasota & Manatee',
+      h1:'A network <em>your home is built on,</em> not bolted to.', kw:'Home Wi-Fi & Network Cabling in Sarasota & Manatee',
       lead:'Enterprise-grade Wi-Fi and structured cabling designed before drywall. Wired wherever wires can land, mesh only where it belongs — so every device works the day you move in.',
       image: PHOTOS.netRack,
       primaryLabel:'See a finished rack →', primaryAction:()=>navigate('work'),
@@ -2670,7 +2609,7 @@ function ContactPage({navigate}) {
   );
   return (
     <div className="page">
-      <FxInnerHero kicker="Contact us" h1="Start your project" image={PLACE_PHOTO('sarasota')} alt="Sarasota from the bay"/>
+      <FxInnerHero navigate={navigate} h1="Start your project" action={false} lede="Tell us about the house and what you want it to do. We answer in 1 to 2 business days." image={PLACE_PHOTO('sarasota')} alt="Sarasota from the bay"/>
 
       <section className="fx-band--plain fx-py-md" style={{paddingBottom:32}}>
         <div className="fx-field">
@@ -2949,7 +2888,7 @@ function DetailedBudgetWizard(){
                   onChange={e=>set('sqft', Math.max(1500, Math.min(25000, +e.target.value||0)))} />
                 <span style={{fontSize:13,color:'var(--mid)'}}>sq ft</span>
                 <input type="range" min="1500" max="20000" step="250" value={a.sqft}
-                  onChange={e=>set('sqft', +e.target.value)} style={{flex:1,minWidth:200,accentColor:'#C57238'}}/>
+                  onChange={e=>set('sqft', +e.target.value)} style={{flex:1,minWidth:200,accentColor:'#0F6073'}}/>
               </div>
             </div>
             <div className="bw-q">
@@ -3070,7 +3009,7 @@ function DetailedBudgetWizard(){
                   onChange={e=>set('shades', Math.max(0,Math.min(80, +e.target.value||0)))}/>
                 <span style={{fontSize:13,color:'var(--mid)'}}>shades</span>
                 <input type="range" min="0" max="40" step="1" value={a.shades}
-                  onChange={e=>set('shades', +e.target.value)} style={{flex:1,minWidth:200,accentColor:'#C57238'}}/>
+                  onChange={e=>set('shades', +e.target.value)} style={{flex:1,minWidth:200,accentColor:'#0F6073'}}/>
               </div>
             </div>
             <div className="bw-q">
@@ -3349,7 +3288,7 @@ function PartnerCerts() {
 function AboutPage({navigate}) {
   return (
     <div className="page">
-      <FxInnerHero kicker="About us" h1="We build homes around the Gulf Coast hour." image={PHOTOS.heroAbout} alt="Sarasota marina"/>
+      <FxInnerHero navigate={navigate} h1="We build homes around the Gulf Coast hour." lede="LUMA Smart Home is a residential technology studio in Sarasota, Florida." image={PHOTOS.heroAbout} alt="Sarasota marina"/>
 
       <section className="fx-band--plain fx-py-md">
         <div className="fx-field">
@@ -3446,7 +3385,7 @@ function ServiceSupportPage({navigate}) {
   const toPlans = (e) => { e.preventDefault(); const el = document.getElementById('plans'); if (el) el.scrollIntoView({behavior:'smooth'}); };
   return (
     <div className="page">
-      <FxInnerHero kicker="Customer support" h1="Keep the house effortless, long after install." image={lu('/assets/video/luma-care-poster.jpg')} alt="A LUMA technician walking a homeowner through the control app"/>
+      <FxInnerHero navigate={navigate} h1="Keep the house effortless, long after install." lede="Service and care plans for smart homes in Sarasota and Manatee Counties, from $75 a month." label="Request service" image={lu('/assets/video/luma-care-poster.jpg')} alt="A LUMA technician walking a homeowner through the control app"/>
 
       <section className="fx-band--plain fx-py-lg">
         <div className="fx-wide">
@@ -3581,41 +3520,8 @@ function BudgetCalculatorPage({navigate}) {
   const fmt = n => '$'+Math.round(n/1000)+'k';
   return (
     <div className="page">
-      {/* Hero — light split with modern FL home */}
-      <section style={{
-        display:'grid', gridTemplateColumns:'1fr 1.1fr',
-        minHeight:'min(82vh,720px)', overflow:'hidden',
-        background:'var(--cream)',
-      }} className="lit-hero-wrap">
-        {/* left — cream text panel */}
-        <div style={{
-          display:'flex', flexDirection:'column', justifyContent:'center',
-          padding:'88px 64px 88px 80px', background:'var(--cream)',
-        }} className="lit-hero-text">
-          <div style={{fontSize:12,letterSpacing:'.16em',textTransform:'uppercase',color:'var(--accent)',fontWeight:600,marginBottom:20}}>Budget calculator · Gulf Coast</div>
-          <h1 style={{
-            fontFamily:'var(--serif)', fontSize:'clamp(38px,4.4vw,62px)',
-            fontWeight:600, lineHeight:1.08, color:'var(--dark)',
-            margin:'0 0 22px', textWrap:'balance',
-          }}>Three tiers. <em style={{color:'var(--accent)',fontStyle:'italic'}}>One honest range.</em></h1>
-          <p style={{fontSize:18,lineHeight:1.72,color:'var(--mid)',maxWidth:460,margin:'0 0 28px'}}>Smart-home budgets vary widely. These ranges reflect what we actually build for Gulf Coast homes — design, hardware, installation, and two-year service all in.</p>
-          <ul style={{listStyle:'none',padding:0,margin:'0 0 32px',display:'flex',flexDirection:'column',gap:10}}>
-            {['Whole-home packages from $85k – $450k+','Sarasota area installations since 2016','Proposal within 48 hrs of a site walk'].map(t=>(
-              <li key={t} style={{display:'flex',alignItems:'flex-start',gap:10,fontSize:16,color:'var(--dark)',lineHeight:1.5}}>
-                <span style={{color:'var(--accent)',flexShrink:0,marginTop:3,fontWeight:700}}>✓</span>{t}
-              </li>
-            ))}
-          </ul>
-          <div style={{display:'flex',gap:12,flexWrap:'wrap'}}>
-            <button className="btn-solid" style={{fontSize:16,padding:'14px 28px'}} onClick={()=>navigate('contact')}>Get a tailored quote →</button>
-          </div>
-        </div>
-        {/* right — modern FL home photo */}
-        <div style={{position:'relative',overflow:'hidden',minHeight:480}}>
-          <img loading="lazy" decoding="async" src={PHOTOS.heroModernHome} alt="Modern luxury home Gulf Coast" style={{width:'100%',height:'100%',objectFit:'cover',objectPosition:'center 40%',display:'block'}}/>
-          <div style={{position:'absolute',inset:0,background:'linear-gradient(270deg,transparent 55%,rgba(248,244,237,.18) 100%)'}}/>
-        </div>
-      </section>
+      <LxHero navigate={navigate} h1="Smart home budget calculator" line="Three tiers. One honest range." image={PHOTOS.heroModernHome} alt="Modern Gulf Coast home"
+        lede="Ranges for Gulf Coast homes, with design, hardware, installation and programming. Slide the size, pick the systems, and see where you land." label="Get a tailored quote"/>
 
       <section className="th-section">
         <div className="sec-label">Sample budgets</div>
@@ -3638,19 +3544,19 @@ function BudgetCalculatorPage({navigate}) {
         <div className="th-section--cream-inner">
           <div className="sec-label">Quick estimator</div>
           <h2 className="sec-title">Roughly, <em>where do you land?</em></h2>
-          <div style={{maxWidth:760,margin:'40px auto 0',background:'#fff',borderRadius:18,padding:'32px 36px',border:'1px solid rgba(0,0,0,.06)'}}>
-            <label style={{display:'block',fontSize:13,letterSpacing:'.08em',textTransform:'uppercase',color:'var(--mid)',marginBottom:10}}>Approx. square footage: <strong style={{color:'var(--accent)',fontSize:16,letterSpacing:0,textTransform:'none'}}>{sqft.toLocaleString('en-US')} sq ft</strong></label>
-            <input type="range" min="2000" max="15000" step="250" value={sqft} onChange={e=>setSqft(+e.target.value)} style={{width:'100%',accentColor:'#C57238'}}/>
+          <div style={{maxWidth:760,margin:'40px auto 0',background:'#fff',borderRadius:4,padding:'32px 36px',border:'1px solid rgba(0,0,0,.06)'}}>
+            <label style={{display:'block',fontSize:13,letterSpacing:0,textTransform:'none',color:'var(--mid)',marginBottom:10}}>Approx. square footage: <strong style={{color:'var(--accent)',fontSize:16,letterSpacing:0,textTransform:'none'}}>{sqft.toLocaleString('en-US')} sq ft</strong></label>
+            <input type="range" min="2000" max="15000" step="250" value={sqft} onChange={e=>setSqft(+e.target.value)} style={{width:'100%',accentColor:'#0F6073'}}/>
             <div style={{display:'flex',flexWrap:'wrap',gap:10,marginTop:24}}>
               {services.map(s=>(
                 <button type="button" key={s.k} onClick={()=>setPicks({...picks,[s.k]:!picks[s.k]})}
-                  style={{padding:'10px 16px',borderRadius:999,border:'1px solid '+(picks[s.k]?'var(--accent)':'rgba(0,0,0,.15)'),background:picks[s.k]?'var(--accent)':'#fff',color:picks[s.k]?'#fff':'var(--dark)',fontSize:13,cursor:'pointer',transition:'all .15s'}}>
+                  style={{padding:'10px 16px',borderRadius:4,border:'1px solid '+(picks[s.k]?'var(--accent)':'rgba(0,0,0,.15)'),background:picks[s.k]?'var(--accent)':'#fff',color:picks[s.k]?'#fff':'var(--dark)',fontSize:13,cursor:'pointer',transition:'all .15s'}}>
                   {s.label}
                 </button>
               ))}
             </div>
             <div style={{marginTop:32,paddingTop:24,borderTop:'1px solid rgba(0,0,0,.08)',display:'flex',justifyContent:'space-between',alignItems:'baseline'}}>
-              <span style={{fontSize:13,letterSpacing:'.08em',textTransform:'uppercase',color:'var(--mid)'}}>Estimated range</span>
+              <span style={{fontSize:13,letterSpacing:0,textTransform:'none',color:'var(--mid)'}}>Estimated range</span>
               <span style={{fontFamily:'var(--serif)',fontSize:36,fontWeight:600,color:'var(--accent)'}}>{fmt(est*0.85)} – {fmt(est*1.2)}</span>
             </div>
             <p style={{fontSize:12,color:'var(--mid)',margin:'12px 0 0',lineHeight:1.6}}>Indicative only. Final numbers depend on hardware tier, finish quality, site conditions, and integration depth. We'll send a real proposal within 48 hours of a property walk-through.</p>
@@ -3661,10 +3567,10 @@ function BudgetCalculatorPage({navigate}) {
       {/* Detailed multi-step wizard */}
       <DetailedBudgetWizard/>
 
-      <section className="th-section" style={{textAlign:'center',paddingTop:64,paddingBottom:88}}>
+      <section className="th-section" style={{textAlign:'left',paddingTop:64,paddingBottom:88}}>
         <h2 className="sec-title">Ready for a <em>real number?</em></h2>
         <p className="sec-body">Tell us about the property and the systems that matter. We'll send a tailored proposal within two business days.</p>
-        <div style={{marginTop:28,display:'flex',gap:12,justifyContent:'center',flexWrap:'wrap'}}>
+        <div style={{marginTop:28,display:'flex',gap:12,justifyContent:'flex-start',flexWrap:'wrap'}}>
           <button className="btn-solid" onClick={()=>navigate('contact')}>Start a conversation →</button>
           <button className="btn-ghost" onClick={()=>navigate('home')}>Back to home</button>
         </div>
@@ -3867,13 +3773,7 @@ function FxCasePage({id, navigate}){
   const c = LUMA_CASES[id], d = CASE_DETAIL[id];
   return (
     <div className="page">
-      <section className="lit-hero-wrap fx-hero--case">
-        <div>
-          {c.place && <div>{c.place}</div>}
-          <h1>{c.title}</h1>
-        </div>
-        <div><img src={c.photo} alt={c.title} loading="eager" fetchpriority="high" decoding="async"/></div>
-      </section>
+      <LxHero navigate={navigate} h1={c.title} line={c.place} lede={c.scope} image={c.photo} alt={c.title} label="Start a project"/>
 
       <article className="fx-case-intro">
         <div className="fx-case-inner">
@@ -3932,23 +3832,8 @@ function Crumbs({items, navigate}){
   );
 }
 
-function GeoHero({eyebrow, h1, lede, image, alt, navigate, primary, secondary}){
-  return (
-    <section className="lit-hero-wrap geo-hero">
-      <div className="lit-hero-text geo-hero-text">
-        {eyebrow && <div className="geo-eyebrow">{eyebrow}</div>}
-        <h1>{h1}</h1>
-        <p>{lede ? <LinkedText text={lede} navigate={navigate}/> : lede}</p>
-        <div className="geo-hero-actions">
-          <NavLink page={(primary && primary.page) || 'contact'} navigate={navigate} className="btn-solid">{(primary && primary.label) || 'Book a consultation →'}</NavLink>
-          {secondary && <NavLink page={secondary.page} navigate={navigate} className="btn-ghost">{secondary.label}</NavLink>}
-        </div>
-      </div>
-      <div className="geo-hero-photo">
-        <img loading="lazy" decoding="async" src={image} alt={alt || h1}/>
-      </div>
-    </section>
-  );
+function GeoHero({h1, lede, image, alt, navigate, primary}){
+  return <LxHero h1={h1} lede={lede} image={image} alt={alt || h1} navigate={navigate} page={primary && primary.page} label={primary && primary.label.replace(/ →$/, '')}/>;
 }
 
 /* ── Location pages, on the reference's /locations pattern ──────────────
@@ -3970,28 +3855,18 @@ const cityHomePhoto = (id, c) => (c && c.home_photo) ? lu(c.home_photo) : PLACE_
 const cityWhere = (c) => c.region ? 'new homes ' + c.name.charAt(0).toLowerCase() + c.name.slice(1) : c.name;
 const cityMapQuery = (c) => c.map_query || (c.name + ', Florida');
 
-function FxInnerHero({kicker, h1, image, alt}){
-  return (
-    <section className="lit-hero-wrap">
-      <div className="lit-hero-text">
-        <div>{kicker}</div>
-        <h1 style={{fontFamily:'var(--serif)',color:'#FCFAF6',margin:0}}>{h1}</h1>
-      </div>
-      <div style={{position:'relative',overflow:'hidden'}}>
-        <img loading="eager" fetchpriority="high" decoding="async" src={image} alt={alt || ''} style={{width:'100%',height:'100%',objectFit:'cover',display:'block'}}/>
-      </div>
-    </section>
-  );
+function FxInnerHero({h1, line, lede, image, alt, here, navigate, label, page, action}){
+  return <LxHero h1={h1} line={line} lede={lede} image={image} alt={alt} here={here} navigate={navigate} label={label} page={page} action={action}/>;
 }
 
-function FxCallout({kicker, h2, body, navigate, actions=true, label, onNavigate}){
+function FxCallout({kicker, h2, body, navigate, actions=true, label, onNavigate, here}){
+  if (actions) return <LxEnd navigate={navigate} title={h2} body={body} label={label} onNavigate={onNavigate} here={here}/>;
   return (
     <section className="fx-callout">
       <div className="fx-callout-inner">
         {kicker && <p className="fx-callout-kicker">{kicker}</p>}
         <h2 className="fx-d3">{h2}</h2>
         {body && <div className="fx-lede"><p>{body}</p></div>}
-        {actions && <FxActions navigate={navigate} tone="dark" label={label} onNavigate={onNavigate}/>}
       </div>
     </section>
   );
@@ -4036,7 +3911,7 @@ function ServiceAreasHub({navigate}){
   const nap = napInfo();
   return (
     <div className="page">
-      <FxInnerHero kicker="Service areas" h1="Serving Sarasota & Manatee Counties" image={PLACE_PHOTO('sarasota')} alt="Sarasota bayfront"/>
+      <FxInnerHero navigate={navigate} h1="Serving Sarasota & Manatee Counties" image={PLACE_PHOTO('sarasota')} alt="Sarasota bayfront"/>
       <section className="fx-band--plain fx-py-md">
         <div className="fx-field">
           <div className="fx-intro-prose">
@@ -4132,8 +4007,9 @@ function RegionPage({cityId, city, navigate}){
   const services = g.services || {};
   return (
     <div className="page">
-      <FxInnerHero kicker={city.county} h1={city.h1} image={city.hero ? lu(city.hero) : cityPlacePhoto(cityId, city)} alt={city.hero_alt || city.name}/>
+      <FxInnerHero navigate={navigate} here h1={city.h1} image={city.hero ? lu(city.hero) : cityPlacePhoto(cityId, city)} alt={city.hero_alt || city.name}/>
 
+      <LxFacts service="general" navigate={navigate} area={city.region ? city.name + ', Sarasota and Manatee Counties' : city.name + ' and the rest of ' + city.county}/>
       <section className="fx-band--plain fx-py-lg">
         <div className="fx-wide">
           <div className="fx-heads" style={{marginBottom:48}}>
@@ -4164,8 +4040,8 @@ function RegionPage({cityId, city, navigate}){
         <section className="fx-values">
           <div className="fx-wide">
             <div className="fx-heads" style={{marginBottom:40}}>
-              <h2 className="fx-d3" style={{color:'#FCFAF6'}}>{city.includes_h2}</h2>
-              <p className="fx-lede" style={{color:'rgba(252,250,246,.85)'}}>{city.includes_lede}</p>
+              <h2 className="fx-d3" style={{color:'#fff'}}>{city.includes_h2}</h2>
+              <p className="fx-lede" style={{color:'rgba(255,255,255,.85)'}}>{city.includes_lede}</p>
             </div>
             <ul className="fx-checks fx-checks--grid fx-checks--four">{city.includes.map(d => <li key={d}>{d}</li>)}</ul>
           </div>
@@ -4202,8 +4078,9 @@ function RegionPage({cityId, city, navigate}){
         </section>
       )}
 
+      <LxStart service="general"/>
       <FxMap query={cityMapQuery(city)} title={'Map of ' + city.name}/>
-      <FxCallout navigate={navigate} kicker={city.callout_kicker || 'New homes east of I-75'} h2="Ready for a walkthrough?"
+      <FxCallout here navigate={navigate} kicker={city.callout_kicker || 'New homes east of I-75'} h2="Ready for a walkthrough?"
         body="Tell us about the house and what you want it to do. We come out, walk it with you, and send a line-item proposal."/>
     </div>
   );
@@ -4220,13 +4097,13 @@ function CityHubPage({cityId, navigate}){
   const gallery = cityId === 'siesta-key' ? [PHOTOS.caseGfHero, PHOTOS.caseGfRoom, PHOTOS.caseGfScreen, PHOTOS.caseGfTee] : null;
   return (
     <div className="page">
-      <FxInnerHero kicker={city.county} h1={city.h1} image={cityPlacePhoto(cityId, city)} alt={city.name}/>
+      <FxInnerHero navigate={navigate} here lede={city.lede} h1={city.h1} image={cityPlacePhoto(cityId, city)} alt={city.name}/>
+      <LxFacts service="general" navigate={navigate} area={city.region ? city.name + ', Sarasota and Manatee Counties' : city.name + ' and the rest of ' + city.county}/>
       <section className="fx-py-md">
         <div className="fx-wide">
           <div className="fx-row">
             <div className="fx-row-copy">
               <div className="fx-lede">
-                <p><strong style={{color:'var(--dark)'}}><LinkedText text={city.lede} navigate={navigate}/></strong></p>
                 {(city.paragraphs||[]).map((p,i)=><p key={i}><LinkedText text={p} navigate={navigate}/></p>)}
               </div>
             </div>
@@ -4236,6 +4113,8 @@ function CityHubPage({cityId, navigate}){
           </div>
         </div>
       </section>
+
+      <LxStart service="general" city={city.region ? '' : city.name}/>
 
       {kase && (
         <section className="fx-band fx-py-lg">
@@ -4309,7 +4188,7 @@ function CityHubPage({cityId, navigate}){
       )}
 
       <FxMap query={cityMapQuery(city)} title={'Map of ' + city.name}/>
-      <FxCallout navigate={navigate} kicker={'Serving ' + city.name} h2="Ready for a walkthrough?"
+      <FxCallout here navigate={navigate} kicker={'Serving ' + city.name} h2="Ready for a walkthrough?"
         body={'Tell us about the house' + (city.region ? '' : ' in ' + city.name) + '. We come out, walk it with you, and send a line-item proposal.'}/>
     </div>
   );
@@ -4322,14 +4201,14 @@ function RegionServicePage({cityId, serviceId, city, svc, row, navigate}){
   const nap = napInfo();
   return (
     <div className="page">
-      <FxInnerHero kicker={city.name + ' · ' + svc.nav} h1={row.h1} image={row.hero ? lu(row.hero) : lu(city.hero)} alt={row.hero_alt || row.h1}/>
+      <FxInnerHero navigate={navigate} here lede={row.lede} h1={row.h1} image={row.hero ? lu(row.hero) : lu(city.hero)} alt={row.hero_alt || row.h1}/>
 
+      <LxFacts service={serviceId} navigate={navigate} area={city.region ? city.name + ', Sarasota and Manatee Counties' : city.name + ' and the rest of ' + city.county} price={row.price}/>
       <section className="fx-py-md">
         <div className="fx-wide">
           <div className="fx-row">
             <div className="fx-row-copy">
               <div className="fx-lede">
-                <p><strong style={{color:'var(--dark)'}}><LinkedText text={row.lede} navigate={navigate}/></strong></p>
                 {(row.paragraphs||[]).slice(0,1).map((p,i)=><p key={i}><LinkedText text={p} navigate={navigate}/></p>)}
               </div>
               {row.price && (
@@ -4369,13 +4248,15 @@ function RegionServicePage({cityId, serviceId, city, svc, row, navigate}){
         <section className="fx-values">
           <div className="fx-wide">
             <div className="fx-heads" style={{marginBottom:40}}>
-              <h2 className="fx-d3" style={{color:'#FCFAF6'}}>{row.includes_h2}</h2>
-              <p className="fx-lede" style={{color:'rgba(252,250,246,.85)'}}>{row.includes_lede}</p>
+              <h2 className="fx-d3" style={{color:'#fff'}}>{row.includes_h2}</h2>
+              <p className="fx-lede" style={{color:'rgba(255,255,255,.85)'}}>{row.includes_lede}</p>
             </div>
             <ul className="fx-checks fx-checks--grid fx-checks--four">{row.includes.map(d => <li key={d}>{d}</li>)}</ul>
           </div>
         </section>
       )}
+
+      <LxStart service={serviceId}/>
 
       {row.faq && row.faq.length > 0 && (
         <section className="fx-band fx-py-lg">
@@ -4393,9 +4274,361 @@ function RegionServicePage({cityId, serviceId, city, svc, row, navigate}){
         </section>
       )}
 
-      <FxCallout navigate={navigate} kicker={city.name + ' · ' + svc.nav} h2="Ready for a walkthrough?"
+      <FxCallout here navigate={navigate} kicker={city.name + ' · ' + svc.nav} h2="Ready for a walkthrough?"
         body="Tell us which zone to start with. We come out, walk it with you, and send a line-item proposal."/>
     </div>
+  );
+}
+
+/* ─── SHARED PAGE PIECES (one system for every page) ───
+   Facts strip, photo/plan form, tools, FAQ and end band. Styles: .sx and .lx
+   at the end of css/spa.css. Every price here is one the site already
+   publishes: DetailedBudgetWizard, CAMERA_PACKAGES, CARE_PLANS. */
+const LX = {
+  lighting: {price:'$1,400 to $3,200 for a few rooms. $12,000 to $38,000 for a whole house with landscape.', gear:'Lutron RadioRA 3, HomeWorks and Ketra',
+    h:'Send your plan or photos, get a lighting price range', p:['A floor plan, a fixture schedule, or photos of the rooms and the switches you have now. Any one of them is enough to start.','We reply with the system we would use, which circuits it controls, and a price range.'],
+    add:'Add plans or room photos', ask:'What should be controlled', opts:['A few rooms','Main rooms and outside','The whole house','New construction'], note:'Great room, kitchen and lanai, about 30 lights',
+    faq:[
+      ['How much does Lutron lighting control cost?','Our budget calculator uses $1,400 to $3,200 for a few rooms, $3,800 to $9,500 for the main areas plus outside, and $12,000 to $38,000 for a whole house with landscape. Your own price depends on the number of circuits, the keypads and the fixtures.'],
+      ['Can you add it to a finished house?','Often, yes. RadioRA 3 dimmers and keypads talk by radio, so many houses do not need new control wiring. We look at the switch boxes and the loads before we promise anything.'],
+      ['Will my own fixtures work with it?','Most will, but the dimmer has to suit the lamp. We check the fixture schedule first, so the lights you chose dim smoothly.'],
+      ['Does it work when the internet is down?','Yes. Keypads, dimmers and scenes run inside the house. The internet is only needed to reach the house from outside or for voice assistants.'],
+      ['Who should we call first, you or the electrician?','Call us while the plans are still open. We mark up the drawings so your electrician knows what to run before drywall.'],
+    ]},
+  shading: {price:'$900 to $1,900 per motorized shade.', gear:'Lutron and Somfy drives',
+    h:'Send photos of your windows, get a price range', p:['Stand back far enough to show the whole window, the wall around it and the ceiling. If you know the width, write it down.','We reply with the shade type and fabric we would use, how it would be powered, and a price range. The final price comes after we measure.'],
+    add:'Add window photos', ask:'How many windows', opts:['1 to 3','4 to 8','9 to 15','More than 15'], note:'Slider about 12 ft wide, faces west',
+    faq:[
+      ['How much do motorized shades cost?','We budget $900 to $1,900 per shade. Width, fabric, the drive and how it gets power move the number. Send photos for a range on your own windows.'],
+      ['Do they need wiring?','Not always. In a finished house battery shades avoid opening walls. In new construction we wire each pocket, so there is nothing to recharge.'],
+      ['Which shade stops west sun?','A low-openness solar screen, 1% to 3%, or an exterior screen on the lanai. The drawing above shows how far the sun reaches at each hour.'],
+      ['Can shades run on their own?','Yes. They follow the sun on a schedule, and a keypad or your phone overrides it.'],
+      ['Do you serve Bradenton and Lakewood Ranch?','Yes. We work across Sarasota and Manatee Counties, including the islands.'],
+    ]},
+  theaters: {price:'$11,000 to $26,000 for 4 to 6 seats. $27,000 to $56,000 for 6 to 8 seats.', gear:'Sony and JVC projection, Dolby Atmos sound',
+    h:'Send your room, get a theater price range', p:['A photo from the back of the room, a sketch with the width, length and ceiling height, or the floor plan.','We reply with the screen size, the speaker layout and the seating that fit, plus a price range.'],
+    add:'Add room photos or a plan', ask:'What kind of room', opts:['Living room','Media room','Dedicated theater','Outdoor or lanai'], note:'14 by 20 ft, 9 ft ceiling, two rows',
+    faq:[
+      ['How much does a home theater cost?','Our budget calculator uses $11,000 to $26,000 for a room with 4 to 6 seats, $27,000 to $56,000 for 6 to 8 seats, and $58,000 to $130,000 for 8 to 12 seats.'],
+      ['What size screen do I need?','Start from the seat, not the wall. Use the drawing above: set the distance and it gives the diagonal for the viewing angle you want.'],
+      ['Projector or TV?','In a dark room a projector gives a bigger picture. In a bright living room with sliders, a large TV usually holds up better in daylight.'],
+      ['Can a living room be a real theater?','Yes, with limits. In-ceiling surrounds, a hidden screen and shades on the glass go a long way. A dedicated room still wins on sound and darkness.'],
+      ['Do you calibrate it?','Yes. Picture and sound are set up in the finished room, with the furniture in place.'],
+    ]},
+  audio: {price:'$3,500 to $9,500 for 1 to 3 rooms. $9,500 to $26,000 for 4 to 7 rooms.', gear:'Sonos, Sonance, KEF and Bowers & Wilkins',
+    h:'Send your plan, get an audio price range', p:['A floor plan with the rooms marked, or photos of the ceilings where speakers would go.','We reply with a speaker plan, the number of zones and a price range.'],
+    add:'Add a plan or photos', ask:'How many rooms', opts:['1 to 3 rooms','4 to 7 rooms','8 or more','Lanai and pool only'], note:'Kitchen, great room and lanai',
+    faq:[
+      ['How much does whole-home audio cost?','Our budget calculator uses $3,500 to $9,500 for 1 to 3 rooms, $9,500 to $26,000 for 4 to 7 rooms, and $21,000 to $58,000 for 8 to 14 rooms.'],
+      ['Can you hide the speakers?','Yes. They sit flush in the ceiling and are painted to match, or go behind the finish where the room allows it.'],
+      ['Do outdoor speakers survive here?','We use speakers rated for outdoor use and place them away from direct spray. Salt air is still hard on equipment, so we plan for service access.'],
+      ['Can we keep our Sonos?','Usually. Sonos can feed in-ceiling and outdoor speakers through its amplifier, and it stays in the app you know.'],
+    ]},
+  networking: {price:'$2,600 to $5,400 for a typical UniFi setup. $6,500 to $24,000 for a large house with several access points.', gear:'Ubiquiti UniFi, Cat6A cabling',
+    h:'Send your floor plan, get a Wi-Fi price range', p:['A floor plan is best. A photo of the router, the panel and the rooms where Wi-Fi drops also works.','We reply with the access points, the cable runs and a price range.'],
+    add:'Add a plan or photos', ask:'What is the problem', opts:['Dead spots','New construction wiring','Old rack or wiring','Office or cameras'], note:'3,400 sq ft, two floors, drops out on the lanai',
+    faq:[
+      ['How much does home Wi-Fi installation cost?','Our budget calculator uses $2,600 to $5,400 for a UniFi setup in a typical house, and $6,500 to $24,000 for a large house with several access points and new cabling.'],
+      ['Why not just buy a mesh kit?','Mesh repeats the signal by radio, and block walls and long floor plans weaken it. A cable to each access point keeps the full speed.'],
+      ['Can you wire a finished house?','Often, through the attic, closets and existing conduit. We check the routes before quoting.'],
+      ['Is there a monthly fee?','No fee from us for the network itself. You still pay your internet provider. Care plans are optional.'],
+    ]},
+  automation: {price:'$6,500 to $16,500 for one app over the whole house, on top of the systems it controls.', gear:'Lutron RadioRA 3, voice through Josh.ai',
+    h:'Tell us what the house should do, get a price range', p:['Send the floor plan, or photos of the keypads, panels and apps you have now.','We reply with what can be kept, what to replace, and a price range.'],
+    add:'Add a plan or photos', ask:'Where are you now', opts:['Building new','Remodeling','Fixing an old system','Adding to what works'], note:'Old Control4, lights and shades do not talk to each other',
+    faq:[
+      ['How much does home automation cost?','Our budget calculator uses $6,500 to $16,500 for one app over the whole house. Lighting, shades, audio and cameras are priced separately.'],
+      ['Can you take over a system another company installed?','Often. We look at the equipment and whether you have the passwords and program files, then tell you what can be kept.'],
+      ['Do we have to do everything at once?','No. Start with lighting and the network, and add shades, audio or cameras later on the same wiring.'],
+      ['What happens if the internet goes down?','Lights, keypads and shades keep working. Phone control from outside and voice assistants wait until it is back.'],
+    ]},
+  security: {h:'Send your plan or photos, get a camera price range', add:'Add a plan or photos', ask:'How many cameras', opts:['2 to 4','5 to 8','9 to 12','More than 12'], note:'Driveway, front door, pool and side gate', price:'From $2,500 for four cameras and a recorder, installed.', gear:'UniFi Protect, footage stored on site'},
+  'permanent-lighting': {price:'Priced from photos of your roofline.', gear:'Color-matched channel, app and keypad control',
+    h:'Send a photo of the house, get a price range', p:['One photo from the street and one of each side you want lit. If you know the roofline length, write it down.','We reply with a run plan, the channel color and a price range.'],
+    add:'Add photos of the house', ask:'Which sides', opts:['Front only','Front and back','All around','Not sure yet'], note:'One story, about 110 ft across the front'},
+  'landscape-lighting': {price:'Build a ballpark price below.', gear:'Solid brass AMP fixtures, 2700K',
+    h:'Send photos of the yard, get a lighting plan', p:['One photo of the front and one of the back, in daylight.','We reply with a layout, a fixture list and a price range.'],
+    add:'Add photos of the yard', ask:'What to light', opts:['Front of the house','Palms and trees','Pool and lanai','The whole property'], note:'Six palms, a walkway and the pool deck'},
+};
+LX.general = {price:'Lighting from $1,400, shades from $900 each, four cameras from $2,500 installed.', gear:'Lutron, Sonos, Ubiquiti UniFi',
+  h:'Send photos or a plan, get a price range', p:['Photos of the rooms, a floor plan, or a few words about what is not working.','We reply with what we would do first and a price range. Nobody comes to the house until you ask.'],
+  add:'Add photos or a plan', ask:'What do you need', opts:['Lighting','Shades','Cameras','Home theater','Audio','Wi-Fi','Whole house','Outdoor lighting'], note:'What you want the house to do',
+  faq:[
+    ['How much does a smart home cost in Sarasota?','It depends on the systems. From our budget calculator: lighting control starts around $1,400 for a few rooms, motorized shades run $900 to $1,900 each, and four cameras with a recorder start at $2,500 installed. Whole-house projects usually start around $45,000.'],
+    ['Where do you work?','Sarasota and Manatee Counties: Sarasota, Bradenton, Lakewood Ranch, Venice, Siesta Key, Longboat Key, Anna Maria Island and Palmetto.'],
+    ['Do you work on finished houses or only new ones?','Both. In a new house we mark up the drawings before drywall. In a finished house we choose equipment that needs little or no new wiring.'],
+    ['Can we start with one system?','Yes. Many people start with shades, cameras or Wi-Fi. We plan the wiring so the next system can join later.'],
+    ['How fast will I hear back?','Send photos or a plan and we reply with a price range in 1 to 2 business days. For anything urgent, call.'],
+  ]};
+const lxOf = (id) => Object.assign({}, LX.general, LX[id]);
+const LX_FORM_NAME = 'project-photos';
+
+function LxFacts({service, area, navigate, price}){
+  const c = lxOf(service);
+  const rows = [
+    ['Typical price', <>{price || c.price}{['security','permanent-lighting','landscape-lighting'].includes(service) ? null : <> <NavLink page="budget-calculator" navigate={navigate} className="inline-link">Budget calculator</NavLink></>}</>],
+    ['Where', area || 'Sarasota and Manatee Counties'],
+    ['We install', c.gear],
+    ['Reply time', 'A price range in 1 to 2 business days from photos or a plan'],
+  ];
+  return (
+    <section className="lx-facts" aria-label="At a glance"><dl className="lx-wrap">
+      {rows.map(([k,v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+    </dl></section>
+  );
+}
+
+/* Photos or a plan plus five fields. Netlify keeps one file per field, so the
+   files go up as photo1..photo4; the hidden twin is in generate-seo-pages.py. */
+function LxForm({service, city}){
+  const nap = napInfo(), c = lxOf(service);
+  const [files, setFiles] = useState([]);
+  const [status, setStatus] = useState('idle');
+  const [warn, setWarn] = useState('');
+  async function add(e){
+    const picked = [...e.target.files]; e.target.value = '';
+    const room = SX_MAX - files.length;
+    setWarn(picked.length > room ? `We can take ${SX_MAX} files here. The first ${SX_MAX} are attached.` : '');
+    const next = await Promise.all(picked.slice(0, room).map(async f => {
+      const img = f.type.startsWith('image/');
+      const file = img ? await sxShrink(f) : f;
+      return {file, img, url:URL.createObjectURL(file), name:f.name};
+    }));
+    setFiles(p => [...p, ...next].slice(0, SX_MAX));
+  }
+  const drop = (i) => setFiles(p => p.filter((x,j) => { if (j === i) URL.revokeObjectURL(x.url); return j !== i; }));
+  async function submit(e){
+    e.preventDefault();
+    if (files.reduce((n,p) => n + p.file.size, 0) > 7.5e6) { setWarn('These files are too large to send together. Remove one, or email it to us.'); return; }
+    const data = new FormData(e.currentTarget);
+    files.forEach((p,i) => data.set('photo' + (i+1), p.file, p.file.name));
+    data.set('source_page', window.location.pathname);
+    setWarn(''); setStatus('sending');
+    try {
+      leadSubject(data);
+      const res = await fetch('/', {method:'POST', body:data});
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      setStatus('sent'); leadSave({sent: Date.now()});
+    } catch(err) { setStatus('error'); }
+  }
+  if (status === 'sent') return (
+    <div className="sx-form sx-done" role="status"><h3>We have your request.</h3>
+      <p>We will reply with a price range in 1 to 2 business days. If it cannot wait, call <a href={nap.telHref}>{nap.telephoneDisplay}</a>.</p></div>
+  );
+  return (
+    <form className="sx-form" name={LX_FORM_NAME} method="POST" encType="multipart/form-data" onSubmit={submit}>
+      <input type="hidden" name="form-name" value={LX_FORM_NAME}/>
+      <input type="hidden" name="service" value={LX[service] ? service : 'general'}/>
+      <p hidden><label>Leave this empty <input name="bot-field" tabIndex={-1} autoComplete="off"/></label></p>
+      <div className="sx-photos">
+        {files.map((p,i) => <div className="sx-photo" key={p.url}>{p.img ? <img src={p.url} alt={'Attached photo ' + (i+1)}/> : <span className="lx-file">{p.name}</span>}<button type="button" onClick={() => drop(i)} aria-label={'Remove file ' + (i+1)}>×</button></div>)}
+        {files.length < SX_MAX && <label className="sx-add"><input type="file" accept="image/*,application/pdf" multiple onChange={add}/><b>{files.length ? 'Add another' : c.add}</b><span>{files.length ? `${SX_MAX - files.length} more` : `Up to ${SX_MAX}, or skip this`}</span></label>}
+      </div>
+      {warn && <p className="sx-warn" role="alert">{warn}</p>}
+      <div className="sx-row">
+        <label><span>{c.ask}</span><select name="scope" defaultValue={c.opts[0]}>{c.opts.map(o => <option key={o}>{o}</option>)}</select></label>
+        <label><span>City</span><input name="city" defaultValue={city || ''} autoComplete="address-level2"/></label>
+      </div>
+      <label><span>Name</span><input name="name" required autoComplete="name"/></label>
+      <div className="sx-row">
+        <label><span>Phone</span><input name="phone" type="tel" required autoComplete="tel"/></label>
+        <label><span>Email</span><input name="email" type="email" required autoComplete="email"/></label>
+      </div>
+      <label><span>Anything we should know (optional)</span><textarea name="message" rows={2} placeholder={c.note}/></label>
+      <button type="submit" className="sx-btn" disabled={status === 'sending'}>{status === 'sending' ? 'Sending…' : 'Get my price range'}</button>
+      {status === 'error' && <p className="sx-warn" role="alert">That did not go through. Try again, or write to <a href={nap.mailHref}>{nap.email}</a>.</p>}
+    </form>
+  );
+}
+
+function LxStart({service, city}){
+  const nap = napInfo(), c = lxOf(service);
+  return (
+    <section className="sx sx-quote" id="start">
+      <div className="sx-wrap sx-split">
+        <div>
+          <h2>{c.h}</h2>
+          {c.p.map(t => <p key={t}>{t}</p>)}
+          <p>It is free, and you hear back in 1 to 2 business days.</p>
+          <p className="sx-call">Prefer to talk? <a href={nap.telHref}>{nap.telephoneDisplay}</a></p>
+        </div>
+        <LxForm service={service} city={city}/>
+      </div>
+    </section>
+  );
+}
+
+function LxFaq({items, h2, navigate}){
+  if (!items || !items.length) return null;
+  return (
+    <section className="sx lx-faq"><div className="sx-wrap sx-split">
+      <h2>{h2 || 'Common questions'}</h2>
+      <div>{items.map(q => { const [t,a] = Array.isArray(q) ? q : [q.q, q.a]; return (
+        <details key={t} className="fx-faq-item"><summary>{t}</summary><p><LinkedText text={a} navigate={navigate}/></p></details>
+      ); })}</div>
+    </div></section>
+  );
+}
+
+function LxEnd({title, body, navigate, here, label, page='contact', onNavigate}){
+  const nap = napInfo();
+  const plain = String(title || 'Tell us what the house should do').replace(/<\/?em>/g, '');
+  return (
+    <section className="sx sx-end lx-end"><div className="sx-wrap">
+      <div><h2>{plain}</h2>{body && <p>{body}</p>}</div>
+      {here ? <a className="sx-btn" href="#start">{label || 'Get a price range'}</a>
+            : <NavLink page={page} navigate={navigate} onNavigate={onNavigate} className="sx-btn">{label || 'Book a consultation'}</NavLink>}
+      <a className="sx-tel" href={nap.telHref}>{nap.telephoneDisplay}</a>
+    </div></section>
+  );
+}
+
+function LxSun(){
+  const [dir, setDir] = useState('W');
+  return (
+    <section className="sx sx-hero lx-tool"><div className="sx-wrap">
+      <div className="sx-top"><h2>See how far the sun reaches into your room</h2><p>Pick the side your glass faces and the hour. The drawing uses the real position of the sun over Sarasota.</p></div>
+      <SunTool dir={dir} setDir={setDir}/>
+    </div></section>
+  );
+}
+
+/* The shade system, drawn: a section through the pocket and the window from
+   inside, both driven by the same four moments. Fractions are how far each
+   fabric is down (0 up, 1 down). */
+const SS_MOMENTS = [
+  {t:'7:10 am',  n:'East glass opens', solar:0, black:0, drape:0, sky:['#F6D9B0','#CBE8EE'], sun:[150,300],
+    d:'Morning-facing shades rise. West glass stays covered to hold the cool until the sun comes around.'},
+  {t:'2:30 pm',  n:'Solar shade down', solar:.8, black:0, drape:0, sky:['#A9DCE8','#DDF1F4'], sun:[400,120],
+    d:'Screen fabric drops on the west side. Glare and heat go down, and you still see the water through it.'},
+  {t:'7:40 pm',  n:'Everything up', solar:0, black:0, drape:0, sky:['#E9875A','#F8CE86'], sun:[320,316],
+    d:'Ten minutes before sunset every shade lifts, so the room gets the best light of the day.'},
+  {t:'10:45 pm', n:'Blackout and drapery', solar:0, black:1, drape:1, sky:['#0B1F33','#17364A'], sun:null,
+    d:'Blackout closes in the bedrooms and drapery across the living areas. One press by the bed does it.'},
+];
+const SS_PARTS = [
+  ['Pocket', 'A recess in the ceiling that hides both rolls. We draw it before drywall, so nothing hangs below the ceiling line.'],
+  ['Two rolls, two fabrics', 'Solar screen nearest the glass for the day. Blackout behind it for sleep and privacy.'],
+  ['Quiet motor', 'Lutron Sivoia QS or Somfy, inside the tube. It stops all shades on one line.'],
+  ['Drapery track', 'Motorized track for the linen or sheers your designer picks.'],
+  ['Power', 'Low-voltage cable from a panel in new construction. Battery drives where walls are already closed.'],
+  ['Control', 'A keypad on the wall, your phone, or the sun schedule. All three move the same shades.'],
+];
+function LxShadeSystem(){
+  const [k, setK] = useState(1);
+  const m = SS_MOMENTS[k], night = !m.sun;
+  const T = {fill:'#fff', fontSize:19, fontWeight:500}, move = {transition:'transform .9s ease'};
+  const drop = (f) => ({...move, transform:`scaleY(${Math.max(f, .02)})`, transformBox:'fill-box', transformOrigin:'50% 0'});
+  const side = (f, right) => ({...move, transform:`scaleX(${f ? 1 : .22})`, transformBox:'fill-box', transformOrigin:right ? '100% 0' : '0 0'});
+  return (
+    <section className="sx sx-hero lx-tool ss"><div className="sx-wrap">
+      <div className="sx-top"><h2>The shade system, from pocket to keypad</h2><p>Pick a time of day. The left drawing cuts through the ceiling and shows the parts. The right one is what you see from the sofa.</p></div>
+      <div className="ss-times" role="group" aria-label="Time of day">{SS_MOMENTS.map((x,i) => <button key={x.t} type="button" aria-pressed={i === k} onClick={() => setK(i)}><b>{x.t}</b><span>{x.n}</span></button>)}</div>
+      <div className="ss-views">
+        <svg viewBox="0 0 480 500" role="img" aria-label="Section through the ceiling pocket: two shade rolls, motor, drapery track and glass">
+          <rect width="96" height="500" fill={m.sky[0]} style={{transition:'fill .9s'}}/>
+          <path d="M96 60H480V92H374V146H352V92H336V146H112V60Z" fill="#5E8791"/>
+          <path d="M112 60V146M336 92V146" stroke="#CFE0E3" strokeWidth="3"/>
+          <rect x="96" y="146" width="9" height="304" fill="#CBE8EE" fillOpacity=".75"/>
+          <rect x="0" y="450" width="480" height="50" fill="#5E8791"/>
+          <rect x="141" y="108" width="6" height="330" fill="#9DB9B8" style={drop(m.solar)}/>
+          <rect x="221" y="108" width="7" height="330" fill="#F1F5F4" style={drop(m.black)}/>
+          <circle cx="164" cy="108" r="23" fill="#9DB9B8"/><circle cx="164" cy="108" r="11" fill="#F5B81C"/>
+          <circle cx="248" cy="108" r="26" fill="#F1F5F4"/><circle cx="248" cy="108" r="11" fill="#F5B81C"/>
+          <rect x="353" y="136" width="20" height="8" fill="#F5B81C"/>
+          <path d="M356 146q7 38 0 76t0 76 0 76 0 72M364 146q7 38 0 76t0 76 0 76 0 72M372 146q7 38 0 76t0 76 0 76 0 72" fill="none" stroke="#D9C7A6" strokeWidth="3" opacity={m.drape ? 1 : .35} style={{transition:'opacity .9s'}}/>
+          <path d="M248 108H310V24H450" fill="none" stroke="#F5B81C" strokeWidth="2.5"/>
+          <g {...T}><text x="112" y="44">Pocket</text><text x="384" y="52" fontSize="17" fill="#F5B81C">Power</text>
+            <text x="156" y="210">Solar</text><text x="238" y="262">Blackout</text><text x="386" y="200">Drapery</text>
+            <text x="156" y="380" fill="#A9C3C8" fontSize="17">Inside</text><text x="12" y="438" fill={night ? '#fff' : '#10262D'} fontSize="17">Outside</text></g>
+        </svg>
+        <svg viewBox="0 0 720 500" role="img" aria-label={`Window from inside at ${m.t}: ${m.n}`}>
+          <defs>
+            <linearGradient id="ss-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={m.sky[0]} style={{transition:'stop-color .9s'}}/><stop offset="1" stopColor={m.sky[1]} style={{transition:'stop-color .9s'}}/></linearGradient>
+            <pattern id="ss-mesh" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5M0 0V5" stroke="#26474F" strokeWidth="2.6"/></pattern>
+            <clipPath id="ss-win"><rect x="60" y="70" width="520" height="380"/></clipPath>
+          </defs>
+          <rect width="720" height="500" fill={night ? '#1B4753' : '#DCE7E6'} style={{transition:'fill .9s'}}/>
+          <rect width="720" height="46" fill={night ? '#24535F' : '#F4F8F7'} style={{transition:'fill .9s'}}/>
+          <rect x="60" y="42" width="520" height="8" fill="#10262D"/>
+          <g clipPath="url(#ss-win)">
+            <rect x="60" y="50" width="520" height="280" fill="url(#ss-sky)"/>
+            {m.sun && <circle cx={m.sun[0]} cy={m.sun[1]} r="30" fill="#F5B81C"/>}
+            {night && <circle cx="440" cy="130" r="20" fill="#E9F0EF"/>}
+            <rect x="60" y="320" width="520" height="70" fill={night ? '#0E3140' : '#3F96A4'}/>
+            <path d="M60 390H580V450H60Z" fill={night ? '#26474F' : '#D9C7A6'}/>
+            <path d="M150 392q10-90 0-150M150 242q-50-24-74 10M150 242q-30-50-70-42M150 242q14-50 58-48M150 242q50-20 70 18" fill="none" stroke={night ? '#0A2027' : '#2F6B4F'} strokeWidth="9" strokeLinecap="round"/>
+          </g>
+          <path d="M60 50H580V450H60ZM233 50V450M407 50V450" fill="none" stroke="#10262D" strokeWidth="7"/>
+          <rect x="60" y="50" width="520" height="392" fill="url(#ss-mesh)" fillOpacity=".62" style={drop(m.solar)}/>
+          <rect x="60" y="50" width="520" height="392" fill="#C9D6D5" style={drop(m.black)}/>
+          <rect x="40" y="50" width="280" height="414" fill="#D9C7A6" style={side(m.drape)}/>
+          <rect x="320" y="50" width="280" height="414" fill="#CDB990" style={side(m.drape, true)}/>
+          <rect y="464" width="720" height="36" fill={night ? '#5B4A36' : '#B99B72'}/>
+          <rect x="634" y="210" width="44" height="74" rx="4" fill="#10262D"/>
+          {[0,1,2,3].map(i => <rect key={i} x="641" y={218+i*16} width="30" height="11" rx="2" fill={i === k ? '#F5B81C' : '#47646C'}/>)}
+          <text x="656" y="312" textAnchor="middle" fontSize="18" fontWeight="500" fill={night ? '#fff' : '#10262D'}>Keypad</text>
+        </svg>
+      </div>
+      <p className="ss-now" aria-live="polite"><b>{m.t}. {m.n}.</b> {m.d}</p>
+      <dl className="ss-parts">{SS_PARTS.map(([a,b]) => <div key={a}><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
+    </div></section>
+  );
+}
+
+/* Screen size from the seat: width = 2 · distance · tan(angle / 2), 16:9. */
+const LX_ANGLES = [[30,'TV and sports'],[36,'A bit of both'],[40,'Movies first']];
+function LxScreen(){
+  const [d, setD] = useState(12);
+  const [ang, setAng] = useState(36);
+  const w = 2 * d * Math.tan(ang * Math.PI / 360);
+  const diag = Math.round(w * 12 / 0.8716 / 5) * 5, wide = Math.round(w * 12), tall = Math.round(w * 12 * 9 / 16);
+  const X = 40, S = 34, Y = 215, r = (n) => Math.round(n * 10) / 10;
+  const sx = r(X + d * S), top = r(Y - w * S / 2), bot = r(Y + w * S / 2);
+  return (
+    <section className="sx sx-hero lx-tool"><div className="sx-wrap">
+      <div className="sx-top"><h2>What size screen fits your room?</h2><p>Measure from the screen wall to your eyes in the main seat. The size follows from the distance.</p></div>
+      <div className="sx-tool">
+        <div className="sx-draw">
+          <svg className="sx-svg" viewBox="0 0 800 430" role="img" aria-label={`Room from above: seat ${d} feet from a ${diag} inch screen`}>
+            <rect x={X-14} y="14" width="760" height="402" fill="none" stroke="#5E8791" strokeWidth="3"/>
+            {[4,8,12,16,20].map(f => <g key={f}><path d={`M${X+f*S} 14V416`} stroke="#fff" strokeOpacity=".09"/><text x={X+f*S} y="405" fill="#A9C3C8" fontSize="15" textAnchor="middle">{f} ft</text></g>)}
+            <path d={`M${X} ${top}L${sx} ${Y}L${X} ${bot}Z`} fill="#F5B81C" fillOpacity=".2" stroke="#F5B81C" strokeWidth="1.5"/>
+            <rect x={X-6} y={top} width="8" height={r(bot-top)} fill="#fff"/>
+            {[-1,0,1].map(k => <rect key={k} x={sx-4} y={Y-27+k*62} width="50" height="54" rx="7" fill={k ? '#2B5966' : '#F5B81C'}/>)}
+            <text x={X+14} y={Math.max(38, top-12)} fill="#fff" fontSize="19" fontWeight="600">{diag} inch</text>
+          </svg>
+        </div>
+        <div className="sx-read" aria-live="polite">
+          <p className="sx-read-h">At {d} ft, a {diag}-inch screen</p>
+          <p>The picture is about {wide} inches wide and {tall} inches tall, and fills {ang} degrees of your view.</p>
+        </div>
+        <div className="sx-controls lx-controls">
+          <label className="sx-hour"><span>Seat to screen: <b>{d} ft</b></span><input type="range" min="7" max="20" step="0.5" value={d} onChange={e => setD(+e.target.value)}/></label>
+          <fieldset className="sx-pick"><legend>What you watch most</legend><div>{LX_ANGLES.map(([a,t]) => <button key={a} type="button" aria-pressed={a === ang} onClick={() => setAng(a)}>{t}</button>)}</div></fieldset>
+        </div>
+      </div>
+    </div></section>
+  );
+}
+
+/* One hero for every inner page: water panel with the search phrase and the
+   next step on the left, the photo on the right. */
+function LxHero({h1, line, lede, image, alt, here, navigate, label, page='contact', action=true, media}){
+  const nap = napInfo();
+  return (
+    <section className="lx-hero">
+      <div className="lx-hero-text">
+        <h1>{h1}</h1>
+        {line && <p className="lx-hero-line">{line}</p>}
+        {lede && <p><LinkedText text={lede} navigate={navigate}/></p>}
+        {action && <div className="lx-hero-act">
+          {here ? <a className="sx-btn" href="#start">{label || 'Get a price range'}</a> : <NavLink page={page} navigate={navigate} className="sx-btn">{label || 'Book a consultation'}</NavLink>}
+          <a className="lx-tel" href={nap.telHref}>{nap.telephoneDisplay}</a>
+        </div>}
+      </div>
+      <div className="lx-hero-photo"><img loading="eager" fetchpriority="high" decoding="async" src={image} alt={alt || ''}/>{media}</div>
+    </section>
   );
 }
 
@@ -4745,13 +4978,16 @@ function CityServicePage({cityId, serviceId, navigate}){
   );
   return (
     <div className="page">
-      <FxInnerHero kicker={city.name + ' · ' + svc.nav} h1={row.h1} image={row.hero ? lu(row.hero) : (city.hero ? lu(city.hero) : cityPlacePhoto(cityId, city))} alt={row.hero_alt || city.hero_alt || city.name}/>
+      <FxInnerHero navigate={navigate} here lede={row.lede} h1={row.h1} image={row.hero ? lu(row.hero) : (city.hero ? lu(city.hero) : cityPlacePhoto(cityId, city))} alt={row.hero_alt || city.hero_alt || city.name}/>
+      <LxFacts service={serviceId} navigate={navigate} area={city.region ? city.name + ', Sarasota and Manatee Counties' : city.name + ' and the rest of ' + city.county}/>
+      {serviceId === 'shading' && <LxSun/>}
+      {serviceId === 'theaters' && <LxScreen/>}
+      <LxStart service={serviceId} city={city.region ? '' : city.name}/>
       <section className="fx-py-md">
         <div className="fx-wide">
           <div className="fx-row">
             <div className="fx-row-copy">
               <div className="fx-lede">
-                <p><strong style={{color:'var(--dark)'}}><LinkedText text={row.lede} navigate={navigate}/></strong></p>
                 {(row.paragraphs||[]).map((p,i)=><p key={i}><LinkedText text={p} navigate={navigate}/></p>)}
               </div>
               {row.bullets && <ul className="fx-points fx-points--list">{row.bullets.map(b=><li key={b}>{b}</li>)}</ul>}
@@ -4777,7 +5013,7 @@ function CityServicePage({cityId, serviceId, navigate}){
         </section>
       )}
       <FxMap query={cityMapQuery(city)} title={'Map of ' + city.name}/>
-      <FxCallout navigate={navigate} kicker={city.name + ' · ' + svc.nav} h2="Ready for a walkthrough?"
+      <FxCallout here navigate={navigate} kicker={city.name + ' · ' + svc.nav} h2="Ready for a walkthrough?"
         body={'Tell us about the house and what the ' + (svc.nav || 'system').toLowerCase() + ' should do. We come out, walk it with you, and send a line-item proposal.'}/>
     </div>
   );
@@ -6006,7 +6242,7 @@ function App() {
       {page !== 'home' && <RelatedLinks page={page} navigate={navigate}/>}
       <Footer navigate={navigate}/>
       {cam && <CameraCallBar/>}
-      {cam ? <CameraPopup key={page} lead={cam}/> : <FxLeadCard key={page === 'contact' ? 'c' : 'x'} page={page} quiet={sun}/>}
+      {cam ? <CameraPopup key={page} lead={cam}/> : <FxLeadCard key={page === 'contact' ? 'c' : 'x'} page={page} quiet={sun || page === 'home' || !!LX[page] || kind === 'city' || kind === 'city-service'}/>}
     </div>
   );
 }

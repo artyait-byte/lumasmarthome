@@ -4,13 +4,29 @@ description: "LUMA Smart Home designs and installs lighting control, motorized s
 url: https://lumasmarthome.com/service-areas/sarasota
 ---
 
-Sarasota County
-
 # Smart home projects across Sarasota, neighborhood by neighborhood
+
+Bird Key, Lido, Palmer Ranch and downtown each ask different things of a house. This page is the Sarasota map of what we install where. For the studio itself, start with [smart home installation in Sarasota](https://lumasmarthome.com/): LUMA is a residential technology studio based here, specifying Lutron, UniFi, Somfy, and Sonos for houses that live with Gulf sun, salt air, and seasonal occupancy.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Sarasota](https://lumasmarthome.com/assets/photos/places/sarasota.webp?v=21)
 
-**Bird Key, Lido, Palmer Ranch and downtown each ask different things of a house. This page is the Sarasota map of what we install where. For the studio itself, start with [smart home installation in Sarasota](https://lumasmarthome.com/): LUMA is a residential technology studio based here, specifying Lutron, UniFi, Somfy, and Sonos for houses that live with Gulf sun, salt air, and seasonal occupancy.**
+Typical price
+
+Lighting from $1,400, shades from $900 each, four cameras from $2,500 installed. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Sarasota and the rest of Sarasota County
+
+We install
+
+Lutron, Sonos, Ubiquiti UniFi
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
 
 Sarasota is not a generic 'smart home market.' West-facing glass on the bay, lanais that become the living room eight months of the year, and HOA rules on Siesta and Lido all change how lighting, shades, and cameras should be drawn. We walk the property at the hour you actually use it — late afternoon glare, not a noon site visit.
 
@@ -20,6 +36,16 @@ We are LUMA Smart Home of Sarasota — a local integrator. We are not luma.com (
 
 ![A typical Sarasota house](https://lumasmarthome.com/assets/photos/homes/sarasota.webp?v=21)
 
+## Send photos or a plan, get a price range
+
+Photos of the rooms, a floor plan, or a few words about what is not working.
+
+We reply with what we would do first and a price range. Nobody comes to the house until you ask.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
+
 ## What we install in Sarasota
 
 [Smart lighting control](https://lumasmarthome.com/service-areas/sarasota/lighting), [Motorized window treatments](https://lumasmarthome.com/service-areas/sarasota/shading), [Home theater design](https://lumasmarthome.com/service-areas/sarasota/theaters), [Whole-home audio](https://lumasmarthome.com/service-areas/sarasota/audio), [Security & cameras](https://lumasmarthome.com/service-areas/sarasota/security), [Wi-Fi & structured cabling](https://lumasmarthome.com/service-areas/sarasota/networking), [Business security cameras](https://lumasmarthome.com/service-areas/sarasota/business-security), [Home automation](https://lumasmarthome.com/service-areas/sarasota/automation).
@@ -28,13 +54,11 @@ We are LUMA Smart Home of Sarasota — a local integrator. We are not luma.com (
 
 Downtown & Rosemary District, Bird Key, Lido Key, Siesta Key, Palmer Ranch, Osprey & Casey Key, Lakewood Ranch (south), and the rest of Sarasota County.
 
-Serving Sarasota
-
 ## Ready for a walkthrough?
 
 Tell us about the house in Sarasota. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

@@ -4,13 +4,43 @@ description: "Enterprise-grade UniFi Wi-Fi and Cat6A structured cabling designed
 url: https://lumasmarthome.com/networking
 ---
 
-# Home Wi-Fi & Network Cabling · Sarasota & Manatee
+# Home Wi-Fi & Network Cabling in Sarasota & Manatee
 
-A network *your home is built on,* not bolted to.
+A network your home is built on, not bolted to.
+
+Enterprise-grade Wi-Fi and structured cabling designed before drywall. Wired wherever wires can land, mesh only where it belongs — so every device works the day you move in.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Networking](https://lumasmarthome.com/assets/photos/net-tech.webp?v=21)
 
-**Enterprise-grade Wi-Fi and structured cabling designed before drywall. Wired wherever wires can land, mesh only where it belongs — so every device works the day you move in.** A modern Gulf Coast home runs 60–100+ connected devices. Mesh alone doesn't scale to that. We engineer a wired spine first, then layer wireless on top.
+Typical price
+
+$2,600 to $5,400 for a typical UniFi setup. $6,500 to $24,000 for a large house with several access points. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Sarasota and Manatee Counties
+
+We install
+
+Ubiquiti UniFi, Cat6A cabling
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## Send your floor plan, get a Wi-Fi price range
+
+A floor plan is best. A photo of the router, the panel and the rooms where Wi-Fi drops also works.
+
+We reply with the access points, the cable runs and a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
+
+A modern Gulf Coast home runs 60–100+ connected devices. Mesh alone doesn't scale to that. We engineer a wired spine first, then layer wireless on top.
 
 ## Networks for offices and cameras
 
@@ -62,11 +92,29 @@ Clean rack
 
 [![Spacious Modern](https://lumasmarthome.com/assets/photos/cases/spacious-modern/web-hero.webp?v=21) Texas Spacious Modern Sonos whole-home audio · UniFi network · Sonance in-ceiling](https://lumasmarthome.com/work/spacious-modern)[![Urban Home](https://lumasmarthome.com/assets/photos/cases/urban-home/web-hero.webp?v=21) Urban Home Bowers & Wilkins · 7.1.2 Dolby Atmos · UniFi network](https://lumasmarthome.com/work/urban-home)
 
+## Common questions
+
+### How much does home Wi-Fi installation cost?
+
+Our budget calculator uses $2,600 to $5,400 for a UniFi setup in a typical house, and $6,500 to $24,000 for a large house with several access points and new cabling.
+
+### Why not just buy a mesh kit?
+
+Mesh repeats the signal by radio, and block walls and long floor plans weaken it. A cable to each access point keeps the full speed.
+
+### Can you wire a finished house?
+
+Often, through the attic, closets and existing conduit. We check the routes before quoting.
+
+### Is there a monthly fee?
+
+No fee from us for the network itself. You still pay your internet provider. Care plans are optional.
+
 ## Start a network conversation.
 
 Tell us about the home, the floor plan, and the timeline. We'll send a cabling plan within 48 hours.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ### Networking across Sarasota & Manatee
 
