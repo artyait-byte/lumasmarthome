@@ -4,13 +4,39 @@ description: "Sarasota home automation that unifies lighting, shades, climate, a
 url: https://lumasmarthome.com/service-areas/sarasota/automation
 ---
 
-Sarasota · Automation
-
 # Home automation in Sarasota
+
+Automation is the last layer, not the first. In Sarasota we will not sell you a processor until lighting, shades, climate, and the network are systems you could still live with if the fancy UI disappeared.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Sarasota](https://lumasmarthome.com/assets/photos/places/sarasota.webp?v=21)
 
-**Automation is the last layer, not the first. In Sarasota we will not sell you a processor until lighting, shades, climate, and the network are systems you could still live with if the fancy UI disappeared.**
+Typical price
+
+$6,500 to $16,500 for one app over the whole house, on top of the systems it controls. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Sarasota and the rest of Sarasota County
+
+We install
+
+Lutron RadioRA 3, voice through Josh.ai
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## Tell us what the house should do, get a price range
+
+Send the floor plan, or photos of the keypads, panels and apps you have now.
+
+We reply with what can be kept, what to replace, and a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 Good morning should open selected shades, set the Ketra or warm-dim to morning, and start the kitchen zone at a volume you chose. Away should look lived-in, arm cameras, and not fight the HOA floodlight. We write those scenes in your words after watching how you actually use the house.
 
@@ -53,13 +79,11 @@ Yes. Lights, shades, thermostats and cameras can be checked and changed from you
 
 Yes. We work across Sarasota and Manatee Counties. See [Lakewood Ranch](https://lumasmarthome.com/service-areas/lakewood-ranch) and [Bradenton](https://lumasmarthome.com/service-areas/bradenton).
 
-Sarasota · Automation
-
 ## Ready for a walkthrough?
 
 Tell us about the house and what the automation should do. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

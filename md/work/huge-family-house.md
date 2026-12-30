@@ -4,9 +4,13 @@ description: "A new-construction family estate with hidden cove LEDs, layered Lu
 url: https://lumasmarthome.com/work/huge-family-house
 ---
 
+# Huge Family House
+
 Texas
 
-# Huge Family House
+Cove lighting · Lutron RadioRA 3 · landscape lighting
+
+[Start a project](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 ![Huge Family House](https://lumasmarthome.com/assets/photos/cases/huge-family/web-hero.webp?v=21)
 

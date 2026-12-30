@@ -4,13 +4,63 @@ description: "Motorized interior shades, blackout and exterior lanai screens for
 url: https://lumasmarthome.com/service-areas/longboat-key/shading
 ---
 
-Longboat Key · Shading
-
 # Motorized shades on Longboat Key
+
+On Longboat Key the view is the house, and the afternoon sun off the Gulf is the problem. Motorized shades let you keep the water in sight at 4 p.m. and still sleep in a dark room, without a wall of cords and remotes.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Longboat Key](https://lumasmarthome.com/assets/photos/places/longboat-key.webp?v=21)
 
-**On Longboat Key the view is the house, and the afternoon sun off the Gulf is the problem. Motorized shades let you keep the water in sight at 4 p.m. and still sleep in a dark room, without a wall of cords and remotes.**
+Typical price
+
+$900 to $1,900 per motorized shade. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Longboat Key and the rest of Sarasota & Manatee Counties
+
+We install
+
+Lutron and Somfy drives
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## One press, every shade
+
+The same room through one day. Shades come down on the bright side, lift for sunset, and close for the night. Lights follow on the same keypad.
+
+Illustration of the system, not a finished project.
+
+Get a price range
+
+## See how far the sun reaches into your room
+
+Pick the side your glass faces and the hour. The drawing uses the real position of the sun over Sarasota.
+
+Sun reaches 14 ft into the room
+
+That is past the sofa. Lower the screen and compare.
+
+Glass faces
+
+Time of day **6 pm** Month
+
+Shade
+
+Outside
+
+## Send photos of your windows, get a price range
+
+Stand back far enough to show the whole window, the wall around it and the ceiling. If you know the width, write it down.
+
+We reply with the shade type and fabric we would use, how it would be powered, and a price range. The final price comes after we measure.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 We plan three layers. Interior roller shades with a solar-screen fabric take the glare and heat off the living room while the Gulf stays visible. Blackout shades or motorized drapery handle the bedrooms. Exterior motorized screens close the lanai against low western sun and insects, and roll away when the breeze is welcome.
 
@@ -47,13 +97,11 @@ Yes. Battery or low-voltage motors fit most existing openings. We confirm what t
 
 Yes. They can follow sunrise and sunset for your address and an Away scene, so the furniture is protected all summer.
 
-Longboat Key · Shading
-
 ## Ready for a walkthrough?
 
 Tell us about the house and what the shading should do. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

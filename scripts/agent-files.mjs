@@ -123,7 +123,7 @@ let llms = `# ${NAP.name}
 
 Contact: ${NAP.telephoneDisplay} · ${NAP.email} · ${NAP.hours} (Eastern). Consultations and quotes: ${SITE}/contact
 
-Every page is also available as Markdown: send \`Accept: text/markdown\`. MCP server: ${SITE}/mcp (read-only: pages, services, service areas, contact).
+Every page is also available as Markdown: send \`Accept: text/markdown\`. MCP server: ${SITE}/mcp (pages, services, service areas, contact, price ranges, and request_quote to send a request once the person has agreed).
 `;
 const used = new Set();
 for (const [name, kinds] of GROUPS) {

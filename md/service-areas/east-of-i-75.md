@@ -4,11 +4,27 @@ description: "Lighting and smart home for new homes east of I-75: Hawkstone, Sky
 url: https://lumasmarthome.com/service-areas/east-of-i-75
 ---
 
-Sarasota & Manatee Counties
-
 # Smart home and lighting for new homes east of I-75
 
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
+
 ![Visualization: a new two-story Sarasota home at dusk with warm white permanent lighting under the eaves](https://lumasmarthome.com/assets/photos/new-homes/permanent-front-warm.webp?v=21)
+
+Typical price
+
+Lighting from $1,400, shades from $900 each, four cameras from $2,500 installed. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+East of I-75, Sarasota and Manatee Counties
+
+We install
+
+Lutron, Sonos, Ubiquiti UniFi
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
 
 ## Who this is for
 
@@ -218,7 +234,7 @@ The same way of working whether it is one tray ceiling or the whole floor.
 
 Hawkstone (M/I Homes, off State Road 72) · Skye Ranch: Cassia, Esplanade and The Towns · Grand Park · Windward and SkySail on the Fruitville Road corridor.
 
-[Smart lighting control](https://lumasmarthome.com/service-areas/east-of-i-75/lighting) · [Motorized window treatments](https://lumasmarthome.com/shading) · [Home theater design](https://lumasmarthome.com/theaters) · [Whole-home audio](https://lumasmarthome.com/audio) · [Security & cameras](https://lumasmarthome.com/security) · [Wi-Fi & structured cabling](https://lumasmarthome.com/networking) · [Business security cameras](https://lumasmarthome.com/security) · [Home automation](https://lumasmarthome.com/automation)
+[Smart lighting control](https://lumasmarthome.com/service-areas/east-of-i-75/lighting) · [Motorized window treatments](https://lumasmarthome.com/service-areas/east-of-i-75/shading) · [Home theater design](https://lumasmarthome.com/theaters) · [Whole-home audio](https://lumasmarthome.com/audio) · [Security & cameras](https://lumasmarthome.com/security) · [Wi-Fi & structured cabling](https://lumasmarthome.com/networking) · [Business security cameras](https://lumasmarthome.com/security) · [Home automation](https://lumasmarthome.com/automation)
 
 ## Frequently asked questions
 
@@ -246,17 +262,25 @@ Our Lutron-certified installation team. LUMA is a Lutron Preferred Pro. Line-vol
 
 Caseta suits a few rooms. RadioRA 3 suits a whole house: one processor, engraved keypads and scenes that cover every room. We compare them in [Lutron and Apple Home](https://lumasmarthome.com/journal/lutron-apple-home-caseta-radiora-3).
 
-New homes east of I-75
+## Send photos or a plan, get a price range
+
+Photos of the rooms, a floor plan, or a few words about what is not working.
+
+We reply with what we would do first and a price range. Nobody comes to the house until you ask.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 ## Ready for a walkthrough?
 
 Tell us about the house and what you want it to do. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 
-[LED cove and tray-ceiling lighting](https://lumasmarthome.com/service-areas/east-of-i-75/lighting)[LED cove lighting in a tray ceiling](https://lumasmarthome.com/journal/led-cove-lighting-tray-ceiling)[Smart home pre-wire for a new build](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)[Permanent outdoor lighting](https://lumasmarthome.com/permanent-lighting)[Case: colour-changing roofline](https://lumasmarthome.com/work/color-changing-roofline)[Start a project](https://lumasmarthome.com/contact)
+[Motorized shades for new homes east of I-75](https://lumasmarthome.com/service-areas/east-of-i-75/shading)[LED cove and tray-ceiling lighting](https://lumasmarthome.com/service-areas/east-of-i-75/lighting)[LED cove lighting in a tray ceiling](https://lumasmarthome.com/journal/led-cove-lighting-tray-ceiling)[Smart home pre-wire for a new build](https://lumasmarthome.com/journal/smart-home-pre-wire-new-build-sarasota)[Permanent outdoor lighting](https://lumasmarthome.com/permanent-lighting)[Case: colour-changing roofline](https://lumasmarthome.com/work/color-changing-roofline)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

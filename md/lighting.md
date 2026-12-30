@@ -4,13 +4,43 @@ description: "Decorative and architectural lighting under one control spec. Lutr
 url: https://lumasmarthome.com/lighting
 ---
 
-# Lutron Lighting Control · Sarasota & Manatee
+# Lutron Lighting Control in Sarasota & Manatee
 
-Your fixtures. *Our controls.*
+Your fixtures. Our controls.
+
+Light is six layers, not one switch.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Lighting control](https://lumasmarthome.com/assets/photos/lighting-scene.webp?v=21)
 
-**Light is six layers, not one switch.** Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to. LUMA is a Lutron Preferred Pro. Installed and programmed by our Lutron-certified team.
+Typical price
+
+$1,400 to $3,200 for a few rooms. $12,000 to $38,000 for a whole house with landscape. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Sarasota and Manatee Counties
+
+We install
+
+Lutron RadioRA 3, HomeWorks and Ketra
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## Send your plan or photos, get a lighting price range
+
+A floor plan, a fixture schedule, or photos of the rooms and the switches you have now. Any one of them is enough to start.
+
+We reply with the system we would use, which circuits it controls, and a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
+
+Recessed downs, cove, accent, decorative, task and exterior, each on its own dimming track and all on one keypad. We design it with the architect and the interior designer before the drywall, on Lutron RadioRA 3 and Ketra, so the decorative fixtures you chose dim the way they were meant to. LUMA is a Lutron Preferred Pro. Installed and programmed by our Lutron-certified team.
 
 ## What the system does for you
 
@@ -72,11 +102,33 @@ Keypads, app and voice under a single control layer. We match keypad finishes to
 
 [![Huge Family House](https://lumasmarthome.com/assets/photos/cases/huge-family/web-hero.webp?v=21) Texas Huge Family House Cove lighting · Lutron RadioRA 3 · landscape lighting](https://lumasmarthome.com/work/huge-family-house)
 
+## Common questions
+
+### How much does Lutron lighting control cost?
+
+Our budget calculator uses $1,400 to $3,200 for a few rooms, $3,800 to $9,500 for the main areas plus outside, and $12,000 to $38,000 for a whole house with landscape. Your own price depends on the number of circuits, the keypads and the fixtures.
+
+### Can you add it to a finished house?
+
+Often, yes. RadioRA 3 dimmers and keypads talk by radio, so many houses do not need new control wiring. We look at the switch boxes and the loads before we promise anything.
+
+### Will my own fixtures work with it?
+
+Most will, but the dimmer has to suit the lamp. We check the fixture schedule first, so the lights you chose dim smoothly.
+
+### Does it work when the internet is down?
+
+Yes. Keypads, dimmers and scenes run inside the house. The internet is only needed to reach the house from outside or for voice assistants.
+
+### Who should we call first, you or the electrician?
+
+Call us while the plans are still open. We mark up the drawings so your electrician knows what to run before drywall.
+
 ## Ready to light the house properly?
 
 Send us the fixture schedule, or just the floor plan. We will come back with a control design that matches what your designer specified, and an honest range.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ### Lighting across Sarasota & Manatee
 

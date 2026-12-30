@@ -4,13 +4,39 @@ description: "Enterprise UniFi Wi-Fi and Cat6A structured cabling for Sarasota h
 url: https://lumasmarthome.com/service-areas/sarasota/networking
 ---
 
-Sarasota · Networking
-
 # Wi-Fi & structured cabling in Sarasota
+
+Every failed 'smart home' we are asked to rescue in Sarasota starts with a single gateway in a laundry closet and mesh satellites the homeowner was told would 'just work.' Lighting, cameras, and audio all inherit that lie.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Sarasota](https://lumasmarthome.com/assets/photos/places/sarasota.webp?v=21)
 
-**Every failed 'smart home' we are asked to rescue in Sarasota starts with a single gateway in a laundry closet and mesh satellites the homeowner was told would 'just work.' Lighting, cameras, and audio all inherit that lie.**
+Typical price
+
+$2,600 to $5,400 for a typical UniFi setup. $6,500 to $24,000 for a large house with several access points. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Sarasota and the rest of Sarasota County
+
+We install
+
+Ubiquiti UniFi, Cat6A cabling
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## Send your floor plan, get a Wi-Fi price range
+
+A floor plan is best. A photo of the router, the panel and the rooms where Wi-Fi drops also works.
+
+We reply with the access points, the cable runs and a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 We design heat maps, VLAN the cameras off the laptops, and put a UPS on the rack. New construction gets Cat6A to APs, TVs, and shade locations before drywall. Existing homes get the honest version: as much wire as we can hide, then UniFi APs where the masonry allows.
 
@@ -65,13 +91,11 @@ No subscription is needed to run the network or manage it from the app. You pay 
 
 Often. We check the cabling and equipment you have first. Good cable is worth keeping, and sometimes the main problem is where the router sits.
 
-Sarasota · Networking
-
 ## Ready for a walkthrough?
 
 Tell us about the house and what the networking should do. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

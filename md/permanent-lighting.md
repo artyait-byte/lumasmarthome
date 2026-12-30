@@ -4,13 +4,43 @@ description: "Permanent roofline lighting for Sarasota homes: a colour-matched c
 url: https://lumasmarthome.com/permanent-lighting
 ---
 
-# Permanent Outdoor Lighting · Sarasota & Manatee
+# Permanent Outdoor Lighting in Sarasota & Manatee
 
-The roofline, *drawn in light.*
+The roofline, drawn in light.
+
+Architectural lighting for the part of the house landscape lights never reach.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Permanent outdoor lighting](https://lumasmarthome.com/assets/photos/permanent-warm.webp?v=21)
 
-**Architectural lighting for the part of the house landscape lights never reach.** LUMA installs permanent roofline lighting on Gulf Coast residences across Sarasota and Manatee Counties: a channel matched to the fascia, individually addressed diodes inside it, and a controller in the rack with the rest of the house. Most nights it is a quiet warm-white line that finishes the elevation. When you want the house bright for security, in your team's colours, or dressed for December, it is one preset, and nothing goes up or comes down.
+Typical price
+
+Priced from photos of your roofline.
+
+Where
+
+Sarasota and Manatee Counties
+
+We install
+
+Color-matched channel, app and keypad control
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## Send a photo of the house, get a price range
+
+One photo from the street and one of each side you want lit. If you know the roofline length, write it down.
+
+We reply with a run plan, the channel color and a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
+
+LUMA installs permanent roofline lighting on Gulf Coast residences across Sarasota and Manatee Counties: a channel matched to the fascia, individually addressed diodes inside it, and a controller in the rack with the rest of the house. Most nights it is a quiet warm-white line that finishes the elevation. When you want the house bright for security, in your team's colours, or dressed for December, it is one preset, and nothing goes up or comes down.
 
 ## Every light outside, one keypad
 
@@ -94,29 +124,29 @@ Pewter and red for the Bucs, blue and white for the Rays, kept restrained enough
 
 Warm white and deep red for the holidays, a preset you set once. Nothing goes up in November and nothing comes down in January.
 
-## Questions we get asked
+## Common questions
 
-### How does it look during the day? +
+### How does it look during the day?
 
 Like trim. The channel is a slim extrusion powder-coated to match your fascia or soffit colour, and the diodes sit inside it. Most visitors do not notice it until you turn it on.
 
-### Do you have a warm white? +
+### Do you have a warm white?
 
 Yes, and it is what most owners run most nights: a 2700K warm white close to what good landscape lighting produces. The colours are there for when you want them.
 
-### Will the channel fit my roofline? +
+### Will the channel fit my roofline?
 
 It is cut and fitted on site to your eaves, gables and returns, including barrel-tile rooflines and pool cages. Corners and peaks are planned on the drawing before the ladder goes up.
 
-### How is it fixed to the house? +
+### How is it fixed to the house?
 
 The channel is fastened to the fascia, not clipped to a gutter, so it stays put through summer storms and does not interfere with drainage.
 
-### Can it join the rest of the house? +
+### Can it join the rest of the house?
 
 If LUMA did the lighting or automation, the roofline joins the same scenes: Evening turns it on with the lanai, Away turns it off with everything else, and a keypad by the door has a button for it.
 
-### What is the warranty? +
+### What is the warranty?
 
 Warranty terms depend on the product line you choose; we set them out in writing in the proposal, before anything is ordered.
 
@@ -124,7 +154,7 @@ Warranty terms depend on the product line you choose; we set them out in writing
 
 Send a photo of the front of the house. We will come back with a run plan, a channel colour, and an honest range before anything is ordered.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

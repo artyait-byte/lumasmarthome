@@ -4,9 +4,13 @@ description: "A modern home with Sonos whole-home audio, UniFi networking, and W
 url: https://lumasmarthome.com/work/spacious-modern
 ---
 
+# Spacious Modern
+
 Texas
 
-# Spacious Modern
+Sonos whole-home audio · UniFi network · Sonance in-ceiling
+
+[Start a project](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 ![Spacious Modern](https://lumasmarthome.com/assets/photos/cases/spacious-modern/web-hero.webp?v=21)
 

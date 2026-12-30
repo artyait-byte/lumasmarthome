@@ -85,6 +85,11 @@ Written 2026-10-15 from the Search Console export of 2026-10-13 (last 3 months) 
 | motorized shades sarasota · electric blinds sarasota · exterior shades sarasota | `/service-areas/sarasota/shading` |
 | motorized shades longboat key (exterior, blackout, window treatments) | `/service-areas/longboat-key/shading` |
 | motorized shades siesta key (blinds, roller, roman, screens) | `/service-areas/siesta-key/shading` |
+| motorized shades venice fl · nokomis beach · casey key · wellen park | `/service-areas/venice/shading` |
+| motorized shades anna maria island · holmes beach · bradenton beach | `/service-areas/anna-maria-island/shading` |
+| motorized shades lakewood ranch | `/service-areas/lakewood-ranch/shading` |
+| motorized shades new homes (Hawkstone, Skye Ranch, Grand Park, Windward, SkySail) | `/service-areas/east-of-i-75/shading` |
+| motorized shades bradenton · palmetto | `/service-areas/bradenton/shading` |
 | security camera installation sarasota · house security cameras sarasota fl | `/service-areas/sarasota/security` |
 | security cameras & video surveillance sarasota & manatee (regional hub, homes + businesses, whole UniFi Protect system) | `/security` (links down to the two detail pages; never targets "security camera installation sarasota fl") |
 | home automation sarasota fl | `/service-areas/sarasota/automation` |
@@ -254,7 +259,7 @@ Long-tail and island phrases (Longboat Key and Siesta Key shades, cameras in Sar
 ### Open questions for the owner
 
 1. ~~Office / light commercial camera jobs?~~ Yes (owner, 2026-10-15): `/service-areas/sarasota/business-security` added.
-2. Google Business Profile (checked 2026-10-15 in artyait@gmail.com): 3 profiles, 0 verified — Luma Smart Home (shows old address 4656 Ashton Rd as a storefront) and two duplicate Luma Christmas Lighting profiles. No rejection email in that inbox. Owner fixes within a week.
+2. Google Business Profile. **Owner, 2026-12-29: the Luma Christmas Lighting profile is live and has reviews. Do not edit, merge, close or report it.** Work only on the LUMA Smart Home profile: verify it, then build it up. Service-area business: clients do not visit (owner, 2026-12-29), so hide the address in the profile and keep it off the site. The street address is with the owner, not in this public repository. Keep the two businesses apart: own name, phone, website and category.
 3. Yelp shows (941) 217-1616 and different hours; the site shows (941) 431-4640, Mon–Sat 9–6. Which is right?
 
 ## Article queue (the routine takes the top unpublished item)

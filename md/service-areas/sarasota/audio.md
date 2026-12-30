@@ -4,13 +4,39 @@ description: "Invisible in-ceiling and lanai audio for Sarasota homes. One app, 
 url: https://lumasmarthome.com/service-areas/sarasota/audio
 ---
 
-Sarasota · Audio & video
-
 # Whole-home audio in Sarasota
+
+Sarasota living happens on the lanai. If the audio plan stops at the sliders, you have an indoor system and an outdoor apology. We design indoor, under-eave, and landscape speakers as one source list.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Sarasota](https://lumasmarthome.com/assets/photos/places/sarasota.webp?v=21)
 
-**Sarasota living happens on the lanai. If the audio plan stops at the sliders, you have an indoor system and an outdoor apology. We design indoor, under-eave, and landscape speakers as one source list.**
+Typical price
+
+$3,500 to $9,500 for 1 to 3 rooms. $9,500 to $26,000 for 4 to 7 rooms. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Sarasota and the rest of Sarasota County
+
+We install
+
+Sonos, Sonance, KEF and Bowers & Wilkins
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## Send your plan, get an audio price range
+
+A floor plan with the rooms marked, or photos of the ceilings where speakers would go.
+
+We reply with a speaker plan, the number of zones and a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 Sonance architectural and Sonos where the budget and the millwork agree; James or equivalent outdoors where salt and storms are the brief. Every zone gets a name you would actually say out loud. We measure with REW when the room deserves it — dining, two-channel, and anything next to a theater.
 
@@ -65,13 +91,11 @@ Sometimes. With attic access above the room, cable can usually be run with littl
 
 It can. We plan for it early, because TV sound has to stay in sync with the picture and that affects which amplifier and connection the room gets.
 
-Sarasota · Audio & video
-
 ## Ready for a walkthrough?
 
 Tell us about the house and what the audio & video should do. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

@@ -4,17 +4,15 @@ description: "Honest budget ranges for Gulf Coast smart homes — lighting, shad
 url: https://lumasmarthome.com/budget
 ---
 
-Budget calculator · Gulf Coast
+# Smart home budget calculator
 
-# Three tiers. One honest range.
+Three tiers. One honest range.
 
-Smart-home budgets vary widely. These ranges reflect what we actually build for Gulf Coast homes — design, hardware, installation, and two-year service all in.
+Ranges for Gulf Coast homes, with design, hardware, installation and programming. Slide the size, pick the systems, and see where you land.
 
-- ✓ Whole-home packages from $85k – $450k+
-- ✓ Sarasota area installations since 2016
-- ✓ Proposal within 48 hrs of a site walk
+[Get a tailored quote](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
-![Modern luxury home Gulf Coast](https://lumasmarthome.com/assets/photos/hero-modern-home.webp?v=21)
+![Modern Gulf Coast home](https://lumasmarthome.com/assets/photos/hero-modern-home.webp?v=21)
 
 Sample budgets
 

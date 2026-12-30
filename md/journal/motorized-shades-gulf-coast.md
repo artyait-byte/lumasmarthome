@@ -58,13 +58,13 @@ Outdoor lighting December 16, 2026
 
 ## Tell us what the house should do
 
-New build, rebuild, or a system you inherited and have never liked. Send the plans or just describe the rooms, and we will come back with a scope and an honest range.
+New build, remodel, or a system you inherited and never liked. Send the plans or describe the rooms, and we come back with a scope and a price range.
 
 [Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 
-[Motorized shades in Sarasota](https://lumasmarthome.com/service-areas/sarasota/shading)[Motorized shades on Siesta Key](https://lumasmarthome.com/service-areas/siesta-key/shading)[Motorized shades on Longboat Key](https://lumasmarthome.com/service-areas/longboat-key/shading)[Shading](https://lumasmarthome.com/shading)[Start a project](https://lumasmarthome.com/contact)
+[Motorized shades in Sarasota](https://lumasmarthome.com/service-areas/sarasota/shading)[Motorized shades on Siesta Key](https://lumasmarthome.com/service-areas/siesta-key/shading)[Motorized shades on Longboat Key](https://lumasmarthome.com/service-areas/longboat-key/shading)[Motorized shades in Venice and Nokomis Beach](https://lumasmarthome.com/service-areas/venice/shading)[Motorized shades on Anna Maria Island](https://lumasmarthome.com/service-areas/anna-maria-island/shading)[Motorized shades in Lakewood Ranch](https://lumasmarthome.com/service-areas/lakewood-ranch/shading)[Motorized shades for new homes east of I-75](https://lumasmarthome.com/service-areas/east-of-i-75/shading)[Motorized shades in Bradenton and Palmetto](https://lumasmarthome.com/service-areas/bradenton/shading)[Shading](https://lumasmarthome.com/shading)[Start a project](https://lumasmarthome.com/contact)
 
 ---
 

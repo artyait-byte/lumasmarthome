@@ -6,6 +6,10 @@ url: https://lumasmarthome.com/work/color-changing-roofline
 
 # Color-Changing Roofline
 
+Permanent under-eave lighting · Wi-Fi colour control · holiday presets
+
+[Start a project](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+
 ![Color-Changing Roofline](https://lumasmarthome.com/assets/photos/cases/permanent-roofline/web-hero.webp?v=21)
 
 [← All work](https://lumasmarthome.com/work)

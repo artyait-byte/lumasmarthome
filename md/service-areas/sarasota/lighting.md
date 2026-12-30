@@ -4,13 +4,39 @@ description: "Sarasota Lutron installer for RadioRA 3, HomeWorks, and Ketra. Dec
 url: https://lumasmarthome.com/service-areas/sarasota/lighting
 ---
 
-Sarasota · Lighting
-
 # Lutron lighting control in Sarasota
+
+Sarasota light changes fast: white-hot noon on the bay, then a long gold hour that makes cheap LEDs look sickly. We spec Lutron so the fixtures you already chose — or the ones your designer is drawing — dim, warm, and scene without a second app. LUMA is a Lutron Preferred Pro. Installed and programmed by our Lutron-certified team.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Sarasota](https://lumasmarthome.com/assets/photos/places/sarasota.webp?v=21)
 
-**Sarasota light changes fast: white-hot noon on the bay, then a long gold hour that makes cheap LEDs look sickly. We spec Lutron so the fixtures you already chose — or the ones your designer is drawing — dim, warm, and scene without a second app. LUMA is a Lutron Preferred Pro. Installed and programmed by our Lutron-certified team.**
+Typical price
+
+$1,400 to $3,200 for a few rooms. $12,000 to $38,000 for a whole house with landscape. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Sarasota and the rest of Sarasota County
+
+We install
+
+Lutron RadioRA 3, HomeWorks and Ketra
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## Send your plan or photos, get a lighting price range
+
+A floor plan, a fixture schedule, or photos of the rooms and the switches you have now. Any one of them is enough to start.
+
+We reply with the system we would use, which circuits it controls, and a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 Most Sarasota houses we see are not empty lots. They are finished electrical with a story of three remodel eras. RadioRA 3 is the honest overlay: designer keypads, occupancy where it belongs, and phone control without ripping every switch. New construction and deep remodels get HomeWorks or a Ketra conversation when the architecture is doing real color work.
 
@@ -55,13 +81,11 @@ Most quality LED fixtures do. We check each load during the walkthrough and flag
 
 Yes, across Sarasota and Manatee Counties, including [Bradenton](https://lumasmarthome.com/service-areas/bradenton/lighting), Lakewood Ranch, Venice, Longboat Key and Siesta Key.
 
-Sarasota · Lighting
-
 ## Ready for a walkthrough?
 
 Tell us about the house and what the lighting should do. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

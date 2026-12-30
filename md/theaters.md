@@ -4,13 +4,53 @@ description: "Dedicated cinema rooms designed from the walls out — acoustics, 
 url: https://lumasmarthome.com/theaters
 ---
 
-# Home Theater Installation · Sarasota & Manatee
+# Home Theater Installation in Sarasota & Manatee
 
-Designed for *sound,* not retrofitted.
+Designed for sound, not retrofitted.
+
+A room built for the first movie night, and the thousandth.
+
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ![Home theaters](https://lumasmarthome.com/assets/photos/hero-theater.webp?v=21)
 
-**A room built for the first movie night, and the thousandth.** We start with the room, not the projector: dimensions, sightlines, where the sound will reflect and where it must not. Then the screen size follows the seating distance, the speakers follow the screen, and the acoustic treatment follows all three. The gear goes out of sight and the room gets calibrated in place before you see a frame.
+Typical price
+
+$11,000 to $26,000 for 4 to 6 seats. $27,000 to $56,000 for 6 to 8 seats. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Sarasota and Manatee Counties
+
+We install
+
+Sony and JVC projection, Dolby Atmos sound
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
+
+## What size screen fits your room?
+
+Measure from the screen wall to your eyes in the main seat. The size follows from the distance.
+
+At 12 ft, a 105-inch screen
+
+The picture is about 94 inches wide and 53 inches tall, and fills 36 degrees of your view.
+
+Seat to screen: **12 ft** What you watch most
+
+## Send your room, get a theater price range
+
+A photo from the back of the room, a sketch with the width, length and ceiling height, or the floor plan.
+
+We reply with the screen size, the speaker layout and the seating that fit, plus a price range.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
+
+We start with the room, not the projector: dimensions, sightlines, where the sound will reflect and where it must not. Then the screen size follows the seating distance, the speakers follow the screen, and the acoustic treatment follows all three. The gear goes out of sight and the room gets calibrated in place before you see a frame.
 
 ## Four layers, one room
 
@@ -60,11 +100,33 @@ A family room with a large display, a proper soundbar-free system, and acoustics
 
 [![Big Modern House](https://lumasmarthome.com/assets/photos/proj-bm-exterior.webp?v=21) Texas Big Modern House URC · 16 audio / 6 video zones · 7.2.4 Atmos theater · perimeter cameras](https://lumasmarthome.com/work/big-modern-house)[![Urban Home](https://lumasmarthome.com/assets/photos/cases/urban-home/web-hero.webp?v=21) Urban Home Bowers & Wilkins · 7.1.2 Dolby Atmos · UniFi network](https://lumasmarthome.com/work/urban-home)[![Modern Residence](https://lumasmarthome.com/assets/photos/proj-mr-exterior.webp?v=21) Modern Residence Five AV zones · Denon · Martin Logan · Sonos Arc](https://lumasmarthome.com/work/modern-residence)
 
+## Common questions
+
+### How much does a home theater cost?
+
+Our budget calculator uses $11,000 to $26,000 for a room with 4 to 6 seats, $27,000 to $56,000 for 6 to 8 seats, and $58,000 to $130,000 for 8 to 12 seats.
+
+### What size screen do I need?
+
+Start from the seat, not the wall. Use the drawing above: set the distance and it gives the diagonal for the viewing angle you want.
+
+### Projector or TV?
+
+In a dark room a projector gives a bigger picture. In a bright living room with sliders, a large TV usually holds up better in daylight.
+
+### Can a living room be a real theater?
+
+Yes, with limits. In-ceiling surrounds, a hidden screen and shades on the glass go a long way. A dedicated room still wins on sound and darkness.
+
+### Do you calibrate it?
+
+Yes. Picture and sound are set up in the finished room, with the furniture in place.
+
 ## Start a theater conversation
 
 Tell us about the room: square footage, ceiling height, how you will use it. We answer with a calibration plan, not a quote form.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 ### Home theaters across Sarasota & Manatee
 

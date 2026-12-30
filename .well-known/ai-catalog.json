@@ -11,7 +11,7 @@
     { "type": "llms-txt", "url": "https://lumasmarthome.com/llms.txt", "description": "Site summary and every page with a one-line description." },
     { "type": "sitemap", "url": "https://lumasmarthome.com/sitemap.xml" },
     { "type": "markdown", "url": "https://lumasmarthome.com/", "description": "Every page answers in Markdown to requests with Accept: text/markdown." },
-    { "type": "mcp", "url": "https://lumasmarthome.com/mcp", "card": "https://lumasmarthome.com/.well-known/mcp/server-card.json", "description": "Read-only MCP server: pages, services, service areas, contact." },
+    { "type": "mcp", "url": "https://lumasmarthome.com/mcp", "card": "https://lumasmarthome.com/.well-known/mcp/server-card.json", "description": "MCP server: pages, services, service areas, contact, price ranges, quote requests." },
     { "type": "api-catalog", "url": "https://lumasmarthome.com/.well-known/api-catalog" },
     { "type": "agent-skills", "url": "https://lumasmarthome.com/.well-known/agent-skills/index.json" }
   ]

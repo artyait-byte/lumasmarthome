@@ -4,11 +4,27 @@ description: "Lighting, Lutron and smart home for new homes in Nokomis along Lau
 url: https://lumasmarthome.com/service-areas/new-homes-nokomis
 ---
 
-Sarasota County
-
 # Smart home and lighting for new homes in Nokomis
 
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
+
 ![Visualization: new two-story townhomes in Nokomis at dusk, cove and kitchen lighting in the end unit](https://lumasmarthome.com/assets/photos/new-homes/hero-nokomis.webp?v=21)
+
+Typical price
+
+Lighting from $1,400, shades from $900 each, four cameras from $2,500 installed. [Budget calculator](https://lumasmarthome.com/budget)
+
+Where
+
+Nokomis new homes, Sarasota and Manatee Counties
+
+We install
+
+Lutron, Sonos, Ubiquiti UniFi
+
+Reply time
+
+A price range in 1 to 2 business days from photos or a plan
 
 ## Who this is for
 
@@ -238,13 +254,21 @@ Often, yes. A tray ceiling or the kitchen is a good first zone, from $3,499 inst
 
 Where the builder allows an outside low-voltage contractor before closing, yes; otherwise we start right after. Check the builder's policy early, in writing.
 
-New homes in Nokomis
+## Send photos or a plan, get a price range
+
+Photos of the rooms, a floor plan, or a few words about what is not working.
+
+We reply with what we would do first and a price range. Nobody comes to the house until you ask.
+
+It is free, and you hear back in 1 to 2 business days.
+
+Prefer to talk? [+1 (941) 431-4640](tel:+19414314640)
 
 ## Ready for a walkthrough?
 
 Tell us about the house and what you want it to do. We come out, walk it with you, and send a line-item proposal.
 
-[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+Get a price range [+1 (941) 431-4640](tel:+19414314640)
 
 Keep reading
 

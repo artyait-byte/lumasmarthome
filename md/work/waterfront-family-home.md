@@ -6,6 +6,10 @@ url: https://lumasmarthome.com/work/waterfront-family-home
 
 # Waterfront Family Home
 
+Sonos in-ceiling audio · Samsung TVs · UniFi network
+
+[Start a project](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+
 ![Waterfront Family Home](https://lumasmarthome.com/assets/photos/cases/waterfront-family-home/web-hero.webp?v=21)
 
 [← All work](https://lumasmarthome.com/work)

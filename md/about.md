@@ -4,9 +4,11 @@ description: "LUMA is a Sarasota residential technology studio. Open platforms, 
 url: https://lumasmarthome.com/about
 ---
 
-About us
-
 # We build homes around the Gulf Coast hour.
+
+LUMA Smart Home is a residential technology studio in Sarasota, Florida.
+
+[Book a consultation](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 ![Sarasota marina](https://lumasmarthome.com/assets/photos/sarasota-marina.webp?v=21)
 

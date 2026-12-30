@@ -4,9 +4,9 @@ description: "Book a consultation with LUMA Smart Home for lighting, shades, AV,
 url: https://lumasmarthome.com/contact
 ---
 
-Contact us
-
 # Start your project
+
+Tell us about the house and what you want it to do. We answer in 1 to 2 business days.
 
 ![Sarasota from the bay](https://lumasmarthome.com/assets/photos/places/sarasota.webp?v=21)
 

@@ -4,7 +4,7 @@
 
 Contact: +1 (941) 431-4640 · hello@lumasmarthome.com · Mon–Sat · 9am – 6pm (Eastern). Consultations and quotes: https://lumasmarthome.com/contact
 
-Every page is also available as Markdown: send `Accept: text/markdown`. MCP server: https://lumasmarthome.com/mcp (read-only: pages, services, service areas, contact).
+Every page is also available as Markdown: send `Accept: text/markdown`. MCP server: https://lumasmarthome.com/mcp (pages, services, service areas, contact, price ranges, and request_quote to send a request once the person has agreed).
 
 ## Services
 
@@ -65,6 +65,11 @@ Every page is also available as Markdown: send `Accept: text/markdown`. MCP serv
 - [Home Security Cameras Bradenton FL | UniFi Protect](https://lumasmarthome.com/service-areas/bradenton/security): On-premise UniFi cameras for Bradenton, Palmetto, and Anna Maria — no monthly cloud. Placed for lots, docks, and lock-and-leave.
 - [Motorized Shades Longboat Key FL | Lanai Screens](https://lumasmarthome.com/service-areas/longboat-key/shading): Motorized interior shades, blackout and exterior lanai screens for Longboat Key homes and condos. Salt-rated motors, Lutron Sivoia and Somfy, HOA-ready.
 - [Motorized Shades Siesta Key FL | Blinds & Screens](https://lumasmarthome.com/service-areas/siesta-key/shading): Motorized shades, blinds and exterior lanai screens for Siesta Key homes, condos and rentals. Lutron Sivoia and Somfy with salt-rated hardware.
+- [Motorized Shades Venice & Nokomis Beach FL](https://lumasmarthome.com/service-areas/venice/shading): Motorized roller shades, blackout and lanai screens in Venice, Nokomis Beach, Casey Key and Wellen Park. Lutron and Somfy, priced from photos.
+- [Motorized Shades Anna Maria Island FL](https://lumasmarthome.com/service-areas/anna-maria-island/shading): Motorized shades and lanai screens for homes and rentals in Anna Maria, Holmes Beach and Bradenton Beach. Outdoor-rated hardware, simple keypads.
+- [Motorized Shades Lakewood Ranch FL](https://lumasmarthome.com/service-areas/lakewood-ranch/shading): Motorized shades for Lakewood Ranch homes: Waterside, Star Farms, Azario, Lake Club. Wired before drywall or battery after closing. Lutron and Somfy.
+- [Motorized Shades for New Homes East of I-75](https://lumasmarthome.com/service-areas/east-of-i-75/shading): Motorized shades for new homes in Hawkstone, Skye Ranch, Grand Park, Windward and SkySail. Cable before drywall or battery motors after closing.
+- [Motorized Shades Bradenton & Palmetto FL](https://lumasmarthome.com/service-areas/bradenton/shading): Motorized roller shades, blackout and lanai screens in Bradenton, Palmetto and along the Manatee River. Lutron and Somfy, price range from photos.
 - [Office & Business Security Camera Systems Sarasota FL](https://lumasmarthome.com/service-areas/sarasota/business-security): Office and business security camera systems in Sarasota, FL: UniFi cameras, an on-site recorder and manager logins, no per-camera fees. From $4,200 + tax.
 - [Commercial Security Cameras Bradenton FL | UniFi](https://lumasmarthome.com/service-areas/bradenton/business-security): Commercial security cameras for Bradenton, Lakewood Ranch and Palmetto businesses. UniFi Protect, wired 4K cameras, on-site recorder, no monthly fees.
 - [Retail Store Security Cameras Sarasota FL | UniFi](https://lumasmarthome.com/service-areas/sarasota/retail-security-cameras): Security cameras for Sarasota retail stores and boutiques: register, entrance, sales floor, stock room. UniFi Protect, on-site recording, no monthly fees.

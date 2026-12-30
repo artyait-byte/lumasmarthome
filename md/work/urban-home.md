@@ -6,6 +6,10 @@ url: https://lumasmarthome.com/work/urban-home
 
 # Urban Home
 
+Bowers & Wilkins · 7.1.2 Dolby Atmos · UniFi network
+
+[Start a project](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
+
 ![Urban Home](https://lumasmarthome.com/assets/photos/cases/urban-home/web-hero.webp?v=21)
 
 [← All work](https://lumasmarthome.com/work)

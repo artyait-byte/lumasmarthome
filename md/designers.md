@@ -4,9 +4,11 @@ description: "One low-voltage trade for lighting, shades, AV, security and netwo
 url: https://lumasmarthome.com/designers
 ---
 
-Designers & builders
+# Smart Home Partner for Designers & Builders
 
-# Your vision. Our wiring.
+Your vision. Our wiring.
+
+[Start a trade inquiry](https://lumasmarthome.com/contact)[+1 (941) 431-4640](tel:+19414314640)
 
 ![Architectural lighting in a finished Gulf Coast living room](https://lumasmarthome.com/assets/photos/hero-designers-new.webp?v=21)
 
@@ -126,8 +128,6 @@ Sarasota and Manatee Counties: Sarasota, Bradenton, Lakewood Ranch, Venice, Sies
 ### What does the client get at the end? +
 
 A verified system, a 60-minute orientation, a printed quick-reference card, and a service team that already knows the house.
-
-Designers & builders
 
 ## Have a project coming up?
 
